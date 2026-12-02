@@ -1,0 +1,14 @@
+{
+  "id": "m001_tr",
+  "language": "tr",
+  "asr_source": "Referans Metin (--skip-asr)",
+  "method": "Kural Tabanl\u0131",
+  "WER_raw": 0.0,
+  "WER_fixed": 0.0,
+  "term_acc": 1.0,
+  "ROUGE_L": 0.7179,
+  "task_F1_loose": 1.0,
+  "task_F1_strict": 1.0,
+  "source_link_rate": 1.0,
+  "time_s": 0.01
+}

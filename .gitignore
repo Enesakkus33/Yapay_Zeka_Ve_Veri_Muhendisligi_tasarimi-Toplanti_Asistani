@@ -39,3 +39,8 @@ models/
 # OS
 .DS_Store
 Thumbs.db
+
+# Değerlendirme ham çıktıları
+results/**/audio_cache/
+results/**/transcripts/
+results/**/outputs/

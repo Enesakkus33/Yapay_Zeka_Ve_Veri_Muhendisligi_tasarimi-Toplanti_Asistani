@@ -1,0 +1,1 @@
+Ahmet backend tarafında PostgreSQL migration işini haftaya Cuma günü bitirecek. Zeynep arayüz mockup'larını yarın tamamlayacak. Can, deploy için Docker dosyasını hazırlayacak ama tarih konusunda net bir şey söylemedi.

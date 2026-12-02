@@ -1,0 +1,7 @@
+{
+  "playlist_url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF",
+  "playlist_title": "Machine Learning",
+  "whisper_model": "base",
+  "device": "cuda",
+  "limit": 50
+}

@@ -6,17 +6,17 @@ Ham transkripti temizleme ve LLM'e gönderilmek üzere anlamlı parçalara (chun
 Neden chunk'lama?
   - Kısa videolarda (<30dk) tüm transkript tek LLM çağrısına sığar.
   - Uzun videolarda (>30dk) tek seferde gönderme context limit'i aşabilir.
-    Bu durumda kelime bazlı chunk'lama devreye girer.
+    Bu durumda satır/cümle sınırlarına saygılı kelime bazlı chunk'lama devreye girer.
 """
 
 import re
 import logging
 from dataclasses import dataclass
-from src.extractor import TranscriptResult
+from src.extractor import TranscribeResult
 
 logger = logging.getLogger(__name__)
 
-# Chunk başına maksimum kelime sayısı (Gemini 2.5 Flash için güvenli sınır)
+# Chunk başına maksimum kelime sayısı (Gemini Flash için güvenli sınır)
 DEFAULT_MAX_WORDS_PER_CHUNK = 12_000
 
 
@@ -30,37 +30,27 @@ class ProcessedTranscript:
     is_chunked: bool          # True ise birden fazla chunk var
 
 
-def _clean_text(text: str) -> str:
+def _clean_text(text: str, preserve_timestamps: bool = True) -> str:
     """
     Transkript metnini temizler:
+    - [müzik], [alkış] gibi ses etiketlerini kaldırır (preserve_timestamps=True ise [00:00] zaman damgalarını korur)
     - Tekrarlayan boşlukları/satır sonlarını birleştirir
-    - [müzik], [alkış] gibi ses etiketlerini kaldırır
-    - Baştaki/sondaki boşlukları temizler
     """
-    # Ses/efekt etiketlerini kaldır: [music], [applause], [müzik] vb.
-    text = re.sub(r"\[.*?\]", "", text)
-    text = re.sub(r"\(.*?\)", "", text)  # (müzik) formatı
+    if preserve_timestamps:
+        # [00:00] veya [01:23:45] dışındaki köşeli parantez etiketlerini kaldır
+        text = re.sub(r"\[(?!\d{1,2}:\d{2}(?::\d{2})?\])[^\]]*\]", "", text)
+    else:
+        text = re.sub(r"\[.*?\]", "", text)
+    text = re.sub(r"\(.*?\)", "", text)
 
-    # Birden fazla boşluğu tek boşluğa indir
     text = re.sub(r"[ \t]+", " ", text)
-
-    # Üçten fazla art arda satır sonunu iki satır sonuna indir
     text = re.sub(r"\n{3,}", "\n\n", text)
 
     return text.strip()
 
 
 def _segments_to_text(segments: list[dict], include_timestamps: bool = True) -> str:
-    """
-    Segment listesini okunabilir metin bloğuna dönüştürür.
-
-    Args:
-        segments: [{"start": float, "text": str}, ...]
-        include_timestamps: True ise her cümle başına [dk:sn] ekler
-
-    Returns:
-        Birleştirilmiş metin
-    """
+    """Segment listesini okunabilir metin bloğuna dönüştürür."""
     lines = []
     for seg in segments:
         text = seg["text"].strip()
@@ -76,52 +66,65 @@ def _segments_to_text(segments: list[dict], include_timestamps: bool = True) -> 
     return "\n".join(lines)
 
 
-def _split_into_chunks(text: str, max_words: int) -> list[str]:
+def split_text_into_chunks(text: str, max_words: int = DEFAULT_MAX_WORDS_PER_CHUNK) -> list[str]:
     """
-    Metni kelime sınırlarına göre eşit parçalara böler.
-    Cümle ortasında kesmemek için en yakın nokta/satır sonunu bulur.
+    Metni satır sınırlarını koruyarak maks. `max_words` kelimelik parçalara böler.
+    Tek bir satır tek başına `max_words`'u aşarsa kelime sınırından böler.
     """
-    words = text.split()
-    if len(words) <= max_words:
+    if len(text.split()) <= max_words:
         return [text]
 
-    chunks = []
-    start = 0
-    while start < len(words):
-        end = min(start + max_words, len(words))
-        chunk = " ".join(words[start:end])
-        chunks.append(chunk)
-        start = end
+    lines = text.splitlines()
+    chunks: list[str] = []
+    current_lines: list[str] = []
+    current_words = 0
+
+    for line in lines:
+        line_words = len(line.split())
+        if line_words > max_words:
+            if current_lines:
+                chunks.append("\n".join(current_lines))
+                current_lines = []
+                current_words = 0
+            words = line.split()
+            for i in range(0, len(words), max_words):
+                chunks.append(" ".join(words[i:i + max_words]))
+            continue
+
+        if current_words + line_words > max_words and current_lines:
+            chunks.append("\n".join(current_lines))
+            current_lines = [line]
+            current_words = line_words
+        else:
+            current_lines.append(line)
+            current_words += line_words
+
+    if current_lines:
+        chunks.append("\n".join(current_lines))
 
     logger.info(f"[Processor] Metin {len(chunks)} chunk'a bölündü (maks {max_words} kelime/chunk)")
     return chunks
 
 
+def _split_into_chunks(text: str, max_words: int) -> list[str]:
+    return split_text_into_chunks(text, max_words=max_words)
+
+
 def process(
-    transcript: TranscriptResult,
+    transcript: TranscribeResult,
     max_words_per_chunk: int = DEFAULT_MAX_WORDS_PER_CHUNK,
     include_timestamps: bool = True,
 ) -> ProcessedTranscript:
-    """
-    TranscriptResult'ı alır, temizler ve chunk'lara böler.
-
-    Args:
-        transcript: extractor.get_transcript() çıktısı
-        max_words_per_chunk: Her chunk'taki maksimum kelime sayısı
-        include_timestamps: Zaman damgaları eklensin mi?
-
-    Returns:
-        ProcessedTranscript nesnesi
-    """
+    """TranscribeResult'ı alır, temizler ve chunk'lara böler."""
     logger.info(f"[Processor] İşleniyor | kaynak: {transcript.source} | {len(transcript.segments)} segment")
 
     raw_text = _segments_to_text(transcript.segments, include_timestamps=include_timestamps)
-    clean_text = _clean_text(raw_text)
+    clean_text = _clean_text(raw_text, preserve_timestamps=include_timestamps)
 
     word_count = len(clean_text.split())
     logger.info(f"[Processor] Toplam kelime sayısı: {word_count:,}")
 
-    chunks = _split_into_chunks(clean_text, max_words_per_chunk)
+    chunks = split_text_into_chunks(clean_text, max_words=max_words_per_chunk)
 
     return ProcessedTranscript(
         video_id=transcript.video_id,

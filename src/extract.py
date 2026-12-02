@@ -2,7 +2,10 @@
 Varsayılan: kural tabanlı (çevrimdışı). GEMINI_API_KEY veya GROQ_API_KEY varsa --llm ile LLM kullanılır."""
 import os, re, json
 from datetime import date
-from dates import resolve
+try:
+    from src.dates import resolve
+except ImportError:
+    from dates import resolve
 
 ACTION = re.compile(
     r"(acak|ecek|acağım|eceğim|malı|meli|halledecek|hazırlayacak|tamamlayacak|bitirecek|düzeltmemiz|"

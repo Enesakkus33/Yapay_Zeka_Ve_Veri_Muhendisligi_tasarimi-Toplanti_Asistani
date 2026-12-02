@@ -1,0 +1,7 @@
+{
+  "playlist_url": "https://www.youtube.com/watch?v=QyZM1krf2NM&list=PLjgj6kdf_snaENNpsjEBLBn1pjqEPC9JF",
+  "playlist_title": "SQL Tutorial: Learn SQL for Data Science",
+  "whisper_model": "base",
+  "device": "cuda",
+  "limit": 50
+}

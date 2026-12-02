@@ -1,0 +1,177 @@
+{
+  "total_videos": 50,
+  "succeeded": 1,
+  "failed": 49,
+  "success_rate": 0.02,
+  "languages": {
+    "tr": 1
+  },
+  "devices_used": {
+    "cpu": 1
+  },
+  "llm_models_used": {
+    "gemini-3.5-flash-lite": 1
+  },
+  "metrics": {
+    "duration_min": {
+      "count": 1,
+      "mean": 14.87,
+      "median": 14.87,
+      "min": 14.87,
+      "max": 14.87,
+      "p95": 14.87
+    },
+    "download_time_sec": {
+      "count": 1,
+      "mean": 400.41,
+      "median": 400.41,
+      "min": 400.41,
+      "max": 400.41,
+      "p95": 400.41
+    },
+    "asr_time_sec": {
+      "count": 1,
+      "mean": 86.99,
+      "median": 86.99,
+      "min": 86.99,
+      "max": 86.99,
+      "p95": 86.99
+    },
+    "llm_time_sec": {
+      "count": 1,
+      "mean": 8.2,
+      "median": 8.2,
+      "min": 8.2,
+      "max": 8.2,
+      "p95": 8.2
+    },
+    "total_time_sec": {
+      "count": 1,
+      "mean": 506.92,
+      "median": 506.92,
+      "min": 506.92,
+      "max": 506.92,
+      "p95": 506.92
+    },
+    "rtf": {
+      "count": 1,
+      "mean": 0.0975,
+      "median": 0.0975,
+      "min": 0.0975,
+      "max": 0.0975,
+      "p95": 0.0975
+    },
+    "time_per_10min_sec": {
+      "count": 1,
+      "mean": 58.5,
+      "median": 58.5,
+      "min": 58.5,
+      "max": 58.5,
+      "p95": 58.5
+    },
+    "transcript_words": {
+      "count": 1,
+      "mean": 2221.0,
+      "median": 2221.0,
+      "min": 2221.0,
+      "max": 2221.0,
+      "p95": 2221.0
+    },
+    "words_per_min": {
+      "count": 1,
+      "mean": 149.3,
+      "median": 149.3,
+      "min": 149.3,
+      "max": 149.3,
+      "p95": 149.3
+    },
+    "avg_logprob": {
+      "count": 1,
+      "mean": -0.3816,
+      "median": -0.3816,
+      "min": -0.3816,
+      "max": -0.3816,
+      "p95": -0.3816
+    },
+    "avg_no_speech_prob": {
+      "count": 1,
+      "mean": 0.3654,
+      "median": 0.3654,
+      "min": 0.3654,
+      "max": 0.3654,
+      "p95": 0.3654
+    },
+    "low_conf_ratio": {
+      "count": 1,
+      "mean": 0.1735,
+      "median": 0.1735,
+      "min": 0.1735,
+      "max": 0.1735,
+      "p95": 0.1735
+    },
+    "repetition_ratio": {
+      "count": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
+    },
+    "caption_wer": {
+      "count": 1,
+      "mean": 0.3601,
+      "median": 0.3601,
+      "min": 0.3601,
+      "max": 0.3601,
+      "p95": 0.3601
+    },
+    "caption_rouge_l": {
+      "count": 1,
+      "mean": 0.7404,
+      "median": 0.7404,
+      "min": 0.7404,
+      "max": 0.7404,
+      "p95": 0.7404
+    },
+    "notes_words": {
+      "count": 1,
+      "mean": 902.0,
+      "median": 902.0,
+      "min": 902.0,
+      "max": 902.0,
+      "p95": 902.0
+    },
+    "compression_ratio": {
+      "count": 1,
+      "mean": 0.4061,
+      "median": 0.4061,
+      "min": 0.4061,
+      "max": 0.4061,
+      "p95": 0.4061
+    },
+    "section_completeness": {
+      "count": 1,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p95": 1.0
+    },
+    "grounding_rate": {
+      "count": 1,
+      "mean": 0.6857,
+      "median": 0.6857,
+      "min": 0.6857,
+      "max": 0.6857,
+      "p95": 0.6857
+    },
+    "summary_rouge_l": {
+      "count": 1,
+      "mean": 0.0123,
+      "median": 0.0123,
+      "min": 0.0123,
+      "max": 0.0123,
+      "p95": 0.0123
+    }
+  }
+}

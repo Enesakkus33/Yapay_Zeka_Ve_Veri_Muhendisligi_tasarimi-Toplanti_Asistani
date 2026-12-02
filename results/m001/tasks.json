@@ -1,0 +1,34 @@
+[
+ {
+  "task": "Ahmet backend tarafında PostgreSQL migration işini haftaya Cuma günü bitirecek.",
+  "assignee": "Ahmet",
+  "due": "2026-11-27",
+  "priority": "Orta",
+  "source": "Ahmet backend tarafında PostgreSQL migration işini haftaya Cuma günü bitirecek.",
+  "verified": true
+ },
+ {
+  "task": "Zeynep arayüz mockup'larını yarın tamamlayacak.",
+  "assignee": "Zeynep",
+  "due": "2026-11-19",
+  "priority": "Orta",
+  "source": "Zeynep arayüz mockup'larını yarın tamamlayacak.",
+  "verified": true
+ },
+ {
+  "task": "Can, deploy için Docker dosyasını hazırlayacak ama tarih konusunda net bir şey söylemedi.",
+  "assignee": "Can",
+  "due": null,
+  "priority": "Düşük",
+  "source": "Can, deploy için Docker dosyasını hazırlayacak ama tarih konusunda net bir şey söylemedi.",
+  "verified": true
+ },
+ {
+  "task": "Acil olarak login ekranındaki hatayı bugün düzeltmemiz gerekiyor, bunu Zeynep halledecek.",
+  "assignee": "Zeynep",
+  "due": "2026-11-18",
+  "priority": "Yüksek",
+  "source": "Acil olarak login ekranındaki hatayı bugün düzeltmemiz gerekiyor, bunu Zeynep halledecek.",
+  "verified": true
+ }
+]
