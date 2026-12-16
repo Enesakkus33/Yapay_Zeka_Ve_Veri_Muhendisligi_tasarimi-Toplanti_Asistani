@@ -1,6 +1,6 @@
 [
   {
-    "task": "Ahmet backend tarafında PostgreSQL migration işini haftaya Cuma günü bitirecek.",
+    "task": "PostgreSQL migration işini bitirmek",
     "assignee": "Ahmet",
     "due": "2026-11-27",
     "priority": "Orta",
@@ -8,7 +8,7 @@
     "verified": true
   },
   {
-    "task": "Zeynep arayüz mockup'larını yarın tamamlayacak.",
+    "task": "Arayüz mockup'larını tamamlamak",
     "assignee": "Zeynep",
     "due": "2026-11-19",
     "priority": "Orta",
@@ -16,7 +16,7 @@
     "verified": true
   },
   {
-    "task": "Can, deploy için Docker dosyasını hazırlayacak ama tarih konusunda net bir şey söylemedi.",
+    "task": "Deploy için Docker dosyasını hazırlamak",
     "assignee": "Can",
     "due": null,
     "priority": "Düşük",
@@ -24,7 +24,7 @@
     "verified": true
   },
   {
-    "task": "Acil olarak login ekranındaki hatayı bugün düzeltmemiz gerekiyor, bunu Zeynep halledecek.",
+    "task": "Login ekranındaki hatayı düzeltmek",
     "assignee": "Zeynep",
     "due": "2026-11-18",
     "priority": "Yüksek",

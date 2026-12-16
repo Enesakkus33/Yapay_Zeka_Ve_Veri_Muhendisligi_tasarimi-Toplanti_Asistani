@@ -243,6 +243,7 @@ def fetch_youtube_subtitles(
         "quiet": True,
         "no_warnings": True,
         "skip_download": True,
+        "ignore_no_formats_error": True,
         "color": "no_color",
         "extractor_args": {"youtube": {"player_client": ["android"]}},
     }, cookies_from_browser=cookies_from_browser, cookies_file=cookies_file)
@@ -256,6 +257,68 @@ def fetch_youtube_subtitles(
     except Exception as e:
         logger.debug(f"[Extractor] Altyazı alınamadı ({url}): {e}")
         return None
+
+
+def fetch_video_captions_cached(
+    url: str,
+    cache_dir: Path,
+    preferred_langs: tuple[str, ...] = ("en", "tr"),
+    cookies_from_browser: str | None = None,
+    cookies_file: str | None = None,
+    sleep_on_429: float = 3.0,
+) -> dict | None:
+    """
+    Altyazıyı önbellekli olarak çeker; varsa yerelden okur, yoksa indirip kaydeder.
+    Ayrıca varsa videonun aynı dildeki manuel ve otomatik altyazı ayrımını saklar.
+    """
+    import yt_dlp
+
+    vid = extract_video_id(url)
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    cache_file = cache_dir / f"{vid}.json"
+    if cache_file.exists():
+        try:
+            data = json.loads(cache_file.read_text(encoding="utf-8"))
+            if data.get("text"):
+                cached_lang = str(data.get("lang", ""))
+                if any(cached_lang == p or cached_lang.startswith(f"{p}-") for p in preferred_langs):
+                    return data
+            elif data.get("no_captions"):
+                return None
+        except Exception:
+            pass
+
+    ydl_opts = _apply_cookie_opts({
+        "quiet": True,
+        "no_warnings": True,
+        "skip_download": True,
+        "ignore_no_formats_error": True,
+        "color": "no_color",
+        "extractor_args": {"youtube": {"player_client": ["android"]}},
+    }, cookies_from_browser=cookies_from_browser, cookies_file=cookies_file)
+
+    for attempt in range(3):
+        try:
+            with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+                info = ydl.extract_info(url, download=False)
+                if not info:
+                    return None
+                res = _extract_subtitles_from_info(ydl, info, preferred_langs=preferred_langs)
+                if res:
+                    res["video_id"] = vid
+                    res["title"] = info.get("title", vid)
+                    res["description"] = (info.get("description") or "")[:2000]
+                    cache_file.write_text(json.dumps(res, ensure_ascii=False, indent=2), encoding="utf-8")
+                    return res
+                cache_file.write_text(json.dumps({"video_id": vid, "no_captions": True}), encoding="utf-8")
+                return None
+        except Exception as e:
+            if "429" in str(e) and attempt < 2:
+                time.sleep(sleep_on_429 * (attempt + 1))
+                continue
+            logger.debug(f"[Extractor] Önbellekli altyazı alınamadı ({vid}): {e}")
+            return None
+    return None
 
 
 def download_audio(
