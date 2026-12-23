@@ -2,23 +2,15 @@
 
 import re
 
-try:
-    from rapidfuzz import fuzz, process
+from rapidfuzz import fuzz, process
 
-    def _match(chunk: str, candidates: list[str], threshold: int):
-        hit = process.extractOne(chunk.lower(), candidates, scorer=fuzz.ratio)
-        return (hit[0], hit[1]) if hit and hit[1] >= threshold else None
-except ImportError:
-    from difflib import SequenceMatcher
+_ratio = fuzz.ratio
 
-    def _match(chunk: str, candidates: list[str], threshold: int):
-        best_cand, best_score = None, 0.0
-        low = chunk.lower()
-        for c in candidates:
-            score = SequenceMatcher(None, low, c).ratio() * 100
-            if score > best_score:
-                best_cand, best_score = c, score
-        return (best_cand, best_score) if best_score >= threshold else None
+
+def _match(chunk: str, candidates: list[str], threshold: int):
+    hit = process.extractOne(chunk.lower(), candidates, scorer=fuzz.ratio)
+    return (hit[0], hit[1]) if hit and hit[1] >= threshold else None
+
 
 _STOPWORDS = {
     "a", "an", "the", "in", "on", "at", "to", "of", "for", "by", "with", "as",
@@ -26,6 +18,27 @@ _STOPWORDS = {
     "that", "from", "into", "over", "under", "not",
     "ve", "ile", "bir", "bu", "şu", "o", "da", "de", "ki", "mi", "mı", "için",
 }
+
+
+def _squash(s: str) -> str:
+    return re.sub(r"[\s-]", "", s)
+
+
+def _is_false_match(chunk: str, term: str) -> bool:
+    """Karakter benzerliği yüksek olsa da terimin yanlış yazımı olmayan dilimleri eler."""
+    if _squash(chunk) == _squash(term):
+        return False
+    c, t = re.split(r"[\s-]+", chunk), re.split(r"[\s-]+", term)
+    # Çoğul biçim zaten doğrudur: "decision trees", "confusion matrices"
+    if chunk in (term + "s", term + "es") or (term.endswith("ix") and chunk == term[:-2] + "ices"):
+        return True
+    # Terimin yalnızca bir parçası: "squared" / "R-squared", "transform" / "transformer"
+    if len(c) < len(t) and (c == t[-len(c):] or c == t[:len(c)]):
+        return True
+    if len(c) == len(t) == 1 and term.startswith(chunk):
+        return True
+    # Kelimelerden biri hiç benzemiyor: "regression to" / "regression tree"
+    return len(c) == len(t) and any(_ratio(a, b) < 60 for a, b in zip(c, t))
 
 
 def correct(text: str, glossary: list[str], threshold: int = 85) -> str:
@@ -85,7 +98,7 @@ def correct(text: str, glossary: list[str], threshold: int = 85) -> str:
             cand_lows = [c[0] for c in pool]
             eff_thr = 95 if (n == 1 and len(chunk) <= 4) else threshold
             hit = _match(chunk, cand_lows, eff_thr)
-            if hit:
+            if hit and not _is_false_match(chunk.lower(), hit[0]):
                 idx = cand_lows.index(hit[0])
                 canonical = pool[idx][1]
                 should_case_fix = any(c.isupper() for c in canonical) and chunk != canonical

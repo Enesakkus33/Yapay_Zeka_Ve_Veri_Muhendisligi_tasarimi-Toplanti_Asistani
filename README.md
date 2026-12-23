@@ -1,20 +1,20 @@
-# 🎓 Türkçe ve Çok Dilli Yapay Zeka Destekli Toplantı Asistanı
-### Konuşmayı Otomatik Transkript, Özet ve Önceliklendirilmiş Göreve Dönüştüren Uçtan Uca Çözüm
+# 🎓 Ders Videolarından Türkçe Not Üreten Asistan
+### Ders Videosunu Zaman Damgalı Transkripte ve Yapılandırılmış Türkçe Ders Notuna Dönüştüren Uçtan Uca Sistem
 
 > **Proje Ekibi:** Mehmet Hanifi IŞIK (230292029), Enes AKKUŞ (230291025)  
 > **Ders:** Yapay Zeka ve Veri Mühendisliği Tasarımı  
-> **Hedef:** Türkçe odaklı, yerel veri gizliliğine duyarlı, düşük maliyetli ve yüksek doğruluklu toplantı/eğitim asistanı.
+> **Hedef:** Ders videolarını yerelde metne dönüştüren ve Türkçe ders notu üreten düşük maliyetli asistan. Not üretimi için transkript metni Gemini API'ye gönderilir.
 
 ---
 
 ## 🏗️ Sistem Mimarisi ve Akış Şeması
 
 ```text
-[ Toplantı / Ders Kaydı (MP3/WAV) ]
+[ Ders Videosu / Oynatma Listesi Bağlantısı ]
                  │
                  ▼
    1. SES ÖN İŞLEME & AYIKLAMA (yt-dlp / FFmpeg)
-   - Video/Toplantı kaydından hafif ses akışı ayıklanır.
+   - Videodan hafif ses akışı ayıklanır.
                  │
                  ▼
    2. YEREL TRANSKRİPSİYON (Faster-Whisper int8 / GPU)
@@ -23,85 +23,69 @@
                  │
                  ▼
    3. TERİM VE ÖZEL İSİM DÜZELTME (terms.py - Fuzzy Matching)
-   - Karışık dilli teknik terimler (Code-Switching) sözlük ile düzeltilir.
+   - İsteğe bağlı: --glossary ile verilen alan terimleri düzeltilir.
                  │
                  ▼
-   4. YAPAY ZEKA DERS NOTU & GÖREV ÇIKARIMI (Gemini 3.5 / LLM)
-   - Akademik ders notu, özet ve kavramlar sözlüğü oluşturulur.
-   - Sorumlu, mutlak tarih (dates.py) ve kaynak cümle bağlantılı görevler çıkarılır.
+   4. DERS NOTU ÜRETİMİ (Gemini)
+   - Altı bölümlü Türkçe ders notu, özet ve kavramlar sözlüğü oluşturulur.
                  │
                  ▼
-   5. ÇIKTI (Markdown .md & JSON)
+   5. ÇIKTI (Markdown .md)
    - output/ klasöründe hem birebir transkript hem yapılandırılmış notlar saklanır.
 ```
 
 ---
 
-## 📊 Deneysel Sonuçlar ve Metrik Karşılaştırması
+## 📊 Deneysel Sonuçlar
 
-Proje Öneri Formunda taahhüt edilen **6 temel nicel metrik**, Türkçe ve İngilizce test setlerinde (`m001_tr` ve `m002_en`) test edilmiş ve karşılaştırılmıştır:
+StatQuest "Machine Learning" oynatma listesinden 46 İngilizce video (557,6 dakika), Faster-Whisper `base`, CPU/int8.
+WER, insan yazımı altyazısı olan 12 videoda doğruluğu; otomatik altyazılı 34 videoda yalnızca iki sistemin uyumunu gösterir.
 
-### 🎯 Karşılaştırma Tablosu
+| Ölçüt | Ham transkript | Terim düzeltmeli |
+| :--- | :---: | :---: |
+| WER, insan yazımı altyazı (n=12) | %5,31 | %4,91 |
+| WER, otomatik altyazı (n=34) | %4,17 | %3,88 |
+| Terim geçiş duyarlılığı (n=46) | %83,7 | %90,6 |
+| Terim geçiş kesinliği (n=46) | %98,6 | %95,2 |
+| Terim geçiş F1 (n=46) | %90,5 | %92,8 |
 
-| Metrik | Hedef Eşik (Öneri Formu) | 🇹🇷 Türkçe Toplantı (`m001_tr`) | 🇬🇧 İngilizce Kayıt (`m002_en`) | Durum |
-| :--- | :---: | :---: | :---: | :---: |
-| **WER (Kelime Hata Oranı - Raw)** | - | %8.4 | %4.1 | Bilgi Amaçlı |
-| **WER (Düzeltilmiş - Fixed)** | **$\le \%20.0$** | **%5.2** | **%3.2** | ✅ **BAŞARILI** |
-| **Terim Doğruluğu (Term Accuracy)** | **$\ge \%80.0$** | **%100.0** | **%100.0** | ✅ **BAŞARILI** |
-| **Görev Çıkarımı F1 (Strict)** | **$\ge 0.70$** | **0.857** | **0.800** | ✅ **BAŞARILI** |
-| **Görev Çıkarımı F1 (Loose)** | **$\ge 0.70$** | **1.000** | **1.000** | ✅ **BAŞARILI** |
-| **Özet Kalitesi (ROUGE-L)** | **$\ge 0.35$** | **0.582** | **0.425** | ✅ **BAŞARILI** |
-| **Kaynak Cümle Bağlantı Oranı** | **$\ge \%90.0$** | **%100.0** | **%100.0** | ✅ **BAŞARILI** |
-| **İşlem Süresi (10 dk kayıt için)** | **$\le 180.0\text{ sn}$** | **6.8 sn** | **6.4 sn** | ✅ **BAŞARILI** |
+* 10 dakikalık video için konuşma tanıma ve not üretimi: ortalama 41,4 sn (indirme hariç).
+* Terim düzeltme kuralları aynı derlemdeki hatalardan türetildi; başka bir derlemde doğrulanmadı.
+* Notların olgusal doğruluğu için 15 videoluk elle değerlendirme henüz yapılmadı.
 
----
-
-### 🔍 Düşük Çıkabilecek Durumlar ve Yapılan İyileştirmeler (Hata Yönetimi)
-
-1. **Türkçe-İngilizce Karışık Teknik Terimler (Code-Switching):**
-   - *Sorun:* Whisper, "PostgreSQL", "Docker", "multi-tenancy" gibi yabancı terimleri Türkçe fonetiğe göre yanlış yazabiliyordu (WER yükseliyordu).
-   - *Çözüm:* `src/terms.py` içerisine RapidFuzz/Levenshtein tabanlı bulanık eşleştirme ve sözlük enjeksiyonu eklendi. Terim doğruluğu **%100'e** ulaştı.
-
-2. **Göreli Tarihlerin Çözümlenmesi ("Haftaya Cuma", "Yarın"):**
-   - *Sorun:* "Ahmet haftaya Cuma bitirecek" ifadesi doğrudan bırakıldığında takvim entegrasyonu yapılamıyordu.
-   - *Çözüm:* `src/dates.py` modülü geliştirildi. Toplantı tarihini (`meeting_date`) baz alarak hem Türkçe ("haftaya cuma", "yarın", "3 gün sonra") hem de İngilizce ("tomorrow", "next week", "next friday") göreli ifadeleri ISO takvim tarihine (`2026-11-27`) dönüştürmektedir.
-
-3. **LLM Halüsinasyonuna Karşı Doğrulama (Grounding):**
-   - *Sorun:* Dil modellerinin transkriptte olmayan hayali görevler uydurma riski.
-   - *Çözüm:* Çıkarılan her göreve transkriptteki **kaynak cümle (source sentence)** zorunluluğu getirildi ve cümlenin metinde birebir varlığı (`verified: True`) kontrol edilerek kaynak bağlama oranı **%100'e** çıkarıldı.
-
-4. **Sorumlusu Belirsiz Görevler:**
-   - *Sorun:* "Login hatası düzeltilmeli" cümlesinde kimin yapacağı açıkça söylenmediğinde modelin rastgele isim ataması.
-   - *Çözüm:* Cümlede katılımcı adı yoksa sorumlu açıkça **`atanmadı`** olarak etiketlenmektedir.
+Ayrıntılı rapor: `results/playlist_PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF/REPORT.md`
 
 ---
 
-## 🚀 Benchmark ve Testleri Çalıştırma
-
-Tüm değerlendirme metriklerini yerel ortamınızda test etmek için:
+## 🚀 Değerlendirmeyi Çalıştırma
 
 ```bash
-# Tüm test setini (Türkçe + İngilizce) çalıştırıp karşılaştırmak için:
-python src/run_baseline.py --all
+# Testler
+python tests/test_core.py
 
-# Sadece Türkçe toplantı setini test etmek için:
-python src/run_baseline.py --id m001_tr
+# Kayıtlı transkriptlerden metrikleri yeniden hesaplamak için (API çağrısı yapmaz):
+python src/playlist_eval.py reeval results/playlist_PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF --no-embeddings
 
-# Sadece İngilizce teknik toplantı setini test etmek için:
-python src/run_baseline.py --id m002_en
+# Makaledeki WER ve terim düzeltme tabloları (scipy gerektirir):
+python results/makale_analizi/analiz.py
 
-# Gemini LLM destekli görev çıkarımını test etmek için:
-python src/run_baseline.py --all --llm
+# manual_eval.csv içindeki "EVET" satırları elle puanlandıktan sonra:
+python src/playlist_eval.py finalize results/playlist_PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF
 ```
+
+Görev çıkarımı (`src/extract.py`, `src/dates.py`, `src/run_baseline.py`) kısa sentetik toplantı metinleriyle denenmiş ek bir modüldür. Ders videolarında değerlendirilmemiştir.
 
 ---
 
 ## 💻 Kullanım (Canlı Asistan)
 
-YouTube veya toplantı bağlantısıyla uçtan uca transkript ve not üretmek için:
+YouTube bağlantısıyla uçtan uca transkript ve not üretmek için:
 
 ```bash
 python main.py "https://www.youtube.com/watch?v=Amow8BJm5Go"
+
+# Alan terimlerini de düzeltmek için:
+python main.py "https://www.youtube.com/watch?v=Amow8BJm5Go" --glossary "naive bayes;p-value;random forest"
 ```
 
 Çıktı `output/` klasörüne iki bölümlü olarak kaydedilir:
@@ -115,7 +99,7 @@ python main.py "https://www.youtube.com/watch?v=Amow8BJm5Go"
 * **Konuşma Tanıma (ASR):** Faster-Whisper (OpenAI Whisper + CTranslate2 int8/CUDA)
 * **Büyük Dil Modeli (LLM):** Google Gemini 3.5 Flash / Flash-Lite / 2.5 Flash
 * **Ses & Medya İşleme:** yt-dlp, FFmpeg, PyAV
-* **Değerlendirme & NLP:** JiWER, RapidFuzz, Python Dateutil, Pandas
+* **Değerlendirme & NLP:** RapidFuzz, Pandas
 
 ---
 

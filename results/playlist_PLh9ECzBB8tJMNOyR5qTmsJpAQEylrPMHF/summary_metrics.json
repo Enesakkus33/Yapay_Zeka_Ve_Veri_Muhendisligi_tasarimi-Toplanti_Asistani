@@ -12,6 +12,8 @@
   "llm_models_used": {
     "gemini-3.5-flash-lite": 1
   },
+  "manual_caption_count": 0,
+  "auto_caption_count": 1,
   "metrics": {
     "duration_min": {
       "count": 1,
@@ -45,6 +47,22 @@
       "max": 8.2,
       "p95": 8.2
     },
+    "pipeline_time_sec": {
+      "count": 1,
+      "mean": 95.19,
+      "median": 95.19,
+      "min": 95.19,
+      "max": 95.19,
+      "p95": 95.19
+    },
+    "pipeline_time_per_10min_sec": {
+      "count": 1,
+      "mean": 64.0076,
+      "median": 64.0076,
+      "min": 64.0076,
+      "max": 64.0076,
+      "p95": 64.0076
+    },
     "total_time_sec": {
       "count": 1,
       "mean": 506.92,
@@ -52,6 +70,14 @@
       "min": 506.92,
       "max": 506.92,
       "p95": 506.92
+    },
+    "total_time_per_10min_sec": {
+      "count": 1,
+      "mean": 340.8629,
+      "median": 340.8629,
+      "min": 340.8629,
+      "max": 340.8629,
+      "p95": 340.8629
     },
     "rtf": {
       "count": 1,
@@ -71,19 +97,19 @@
     },
     "transcript_words": {
       "count": 1,
-      "mean": 2221.0,
-      "median": 2221.0,
-      "min": 2221.0,
-      "max": 2221.0,
-      "p95": 2221.0
+      "mean": 2222.0,
+      "median": 2222.0,
+      "min": 2222.0,
+      "max": 2222.0,
+      "p95": 2222.0
     },
     "words_per_min": {
       "count": 1,
-      "mean": 149.3,
-      "median": 149.3,
-      "min": 149.3,
-      "max": 149.3,
-      "p95": 149.3
+      "mean": 149.4,
+      "median": 149.4,
+      "min": 149.4,
+      "max": 149.4,
+      "p95": 149.4
     },
     "avg_logprob": {
       "count": 1,
@@ -117,37 +143,69 @@
       "max": 0.0,
       "p95": 0.0
     },
+    "caption_wer_raw": {
+      "count": 1,
+      "mean": 0.3,
+      "median": 0.3,
+      "min": 0.3,
+      "max": 0.3,
+      "p95": 0.3
+    },
     "caption_wer": {
       "count": 1,
-      "mean": 0.3601,
-      "median": 0.3601,
-      "min": 0.3601,
-      "max": 0.3601,
-      "p95": 0.3601
+      "mean": 0.3,
+      "median": 0.3,
+      "min": 0.3,
+      "max": 0.3,
+      "p95": 0.3
+    },
+    "caption_cer": {
+      "count": 1,
+      "mean": 0.0993,
+      "median": 0.0993,
+      "min": 0.0993,
+      "max": 0.0993,
+      "p95": 0.0993
     },
     "caption_rouge_l": {
       "count": 1,
-      "mean": 0.7404,
-      "median": 0.7404,
-      "min": 0.7404,
-      "max": 0.7404,
-      "p95": 0.7404
+      "mean": 0.7407,
+      "median": 0.7407,
+      "min": 0.7407,
+      "max": 0.7407,
+      "p95": 0.7407
+    },
+    "term_acc_raw": {
+      "count": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
+    },
+    "term_acc_fixed": {
+      "count": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
     },
     "notes_words": {
       "count": 1,
-      "mean": 902.0,
-      "median": 902.0,
-      "min": 902.0,
-      "max": 902.0,
-      "p95": 902.0
+      "mean": 919.0,
+      "median": 919.0,
+      "min": 919.0,
+      "max": 919.0,
+      "p95": 919.0
     },
     "compression_ratio": {
       "count": 1,
-      "mean": 0.4061,
-      "median": 0.4061,
-      "min": 0.4061,
-      "max": 0.4061,
-      "p95": 0.4061
+      "mean": 0.4136,
+      "median": 0.4136,
+      "min": 0.4136,
+      "max": 0.4136,
+      "p95": 0.4136
     },
     "section_completeness": {
       "count": 1,
@@ -159,19 +217,28 @@
     },
     "grounding_rate": {
       "count": 1,
-      "mean": 0.6857,
-      "median": 0.6857,
-      "min": 0.6857,
-      "max": 0.6857,
-      "p95": 0.6857
+      "mean": 0.7353,
+      "median": 0.7353,
+      "min": 0.7353,
+      "max": 0.7353,
+      "p95": 0.7353
     },
     "summary_rouge_l": {
       "count": 1,
-      "mean": 0.0123,
-      "median": 0.0123,
-      "min": 0.0123,
-      "max": 0.0123,
-      "p95": 0.0123
+      "mean": 0.014,
+      "median": 0.014,
+      "min": 0.014,
+      "max": 0.014,
+      "p95": 0.014
+    },
+    "summary_rouge_l_precision": {
+      "count": 1,
+      "mean": 0.254,
+      "median": 0.254,
+      "min": 0.254,
+      "max": 0.254,
+      "p95": 0.254
     }
-  }
+  },
+  "manual_caption_metrics": {}
 }

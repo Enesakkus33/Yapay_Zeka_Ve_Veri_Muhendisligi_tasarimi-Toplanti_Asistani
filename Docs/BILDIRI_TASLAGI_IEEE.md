@@ -1,3 +1,5 @@
+> **Düzeltme notu (23.12.2026):** Bu belge projenin eski, toplantı odaklı sürümünü anlatır. İçindeki sayılar güncel sonuç dosyalarıyla doğrulanamamıştır; güncel sonuçlar için `README.md` dosyasına bakın.
+
 # 📄 IEEE Bildiri Taslağı (SIU / UBMK / ASYU Formatına Uygun)
 
 > **Not:** Bu taslak IEEE Türkiye konferansları (**SIU**, **UBMK**, **ASYU**) çift sütunlu bildiri yapısına uygun olarak hazırlanmıştır. Halihazırda ölçülen tüm veriler ([DENEYSEL_SONUCLAR_RAPORU.md](file:///c:/Users/isikh/Desktop/toplanti_asistani/docs/DENEYSEL_SONUCLAR_RAPORU.md)) doğrudan yerleştirilmiş; makale gönderimi öncesinde tamamlanması gereken ek deney alanları **`[EK DENEY]`** etiketiyle açıkça işaretlenmiştir.

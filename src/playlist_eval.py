@@ -232,6 +232,18 @@ def _compute_summary(df: pd.DataFrame) -> dict:
     }
 
 
+def _term_occurrence_rows(df: pd.DataFrame) -> list[str]:
+    """Terim geçişlerini tüm videolarda toplayıp duyarlılık/kesinlik/F1 satırlarını üretir."""
+    if "term_occ_ref" not in df.columns:
+        return []
+    rows = []
+    for label, tag in (("Ham", "raw"), ("Düzeltilmiş", "fixed")):
+        matched, ref, hyp = (pd.to_numeric(df[c], errors="coerce").sum() for c in (f"term_occ_matched_{tag}", "term_occ_ref", f"term_occ_hyp_{tag}"))
+        if ref and hyp:
+            rows.append(f"| **Terim (Geçiş Toplamı)** | {label} Duyarlılık / Kesinlik / F1 | {matched/ref*100:.1f}% / {matched/hyp*100:.1f}% / {2*matched/(ref+hyp)*100:.1f}% |")
+    return rows
+
+
 def _write_report(
     out_dir: Path,
     playlist_title: str,
@@ -278,6 +290,7 @@ def _write_report(
         f"| **Terim (Manuel Altyazı)** | Ham Terim Doğruluğu | {_fmt_item(mm.get('term_acc_raw'), pct=True)} |",
         f"| **Terim (Manuel Altyazı)** | Düzeltilmiş Terim Doğruluğu | {_fmt_item(mm.get('term_acc_fixed'), pct=True)} |",
         f"| **Terim (Tüm Altyazılar)** | Düzeltilmiş Terim Doğruluğu | {_fmt_item(m.get('term_acc_fixed'), pct=True)} |",
+        *_term_occurrence_rows(df),
         f"| **ASR (Referanssız)** | Ortalama Segment Log-Prob | {_fmt_item(m.get('avg_logprob'))} |",
         f"| **ASR (Referanssız)** | Düşük Güvenli Segment Oranı | {_fmt_item(m.get('low_conf_ratio'), pct=True)} |",
         f"| **ASR (Referanssız)** | Tekrar / Döngü Oranı | {_fmt_item(m.get('repetition_ratio'), pct=True)} |",
@@ -362,9 +375,11 @@ def _save_outputs_and_report(out_dir: Path, playlist_title: str, playlist_url: s
     # Eğer manual_eval.csv zaten doldurulmuşsa insan puanlarını koru
     manual_csv = out_dir / "manual_eval.csv"
     prev_manual = {}
+    prev_sample: set[str] = set()
     if manual_csv.exists():
         try:
             pm = pd.read_csv(manual_csv)
+            prev_sample = set(pm.loc[pm["sample_for_review"] == "EVET", "video_id"])
             for _, row in pm.iterrows():
                 prev_manual[row["video_id"]] = {
                     c: row[c] for c in (
@@ -375,7 +390,8 @@ def _save_outputs_and_report(out_dir: Path, playlist_title: str, playlist_url: s
         except Exception:
             pass
 
-    sample_ids = _build_stratified_sample_ids(df, sample_size)
+    # Elle inceleme listesi metrikler değişse de sabit kalmalı
+    sample_ids = prev_sample if len(prev_sample) == sample_size else _build_stratified_sample_ids(df, sample_size)
     manual_cols = [
         "index", "video_id", "title", "duration_min", "language", "status",
         "output_file", "caption_is_auto", "caption_wer", "term_acc_fixed",

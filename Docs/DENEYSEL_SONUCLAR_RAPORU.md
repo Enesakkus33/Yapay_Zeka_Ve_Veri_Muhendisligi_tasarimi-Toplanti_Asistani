@@ -1,3 +1,5 @@
+> **Düzeltme notu (23.12.2026):** Bu belge projenin eski, toplantı odaklı sürümünü anlatır. İçindeki sayılar güncel sonuç dosyalarıyla doğrulanamamıştır; güncel sonuçlar için `README.md` dosyasına bakın.
+
 # 📊 Deneysel Değerlendirme ve Metrik Raporu
 
 **Proje:** Türkçe Toplantılar için Yapay Zeka Destekli Toplantı Asistanı  

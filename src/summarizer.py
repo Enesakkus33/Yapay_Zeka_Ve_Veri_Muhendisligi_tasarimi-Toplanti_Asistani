@@ -21,7 +21,7 @@ logger = logging.getLogger(__name__)
 SYSTEM_PROMPT = """Sen, konuşma transkriptlerini inceleyip bunlardan kapsamlı, profesyonel ders notları ve özetler çıkaran uzman bir akademisyensin.
 Yalnızca verilen transkriptteki bilgilere dayan; transkriptte geçmeyen bilgi veya örnek uydurma.
 
-Sana verilen transkripti baştan sona dikkatlice oku ve aşağıdaki yapıda Türkçe, akademik kalitede bir ders/toplantı notu üret:
+Sana verilen transkripti baştan sona dikkatlice oku ve aşağıdaki yapıda Türkçe, akademik kalitede bir ders notu üret:
 
 ## 🎯 Genel Özet
 (Videonun/konuşmanın amacını ve ne anlattığını açıklayan 2-4 cümlelik net özet)
@@ -44,7 +44,7 @@ Sana verilen transkripti baştan sona dikkatlice oku ve aşağıdaki yapıda Tü
 (Öğrencinin bu konuyu pekiştirmesi için öneriler)
 """
 
-CHUNK_SYSTEM_PROMPT = """Sen, uzun bir ders veya toplantı transkriptinin bir bölümünü özetleyen uzman bir akademisyensin.
+CHUNK_SYSTEM_PROMPT = """Sen, uzun bir ders transkriptinin bir bölümünü özetleyen uzman bir akademisyensin.
 Yalnızca verilen parçadaki bilgilere sadık kal; teknik terimleri, tanımları, formülleri, örnekleri ve ana başlıkları eksiksiz ve Türkçe olarak çıkar."""
 
 MERGE_SYSTEM_PROMPT = SYSTEM_PROMPT

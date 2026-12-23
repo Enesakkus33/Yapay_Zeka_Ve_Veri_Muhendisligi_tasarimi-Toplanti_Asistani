@@ -1,0 +1,28 @@
+{
+ "ozet": {
+  "n": 46.0,
+  "dogru_ort": 0.8119,
+  "dogru_med": 0.8172,
+  "dogru_min": 0.7318,
+  "dogru_p95": 0.8431,
+  "yanlis_ort": 0.602,
+  "yanlis_p95": 0.693,
+  "yanlis_maks": 0.8137,
+  "ilk_sira": 45.0,
+  "ilk_uc": 46.0,
+  "en_kotu_sira": 2.0
+ },
+ "not": {
+  "n": 46.0,
+  "dogru_ort": 0.8492,
+  "dogru_med": 0.853,
+  "dogru_min": 0.7768,
+  "dogru_p95": 0.8747,
+  "yanlis_ort": 0.6283,
+  "yanlis_p95": 0.7239,
+  "yanlis_maks": 0.8551,
+  "ilk_sira": 46.0,
+  "ilk_uc": 46.0,
+  "en_kotu_sira": 1.0
+ }
+}

@@ -6,6 +6,8 @@ import re
 from collections import Counter
 from difflib import SequenceMatcher
 
+from rapidfuzz.distance import LCSseq, Levenshtein
+
 EXPECTED_NOTE_SECTIONS = [
     ("genel_ozet", r"##\s*[^\n]*genel\s+özet"),
     ("ana_basliklar", r"##\s*[^\n]*işlenen\s+ana\s+başlıklar"),
@@ -22,93 +24,29 @@ _STRUCTURAL_BOLD_LABELS = {
 
 
 def norm(t: str) -> list[str]:
-    cleaned = t.replace("İ", "i").replace("I", "ı").lower()
-    return re.sub(r"[^\w\s]", "", cleaned).split()
+    # shortcut: ı/i ayrımı yok sayılır (İngilizce "In" ile "in" eşleşsin diye); Türkçe ı/i hataları ayrıca ölçülecekse dil parametresi ekle
+    cleaned = t.replace("İ", "i").lower().replace("ı", "i")
+    # Tire boşluk sayılır ("p-value" == "p value"), diğer noktalama silinir
+    return re.sub(r"[^\w\s]", "", re.sub(r"[-–—]", " ", cleaned)).split()
 
 
 def strip_timestamps(text: str) -> str:
     return re.sub(r"\[\d{1,2}:\d{2}(?::\d{2})?\]\s*", "", text)
 
 
-def _levenshtein_2row(a: list[str] | str, b: list[str] | str) -> int:
-    """O(min(N, M)) bellek kullanan Levenshtein mesafesi."""
-    if len(a) < len(b):
-        a, b = b, a
-    prev = list(range(len(b) + 1))
-    for i, ca in enumerate(a, start=1):
-        curr = [i] + [0] * len(b)
-        for j, cb in enumerate(b, start=1):
-            if ca == cb:
-                curr[j] = prev[j - 1]
-            else:
-                curr[j] = 1 + min(prev[j], curr[j - 1], prev[j - 1])
-        prev = curr
-    return prev[-1]
+def _error_rate(ref, hyp) -> float:
+    if not ref:
+        return 0.0 if not hyp else 1.0
+    return Levenshtein.distance(ref, hyp) / len(ref)
 
 
 def wer(ref: str, hyp: str) -> float:
-    r_tokens = norm(ref)
-    h_tokens = norm(hyp)
-    if not r_tokens:
-        return 0.0 if not h_tokens else 1.0
-
-    try:
-        import jiwer
-        return float(jiwer.wer(" ".join(r_tokens), " ".join(h_tokens)))
-    except ImportError:
-        pass
-
-    try:
-        from rapidfuzz.distance import Levenshtein
-        return float(Levenshtein.distance(r_tokens, h_tokens) / len(r_tokens))
-    except Exception:
-        pass
-
-    if len(r_tokens) * len(h_tokens) > 900_000:
-        block = 300
-        total_dist = 0
-        ratio = len(h_tokens) / max(1, len(r_tokens))
-        for start in range(0, len(r_tokens), block):
-            r_blk = r_tokens[start:start + block]
-            h_start = int(round(start * ratio))
-            h_end = int(round((start + block) * ratio))
-            h_blk = h_tokens[h_start:h_end]
-            total_dist += _levenshtein_2row(r_blk, h_blk)
-        return total_dist / len(r_tokens)
-
-    return _levenshtein_2row(r_tokens, h_tokens) / len(r_tokens)
+    return _error_rate(norm(ref), norm(hyp))
 
 
 def cer(ref: str, hyp: str) -> float:
     """Karakter Hata Oranı (Character Error Rate)."""
-    r_str = " ".join(norm(ref))
-    h_str = " ".join(norm(hyp))
-    if not r_str:
-        return 0.0 if not h_str else 1.0
-
-    try:
-        import jiwer
-        return float(jiwer.cer(r_str, h_str))
-    except ImportError:
-        pass
-
-    try:
-        from rapidfuzz.distance import Levenshtein
-        return float(Levenshtein.distance(r_str, h_str) / len(r_str))
-    except Exception:
-        pass
-
-    if len(r_str) * len(h_str) > 900_000:
-        block = 1200
-        total_dist = 0
-        ratio = len(h_str) / max(1, len(r_str))
-        for start in range(0, len(r_str), block):
-            r_blk = r_str[start:start + block]
-            h_blk = h_str[int(round(start * ratio)):int(round((start + block) * ratio))]
-            total_dist += _levenshtein_2row(r_blk, h_blk)
-        return total_dist / len(r_str)
-
-    return _levenshtein_2row(r_str, h_str) / len(r_str)
+    return _error_rate(" ".join(norm(ref)), " ".join(norm(hyp)))
 
 
 def _contains_term(norm_text: str, term: str) -> bool:
@@ -147,6 +85,17 @@ def term_accuracy_detail(ref: str, hyp: str, glossary: list[str]) -> dict:
     }
 
 
+def term_occurrence_counts(ref: str, hyp: str, glossary: list[str]) -> dict:
+    """Terim geçiş sayıları. term_accuracy hatalı eklemeleri görmez; kesinlik bu sayılardan hesaplanır."""
+    r_norm, h_norm = " ".join(norm(ref)), " ".join(norm(hyp))
+    matched = in_ref = in_hyp = 0
+    for key in {" ".join(norm(g)) for g in glossary} - {""}:
+        pat = re.compile(rf"(?<!\w){re.escape(key)}(?!\w)")
+        r, h = len(pat.findall(r_norm)), len(pat.findall(h_norm))
+        matched, in_ref, in_hyp = matched + min(r, h), in_ref + r, in_hyp + h
+    return {"matched": matched, "ref": in_ref, "hyp": in_hyp}
+
+
 def term_accuracy(ref: str, hyp: str, glossary: list[str]) -> float | None:
     return term_accuracy_detail(ref, hyp, glossary)["term_acc"]
 
@@ -156,18 +105,7 @@ def rouge_l_components(ref: str, hyp: str) -> dict:
     if not a or not b:
         return {"precision": 0.0, "recall": 0.0, "f1": 0.0}
 
-    if len(a) * len(b) > 900_000:
-        lcs = sum(block.size for block in SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks())
-    else:
-        short, long_ = (a, b) if len(a) < len(b) else (b, a)
-        prev = [0] * (len(short) + 1)
-        for token in long_:
-            curr = [0] * (len(short) + 1)
-            for j, st in enumerate(short, start=1):
-                curr[j] = prev[j - 1] + 1 if token == st else max(prev[j], curr[j - 1])
-            prev = curr
-        lcs = prev[-1]
-
+    lcs = LCSseq.similarity(a, b)
     if lcs == 0:
         return {"precision": 0.0, "recall": 0.0, "f1": 0.0}
     p, r = lcs / len(b), lcs / len(a)
@@ -455,6 +393,10 @@ def caption_comparison_metrics(
         res["terms_total"] = fix_t["terms_total"]
         res["terms_matched_fixed"] = fix_t["terms_matched"]
         res["missed_terms"] = fix_t["missed_terms"]
+        for tag, hyp in (("raw", clean_hyp), ("fixed", fixed_hyp)):
+            c = term_occurrence_counts(caption_text, hyp, glossary)
+            res[f"term_occ_matched_{tag}"], res[f"term_occ_hyp_{tag}"] = c["matched"], c["hyp"]
+            res["term_occ_ref"] = c["ref"]
 
     return res
 

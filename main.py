@@ -18,6 +18,7 @@ load_dotenv()
 
 from src.extractor import download_audio, transcribe_audio_with_whisper
 from src.summarizer import generate_study_notes
+from src.terms import correct
 
 logging.basicConfig(
     level=logging.INFO,
@@ -55,6 +56,7 @@ def main():
     parser.add_argument("url", help="YouTube video URL'si")
     parser.add_argument("--whisper-model", default="base", help="Whisper model boyutu (varsayılan: base)")
     parser.add_argument("--gemini-model", default=None, help="Gemini model adı (varsayılan: .env)")
+    parser.add_argument("--glossary", default="", help="Düzeltilecek alan terimleri (; ile ayrılmış)")
     parser.add_argument("--output", default="output", help="Çıktı klasörü (varsayılan: ./output)")
     parser.add_argument("--keep-audio", action="store_true", help="İndirilen ses dosyasını silme")
     args = parser.parse_args()
@@ -88,6 +90,10 @@ def main():
         sys.exit(1)
 
     print(f"   ✅ Transkript tamamlandı! Dil: {language.upper()} | Toplam {len(segments)} cümle\n")
+
+    glossary = [g.strip() for g in args.glossary.split(";") if g.strip()]
+    if glossary:
+        full_transcript = "\n".join(correct(line, glossary) for line in full_transcript.splitlines())
 
     # 3. Ders Notu Üretimi (Gemini)
     print("🧠 Adım 3/3: Gemini transkripti inceliyor, ders notu ve özet hazırlanıyor...")

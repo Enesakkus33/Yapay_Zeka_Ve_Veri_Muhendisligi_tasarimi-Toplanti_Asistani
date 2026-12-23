@@ -3,6 +3,7 @@
 - **Playlist URL:** https://www.youtube.com/playlist?list=PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF
 - **Toplam Video:** 50 | **Başarılı:** 1 | **Hatalı:** 49 (**Başarı Oranı:** %2.0)
 - **Diller:** {'tr': 1}
+- **Altyazı Kapsamı:** Manuel (İnsan): 0 | Otomatik: 1
 - **ASR Cihazları:** {'cpu': 1}
 - **Kullanılan LLM Modelleri:** {'gemini-3.5-flash-lite': 1}
 
@@ -10,26 +11,32 @@
 
 | Kategori | Metrik | Sonuç (Ort / Medyan / P95) |
 | :--- | :--- | :--- |
-| **Hız** | RTF (ASR Süresi / Video Süresi) | ort: 0.098 | med: 0.098 | p95: 0.098 |
-| **Hız** | 10 dk Video Başına ASR Süresi (sn) | ort: 58.500 | med: 58.500 | p95: 58.500 |
-| **Hız** | LLM Yanıt Süresi (sn) | ort: 8.200 | med: 8.200 | p95: 8.200 |
-| **ASR (Referanslı)** | Altyazıya Göre WER | ort: 36.0% | med: 36.0% | p95: 36.0% |
-| **ASR (Referanslı)** | Altyazıya Göre ROUGE-L | ort: 0.740 | med: 0.740 | p95: 0.740 |
-| **ASR (Referanssız)** | Ortalama Segment Log-Prob | ort: -0.382 | med: -0.382 | p95: -0.382 |
-| **ASR (Referanssız)** | Düşük Güvenli Segment Oranı | ort: 17.3% | med: 17.3% | p95: 17.3% |
-| **ASR (Referanssız)** | Tekrar / Döngü Oranı | ort: 0.0% | med: 0.0% | p95: 0.0% |
-| **Ders Notu** | Bölüm Bütünlüğü (6 Bölüm) | ort: 100.0% | med: 100.0% | p95: 100.0% |
-| **Ders Notu** | Terim Dayalılık Oranı (Grounding) | ort: 68.6% | med: 68.6% | p95: 68.6% |
-| **Ders Notu** | Özet ROUGE-L (Transkripte Göre) | ort: 0.012 | med: 0.012 | p95: 0.012 |
-| **Ders Notu** | Sıkıştırma Oranı (Not / Transkript) | ort: 0.406 | med: 0.406 | p95: 0.406 |
+| **Hız** | RTF (ASR Süresi / Video Süresi) | ort: 0.098 | med: 0.098 | p95: 0.098 (n=1) |
+| **Hız** | 10 dk Video Başına ASR Süresi (sn) | ort: 58.500 | med: 58.500 | p95: 58.500 (n=1) |
+| **Hız** | 10 dk Video Başına ASR+LLM Süresi (sn, indirme hariç) | ort: 64.008 | med: 64.008 | p95: 64.008 (n=1) |
+| **Hız** | 10 dk Video Başına Toplam Süre (sn, indirme dahil) | ort: 340.863 | med: 340.863 | p95: 340.863 (n=1) |
+| **Hız** | LLM Yanıt Süresi (sn) | ort: 8.200 | med: 8.200 | p95: 8.200 (n=1) |
+| **ASR (Manuel Altyazı)** | Ham WER (Düzeltmesiz) | - |
+| **ASR (Manuel Altyazı)** | Düzeltilmiş WER (`terms.py`) | - |
+| **ASR (Manuel Altyazı)** | Karakter Hata Oranı (CER) | - |
+| **ASR (Tüm Altyazılar)** | Düzeltilmiş WER (`terms.py`) | ort: 30.0% | med: 30.0% | p95: 30.0% (n=1) |
+| **Terim (Manuel Altyazı)** | Ham Terim Doğruluğu | - |
+| **Terim (Manuel Altyazı)** | Düzeltilmiş Terim Doğruluğu | - |
+| **Terim (Tüm Altyazılar)** | Düzeltilmiş Terim Doğruluğu | ort: 0.0% | med: 0.0% | p95: 0.0% (n=1) |
+| **ASR (Referanssız)** | Ortalama Segment Log-Prob | ort: -0.382 | med: -0.382 | p95: -0.382 (n=1) |
+| **ASR (Referanssız)** | Düşük Güvenli Segment Oranı | ort: 17.3% | med: 17.3% | p95: 17.3% (n=1) |
+| **ASR (Referanssız)** | Tekrar / Döngü Oranı | ort: 0.0% | med: 0.0% | p95: 0.0% (n=1) |
+| **Ders Notu** | Bölüm Bütünlüğü (6 Bölüm) | ort: 100.0% | med: 100.0% | p95: 100.0% (n=1) |
+| **Ders Notu (Anlamsal)** | Çapraz/Tek-Dilli Embedding Benzerliği (Özet) | - |
+| **Ders Notu (Anlamsal)** | Çapraz/Tek-Dilli Embedding Benzerliği (Tam Not) | - |
+| **Ders Notu (Sözlüksel)** | Terim Dayalılık Oranı (Grounding) | ort: 73.5% | med: 73.5% | p95: 73.5% (n=1) |
+| **Ders Notu (Sözlüksel)** | Özet ROUGE-L (F1) | ort: 0.014 | med: 0.014 | p95: 0.014 (n=1) |
+| **Ders Notu** | Sıkıştırma Oranı (Not / Transkript) | ort: 0.414 | med: 0.414 | p95: 0.414 (n=1) |
 
 ## 🔎 Dikkat Çeken Videolar (Uç Değerler)
 
-**En Yüksek Düşük-Güvenli Segment Oranına Sahip 5 Video:**
-- `j-H1Ilwup40` (LLM 4.1. Embedding Kavramına giriş, Word2Vec CBoW ve Sk): low_conf=17.3%, rep=0.0%
-
-**En Düşük Terim Dayalılık (Grounding) Oranına Sahip 5 Video:**
-- `j-H1Ilwup40` (LLM 4.1. Embedding Kavramına giriş, Word2Vec CBoW ve Sk): grounding=68.6%, completeness=100%
+**En Yüksek WER Değerine Sahip 5 Video:**
+- `j-H1Ilwup40` (LLM 4.1. Embedding Kavramına giriş, Word2Vec CBoW ): WER=30.0% (auto), term_acc=0.0
 
 ## ❌ Hata Alan Videolar
 
@@ -84,7 +91,7 @@
 - `v3GONrdr4J8` (19.1. LLM Security and Ethics: GuardRails: The Inv): [0;31mERROR:[0m [youtube] v3GONrdr4J8: This video is available to this channel's members on level: Profesyonel Destek (or any higher level). Join this channel to get access to members-only content and other exclusive perks.
 
 ## 📝 Elle Test Adımı
-1. `C:\Users\isikh\Desktop\toplanti_asistani\results\playlist_PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF\manual_eval.csv` dosyasını açın (`sample_for_review == EVET` işaretli videolar önceliklidir).
+1. `results\playlist_PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF\manual_eval.csv` dosyasını açın (`sample_for_review == EVET` işaretli videolar önceliklidir).
 2. `human_transcript_score_1_5`, `human_notes_score_1_5`, `human_hallucination_0_1` (0=yok, 1=var), `human_term_errors`, `human_notes` sütunlarını doldurun.
 3. Birleştirilmiş final rapor için çalıştırın:
-   `python src/playlist_eval.py finalize "C:\Users\isikh\Desktop\toplanti_asistani\results\playlist_PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF"`
+   `python src/playlist_eval.py finalize "results\playlist_PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF"`
