@@ -1,2 +1,2 @@
-﻿index,video_id,ai_transcript_score_1_5,ai_notes_score_1_5,ai_hallucination_0_1,ai_findings
-1,j-H1Ilwup40,2,3,1,"Transkriptte teknik terimler tanınmaz halde (LLM: el elem, yapay sinir ağı: yaparsın rağ, one-hot: Van Hatten). Notlardaki one-hot dezavantajı videoda yok ve anlatılanla çelişiyor. Kelime başına token 1,5 veya 1,25 iken 1-1,25 yazılmış."
+﻿index,video_id,ai_transcript_score_1_5,ai_notes_score_1_5,ai_notes_score_round1_1_5,ai_hallucination_0_1,ai_findings
+1,j-H1Ilwup40,2,3,3,1,"Transkriptte teknik terimler tanınmaz halde (LLM: el elem, yapay sinir ağı: yaparsın rağ, one-hot: Van Hatten). Notlardaki one-hot dezavantajı videoda yok ve anlatılanla çelişiyor. Kelime başına token 1,5 veya 1,25 iken 1-1,25 yazılmış."

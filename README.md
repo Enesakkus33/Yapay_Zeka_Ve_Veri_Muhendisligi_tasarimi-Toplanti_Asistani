@@ -64,7 +64,7 @@ Aynı 15 İngilizce videoda üç sürüm:
 | Yapay zekâ not puanı (1-5) | 4,27 | 4,27 | 4,67 |
 | Uydurma bilgi içeren not | 2/15 | 1/15 | 1/15 |
 
-v1: Whisper `base`. v2: `large-v3-turbo`, terim listesi, not denetimi. v3: v2 ve ekran içeriği. Not puanı farkı istatistiksel olarak anlamlı değildir (v1-v3 p=0,070). Puan gerekçeleri: `ai_eval.csv` dosyaları.
+v1: Whisper `base`. v2: `large-v3-turbo`, terim listesi, not denetimi. v3: v2 ve ekran içeriği. Not puanı farkı istatistiksel olarak anlamlı değildir (v1-v3 p=0,070). v1 notları iki turda puanlandı: yalnızca metne bakan ilk turda ortalama 4,53, video karelerine de bakan ikinci turda 4,27. v2 ve v3 ekran içeriği de dikkate alınarak puanlandığı için tabloda ikinci tur kullanıldı; ilk tur puanlarıyla v1-v3 farkı p=0,69 olur. Puan gerekçeleri: `ai_eval.csv` dosyaları.
 
 Genel hata çözücünün geliştirmede kullanılmayan iki videodaki WER değeri (insan altyazısı): İngilizce %1,89'dan %1,74'e, Türkçe %10,31'den %8,97'ye.
 

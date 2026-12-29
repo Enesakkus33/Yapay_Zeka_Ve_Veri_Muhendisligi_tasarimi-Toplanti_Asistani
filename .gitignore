@@ -46,3 +46,7 @@ results/**/transcripts/
 results/**/outputs/
 results/**/video_cache/
 results/genel_test/cache/
+
+# Kör puanlama anahtarı (değerlendirici görmemeli) ve paketin açık hali
+arkadas_testi_anahtar.csv
+arkadas_testi/
