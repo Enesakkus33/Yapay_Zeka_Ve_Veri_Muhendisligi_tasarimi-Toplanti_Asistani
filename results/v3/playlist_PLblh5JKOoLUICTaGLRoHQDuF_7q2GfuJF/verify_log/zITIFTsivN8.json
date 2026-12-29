@@ -1,0 +1,16 @@
+[
+  {
+    "tur": "terim",
+    "eski_metin": "Çoklu Regresyopn",
+    "yeni_metin": "Çoklu Regresyon",
+    "kanit": "",
+    "sonuc": "uygulandi"
+  },
+  {
+    "tur": "celiski",
+    "eski_metin": "ve $p$-değeri ($p$-value)",
+    "yeni_metin": "ve duyarlılık (recall)",
+    "kanit": "",
+    "sonuc": "kanit_yok"
+  }
+]

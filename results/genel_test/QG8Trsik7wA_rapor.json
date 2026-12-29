@@ -1,0 +1,160 @@
+{
+  "video_id": "QG8Trsik7wA",
+  "title": "Fransız Devrimi (3. Bölüm): Terör Hükümdarlığı (Dünya Tarihi / Orta ve Modern Çağ)",
+  "language": "tr",
+  "llm_sec": 59.2,
+  "model": "gemini-3.5-flash-lite",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.094,
+    "kural": 0.094,
+    "genel": 0.1162
+  },
+  "transcript_fixes": [
+    {
+      "satir": 1,
+      "eski": "Ekim 1789'a geldiğimizde Kadınların Versailles Sarayı'na yürüyüşünün arkasında yatan neden Soyluların ekinleri istiflediklerinden şüphe edilmesiydi Bu sebeple Öfkeli bir halde Versailles'e gidip Soyluları 16. Louis'i ve Marie Antoinette'i Paris'e geri dönmeye zorladılar Sonrasında işler gerginleşmeye devam etti Ve sık sık ayaklanmalar baş gösterdi Kral ne yapacağını bilmiyordu Durumdan da hiç hoşnut değildi",
+      "yeni": "Ekim 1789'a geldiğimizde Kadınların Versailles Sarayı'na yürüyüşünün arkasında yatan neden Soyluların ekinleri istiflediklerinden şüphe edilmesiydi Bu sebeple Öfkeli bir halde Versailles'a gidip Soyluları 16. Louis'i ve Marie Antoinette'i Paris'e geri dönmeye zorladılar Sonrasında işler gerginleşmeye devam etti Ve sık sık ayaklanmalar baş gösterdi Kral ne yapacağını bilmiyordu Durumdan da hiç hoşnut değildi",
+      "gerekce": "Versailles'e kelimesinin yazımı metin bütünlüğünde ve kaynaklarda Versailles'a veya Versailles Sarayı'na şeklindedir ancak konuşma diline ve kaynaklara göre Versailles'a olması gerekir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Versailles'a"
+    },
+    {
+      "satir": 10,
+      "eski": "Fakat kaçan soylular Varende'ye yakalıp Paris'e geri gönderildiler ve Tuyeri de ev hapsine tabi tutuldular.",
+      "yeni": "Fakat kaçan soylular Varennes'e yakalanıp Paris'e geri gönderildiler ve Tuyeri de ev hapsine tabi tutuldular.",
+      "gerekce": "Varende kelimesi tarihi bağlama (Varennes) göre yanlış yazılmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Varennes'e"
+    },
+    {
+      "satir": 13,
+      "eski": "Temmuz 1791'de asiller kaçmaya çalıştılar ve bu kralın tahttan çekilmeye çalışmasıyla eşdeğer bir davranış olarak görüldü. İnsanlar artık kral ve kraliçemiz olmak istemiyorlar ve bizim de krallara ve kraliçelere ihtiyacımız yok dediler. Sonrasında en radikal solcular, özellikle de Jacobenler, Champ de Marrı'da artık asillere ihtiyaç duymadıklarını dile getirmek için toplandılar.",
+      "yeni": "Sonrasında en radikal solcular, özellikle de Jacobenler, Champ de Mars'ta artık asillere ihtiyaç duymadıklarını dile getirmek için toplandılar.",
+      "gerekce": "Champ de Marrı'da ifadesi Champ de Mars Katliamı bağlamına göre hatalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Champ de Mars'ta"
+    },
+    {
+      "satir": 15,
+      "eski": "Sonrasında Ulusal Meclis Champ de Mar'a",
+      "yeni": "Sonrasında Ulusal Meclis Champ de Mars'a",
+      "gerekce": "Champ de Mar'a ifadesi Champ de Mars bağlamına göre eksiktir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Champ de Mars'a"
+    },
+    {
+      "satir": 17,
+      "eski": "Buna da Champ de Mar katliamı denir.",
+      "yeni": "Buna da Champ de Mars katliamı denir.",
+      "gerekce": "Champ de Mar katliamı ifadesi Champ de Mars katliamı olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Champ de Mars katliamı"
+    },
+    {
+      "satir": 19,
+      "eski": "Ağustos'ta Pilnis Deklarasyonu ilan edilmişti hatırlıyorsunuz.",
+      "yeni": "Ağustos'ta Pillnitz Deklarasyonu ilan edilmişti hatırlıyorsunuz.",
+      "gerekce": "Pilnis Deklarasyonu, ekrandaki bilgilere ve tarihsel gerçeğe göre Pillnitz Deklarasyonu olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Pillnitz Deklarasyonu"
+    },
+    {
+      "satir": 21,
+      "eski": "halkın paranoyak bir düşünce yapısına geçmesine neden oldu. Şimdi bütün bunlar olurken birkaç yıl önce yaşanan Sermain du Jodepome olayını hatırlayabilirsiniz. Orada yeni bir hükümet kurulmuştu. Sonuçta 1791'de Ulusal Meclis söz verdiği gibi bir anayasa çıkardı ve bu anayasaya göre Fransa Meşruti Monarşi ile yönetilecekti. Ulusal Meclis halka bir kral olacağını ancak bu kralın baskın bir etkisinden",
+      "yeni": "halkın paranoyak bir düşünce yapısına geçmesine neden oldu. Şimdi bütün bunlar olurken birkaç yıl önce yaşanan Jeu de paume olayını hatırlayabilirsiniz. Orada yeni bir hükümet kurulmuştu. Sonuçta 1791'de Ulusal Meclis söz verdiği gibi bir anayasa çıkardı ve bu anayasaya göre Fransa Meşruti Monarşi ile yönetilecekti. Ulusal Meclis halka bir kral olacağını ancak bu kralın baskın bir etkisinden",
+      "gerekce": "Sermain du Jodepome ifadesi Tennis Court Oath (Jeu de paume) olayının yanlış duyulmuş halidir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Jeu de paume"
+    },
+    {
+      "satir": 30,
+      "eski": "Hükümet kurmak için yemin edilmişti. Ama işler Fransa'da özellikle de Paris'te karışmaya başlamıştı. İhtilal Paris ve Versailles'de neler yaşandığına odaklanmaya başlamıştı ve bu durum adeta bir gösteri halini aldı. Bazı ihtilalciler meşruti monarşiden de fazlasını istiyorlardı. Onlar bir cumhuriyet sahibi olmayı düşünüyorlardı. Bunu Şam de Mar katliamında da gördük. İnsanlar cumhuriyet yönetimi için imza atıyorlar.",
+      "yeni": "Bazı ihtilalciler meşruti monarşiden de fazlasını istiyorlardı. Onlar bir cumhuriyet sahibi olmayı düşünüyorlardı. Bunu Champ de Mars katliamında da gördük. İnsanlar cumhuriyet yönetimi için imza atıyorlar.",
+      "gerekce": "Şam de Mar katliamında ifadesi Champ de Mars katliamı olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Şam de Mar"
+    },
+    {
+      "satir": 71,
+      "eski": "Asil ailelerin kaldığı Tuyeria'ya gittiler.",
+      "yeni": "Asil ailelerin kaldığı Tuyeri'ye gittiler.",
+      "gerekce": "Ekran içeriğinde ve metnin diğer yerlerinde (örn. 10. satır) 'Tuyeri' olarak geçen yer adının 'Tuyeria' şeklinde yanlış yazılması düzeltildi.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Tuyeri'ye"
+    },
+    {
+      "satir": 72,
+      "eski": "Tam buradaki bu resim ihtilalin resmi. Jacobenlerin Tuyeria gelişine konu alıyor.",
+      "yeni": "Tam buradaki bu resim ihtilalin resmi. Jacobenlerin Tuyeri gelişine konu alıyor.",
+      "gerekce": "Ekran içeriğinde ve metnin diğer yerlerinde (örn. 10. satır) 'Tuyeri' olarak geçen yer adının 'Tuyeria' şeklinde yanlış yazılması düzeltildi.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Tuyeri'ye"
+    },
+    {
+      "satir": 85,
+      "eski": "Buna Valmi çıkmaz dediler ve bunun kimin kazandığı belirli değildi.",
+      "yeni": "Buna Valmy çıkmazı dediler ve bunun kimin kazandığı belirli değildi.",
+      "gerekce": "Ekran içeriğinde 'Valmy Çıkmazı' olarak geçen ifadenin 'Valmi çıkmaz' şeklinde hatalı yazılması düzeltildi.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Valmy çıkmazı"
+    },
+    {
+      "satir": 89,
+      "eski": "Bu şu an 1792 Eylülü, Valmi Çıkmazı oldu. Ulusal Meclis, Valmi Çıkmazı'ndan sonra yeni bir hükümet oluşturacağız dedi. 1791'deki hükümet bir yıl kadar sürdü. Yeni bir hükümet kurmayı amaçlıyorlardı. 16. Louis'nin hapsedilmesinin ardından yaşanan kan dökme ve diğer her türlü kargaşa ve ayaklanmalar bir yıl sonra olacakların bir sezdirmesiydi.",
+      "yeni": "Bu şu an 1792 Eylülü, Valmy Çıkmazı oldu. Ulusal Meclis, Valmy Çıkmazı'ndan sonra yeni bir hükümet oluşturacağız dedi. 1791'deki hükümet bir yıl kadar sürdü. Yeni bir hükümet kurmayı amaçlıyorlardı. 16. Louis'nin hapsedilmesinin ardından yaşanan kan dökme ve diğer her türlü kargaşa ve ayaklanmalar bir yıl sonra olacakların bir sezdirmesiydi.",
+      "gerekce": "Ekran içeriğinde 'Valmy Çıkmazı' olarak geçen ifadenin 'Valmi Çıkmazı' şeklinde hatalı yazılması düzeltildi.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Valmy Çıkmazı"
+    },
+    {
+      "satir": 90,
+      "eski": "Unutmayın ki Ocak 1793'te Kral'ı hapsettiler ve Kral'ı geri getirme planı yapanlara savaş açtılar.",
+      "yeni": "Unutmayın ki Ocak 1793'te Kral'ı idam ettiler ve Kral'ı geri getirme planı yapanlara savaş açtılar.",
+      "gerekce": "Bağlama göre (16. Louis Ocak 1793'te idam edildi/hapsedildi) ifade düzeltildi.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Kral'ı idam ettiler"
+    },
+    {
+      "satir": 95,
+      "eski": "O Zamanlarda İnsanları Acı Çekmeleri İçin Değil Ölmeleri İçin Öldürüyoruz Diyorlardı Biz Bu Çok İnsancıl Alete Giyotin Diyeceğiz Şu Kısım İnsanın Kafasını Hızlıca Koparmak İçin Kullanılan Bir Keski Ve Bu Sistem Üste Resmini Gördüğünüz Fizikçi Tarafından İcat Edildi Fakat Bu Mekanizmayı İlk Deneyen Önemli İnsanlardan Biri 16. Lüye Oldu Şubat 1793'te İnsanlar Hala Açtı İhtilali Yaymaya",
+      "yeni": "O Zamanlarda İnsanları Acı Çekmeleri İçin Değil Ölmeleri İçin Öldürüyoruz Diyorlardı Biz Bu Çok İnsancıl Alete Giyotin Diyeceğiz Şu Kısım İnsanın Kafasını Hızlıca Koparmak İçin Kullanılan Bir Keski Ve Bu Sistem Üste Resmini Gördüğünüz Fizikçi Tarafından İcat Edildi Fakat Bu Mekanizmayı İlk Deneyen Önemli İnsanlardan Biri 16. Louis Oldu Şubat 1793'te İnsanlar Hala Açtı İhtilali Yaymaya",
+      "gerekce": "Videodaki çeviride 16. Louis'nin adı '16. Lüye' olarak yanlış yazılmıştır.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: 16. Louis"
+    },
+    {
+      "satir": 97,
+      "eski": "Şimdi Nasıl Olur Da Tek Bir İhtilalci Ülke Olan Fransa Bütün Bu Devletlere Karşı Kendini Koruyor Bunun Cevabı Da İhtilalci Hükümetin Şubat Ayında Le Ve En Mas'ı İlan Etmesinin Altında Yatıyor Le Ve En Mas Yani Genel Seferberlik Genel Seferberlik Bu Aslında Bizim Zorunlu Askerlik Diye Bildiğimiz Kavramın İlk Versiyonu İmkanları Bunun İçin Yeterliydi Dediler Ki Fransa'daki Sıhhatli Ve Bekar Genel Seferberlik",
+      "yeni": "Şimdi Nasıl Olur Da Tek Bir İhtilalci Ülke Olan Fransa Bütün Bu Devletlere Karşı Kendini Koruyor Bunun Cevabı Da İhtilalci Hükümetin Şubat Ayında Levée en masse'ı İlan Etmesinin Altında Yatıyor Levée en masse Yani Genel Seferberlik Genel Seferberlik Bu Aslında Bizim Zorunlu Askerlik Diye Bildiğimiz Kavramın İlk Versiyonu İmkanları Bunun İçin Yeterliydi Dediler Ki Fransa'daki Sıhhatli Ve Bekar Genel Seferberlik",
+      "gerekce": "Fransızca 'Levée en masse' terimi konuşma tanımada hatalı yazılmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Levée en masse'ı"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 41,
+      "eski": "*   **Sosyal Güvenlik Komitesi:** Huzursuzluklar ve kral yanlısı ayaklanmalar nedeniyle 1792'de (fiili hükümet haline gelen) **Sosyal Güvenlik Komitesi** kuruşmuştur.",
+      "yeni": "*   **Sosyal Güvenlik Komitesi:** Huzursuzluklar ve kral yanlısı ayaklanmalar nedeniyle 1793'te (fiili hükümet haline gelen) **Sosyal Güvenlik Komitesi** kuruşmuştur.",
+      "gerekce": "Kaynak metne göre Sosyal Güvenlik Komitesi 1792'de değil 1793'te kurulmuştur.",
+      "sonuc": "reddedildi",
+      "hakem": "Kaynak metinde 13:34 zaman damgasında Sosyal Güvenlik Komitesi'nin 1792'de kurulduğu açıkça belirtilmektedir. Editörün önerdiği 1793 yılı kaynakla çelişmektedir."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 1377,
+    "compression_ratio": 0.7484,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 7,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 32,
+    "grounding_rate": 0.875,
+    "summary_rouge_l": 0.0148,
+    "summary_rouge_l_precision": 0.2857,
+    "is_cross_lingual": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ogeler": [
+    {
+      "zaman": "06:42",
+      "tur": "formul",
+      "icerik": "\\sqrt{x^{2} + y^{2}}"
+    },
+    {
+      "zaman": "07:57",
+      "tur": "formul",
+      "icerik": "\\sqrt{x^{2} + y^{2} + z^{2}}"
+    },
+    {
+      "zaman": "07:57",
+      "tur": "formul",
+      "icerik": "\\sqrt{x^{2} + y^{2} + z^{2} + a^{2}}"
+    }
+  ],
+  "meta": {
+    "slide_frames": 27,
+    "slide_items": 3,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 11.05
+  }
+}

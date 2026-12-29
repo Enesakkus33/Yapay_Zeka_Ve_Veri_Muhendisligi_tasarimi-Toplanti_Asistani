@@ -1,0 +1,49 @@
+{
+  "video_id": "fFeV8WxIZLk",
+  "title": "The life cycle of a neutron star - David Lunney",
+  "language": "en",
+  "llm_sec": 28.7,
+  "model": "gemini-3.5-flash-lite",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0189,
+    "kural": 0.0189,
+    "genel": 0.0174
+  },
+  "transcript_fixes": [
+    {
+      "satir": 25,
+      "eski": "compressed",
+      "yeni": "compress",
+      "gerekce": "Önceki satırdaki cümlenin devamı 'compress down to neutron stars' şeklindedir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: compressed down to neutron stars that are only about 25 kilometers across.",
+      "akustik": 0.58
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 46,
+      "eski": "G_{\\mu\\nu} R - g_{\\mu\\nu} \\Lambda = - \\frac{8 \\pi G}{c^4} T_{\\mu\\nu}",
+      "yeni": "G_{\\mu\\nu} - g_{\\mu\\nu} \\Lambda = - \\frac{8 \\pi G}{c^4} T_{\\mu\\nu}",
+      "gerekce": "Kaynak ekrandaki formül G_{\\mu\\nu} - g_{\\mu\\nu} \\Lambda = - \\frac{8 \\pi G}{c^4} T_{\\mu\\nu} şeklindedir, aradaki fazla R harfi hatalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "Kaynak ekrandaki Einstein alan denkleminde R terimi tensor indisleri olmadan araya girmemiştir, metindeki formül hatalıdır ve düzeltilmelidir."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 968,
+    "compression_ratio": 1.3888,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 3,
+    "grounding_rate": 1.0,
+    "summary_rouge_l": 0.0133,
+    "summary_rouge_l_precision": 0.0877,
+    "is_cross_lingual": true
+  }
+}

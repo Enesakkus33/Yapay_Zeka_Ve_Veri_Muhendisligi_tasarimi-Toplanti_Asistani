@@ -12,6 +12,7 @@ import re
 import json
 import time
 import logging
+import math
 from pathlib import Path
 from dataclasses import dataclass, field
 from typing import Any
@@ -31,6 +32,16 @@ try:
 except Exception:
     pass
 # -----------------------------------------------------------
+
+# pip ile kurulan nvidia-cublas-cu12 kütüphanesini Windows'ta CTranslate2'nin bulabileceği yere ekle
+if os.name == "nt":
+    import sysconfig
+    _cublas_dir = Path(sysconfig.get_paths()["purelib"]) / "nvidia" / "cublas" / "bin"
+    if _cublas_dir.is_dir():
+        os.add_dll_directory(str(_cublas_dir))
+        os.environ["PATH"] = f"{_cublas_dir}{os.pathsep}{os.environ.get('PATH', '')}"
+
+DEFAULT_WHISPER_MODEL = "large-v3-turbo"
 
 _MODEL_CACHE: dict[tuple[str, str, str], Any] = {}
 _CUDA_RUNTIME_BROKEN: bool = False
@@ -321,6 +332,18 @@ def fetch_video_captions_cached(
     return None
 
 
+def fetch_description(url: str) -> str:
+    """Videonun açıklama metni; alınamazsa boş metin."""
+    import yt_dlp
+
+    try:
+        with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True, "color": "no_color"}) as ydl:
+            return (ydl.extract_info(url, download=False) or {}).get("description") or ""
+    except Exception as e:
+        logger.warning(f"[Extractor] Video açıklaması alınamadı: {e}")
+        return ""
+
+
 def download_audio(
     url: str,
     output_dir: Path | None = None,
@@ -396,11 +419,18 @@ def download_audio(
         },
     }, cookies_from_browser=cookies_from_browser, cookies_file=cookies_file)
 
-    with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-        info = ydl.extract_info(url, download=True)
-        title = (info or {}).get("title", video_id)
-        duration_sec = float((info or {}).get("duration") or 0)
-        duration = int(duration_sec // 60)
+    try:
+        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+            info = ydl.extract_info(url, download=True)
+    except yt_dlp.utils.DownloadError as e:
+        # android istemcisi bazı videolarda ses biçimi vermiyor
+        logger.warning(f"[Extractor] android istemcisi başarısız, varsayılan istemci deneniyor: {e}")
+        ydl_opts.pop("extractor_args")
+        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+            info = ydl.extract_info(url, download=True)
+    title = (info or {}).get("title", video_id)
+    duration_sec = float((info or {}).get("duration") or 0)
+    duration = int(duration_sec // 60)
 
     _write_meta(meta_file, {
         "video_id": video_id,
@@ -465,6 +495,7 @@ def transcribe_audio_detailed(
     language: str | None = None,
     vad_filter: bool = True,
     initial_prompt: str | None = None,
+    hotwords: str | None = None,
     video_id: str = "",
     title: str = "",
 ) -> TranscribeResult:
@@ -485,6 +516,9 @@ def transcribe_audio_detailed(
             kwargs["language"] = language
         if initial_prompt:
             kwargs["initial_prompt"] = initial_prompt
+        if hotwords:
+            # initial_prompt yalnızca ilk pencereyi etkiler; hotwords her pencerede ipucu verir
+            kwargs["hotwords"] = hotwords
 
         segments_iter, info = target_model.transcribe(audio_path, **kwargs)
         segs: list[dict] = []
@@ -547,14 +581,35 @@ def transcribe_audio_detailed(
     )
 
 
+def acoustic_scores(audio, language: str, start: float, end: float, texts: list[str], model_size: str = DEFAULT_WHISPER_MODEL) -> list[float]:
+    """
+    Her metnin, sesin [start, end] bölümüne uyma log-olasılığını (toplam) Whisper ile hesaplar; yüksek olan daha uyumludur.
+    audio: faster_whisper.audio.decode_audio çıktısı (16 kHz). En çok 30 sn'lik bölüm kullanılır.
+    """
+    from faster_whisper.audio import pad_or_trim
+    from faster_whisper.tokenizer import Tokenizer
+
+    model, _, _ = get_whisper_model(model_size)
+    clip = audio[int(max(0.0, start) * 16000):int(min(end, start + 30) * 16000)]
+    encoded = model.encode(pad_or_trim(model.feature_extractor(clip), 3000))
+    tokenizer = Tokenizer(model.hf_tokenizer, True, task="transcribe", language=language)
+    frames = min(3000, len(clip) // 160)
+    scores = []
+    for text in texts:
+        aligned = model.model.align(encoded, tokenizer.sot_sequence, [tokenizer.encode(" " + text.strip())], frames)[0]
+        scores.append(sum(math.log(max(p, 1e-10)) for p in aligned.text_token_probs))
+    return scores
+
+
 def transcribe_audio_with_whisper(
     audio_path: str,
     model_size: str = "base",
     device: str = "auto",
+    hotwords: str | None = None,
 ) -> tuple[str, str, list[dict]]:
     """
     Geriye dönük uyumlu arayüz.
     Döner: (language, full_transcript_text, segments_list)
     """
-    res = transcribe_audio_detailed(audio_path=audio_path, model_size=model_size, device=device)
+    res = transcribe_audio_detailed(audio_path=audio_path, model_size=model_size, device=device, hotwords=hotwords)
     return res.language, res.full_transcript_text, res.segments

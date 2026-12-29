@@ -1,0 +1,9 @@
+[
+  {
+    "tur": "celiski",
+    "eski_metin": "Dalgalı çizginin eğitim setine çok iyi uymasFinal ancak test setine uymaması durumuna aşırı öğrenme (**overfit**) denir.",
+    "yeni_metin": "Dalgalı çizginin eğitim setine çok iyi uyması ancak test setine uymaması durumuna aşırı öğrenme (**overfit**) denir.",
+    "kanit": "Because the squiggly line fits the training set really well, but not the testing set, We say that the squiggly line is overfit",
+    "sonuc": "uygulandi"
+  }
+]

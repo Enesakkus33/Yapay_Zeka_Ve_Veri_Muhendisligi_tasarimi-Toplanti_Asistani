@@ -44,3 +44,5 @@ Thumbs.db
 results/**/audio_cache/
 results/**/transcripts/
 results/**/outputs/
+results/**/video_cache/
+results/genel_test/cache/

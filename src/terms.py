@@ -24,10 +24,17 @@ def _squash(s: str) -> str:
     return re.sub(r"[\s-]", "", s)
 
 
-def _is_false_match(chunk: str, term: str) -> bool:
+def _stem(word: str) -> str:
+    return re.sub(r"(?:ality|ing|ers|ed|er|es|s)$", "", re.sub(r"['’]s$", "", word))
+
+
+def _is_false_match(chunk: str, term: str, vocab: frozenset[str] = frozenset()) -> bool:
     """Karakter benzerliği yüksek olsa da terimin yanlış yazımı olmayan dilimleri eler."""
     if _squash(chunk) == _squash(term):
         return False
+    # Cümle sınırını aşan dilim terim olamaz: "regression. There"
+    if re.search(r"[.!?]\s", chunk):
+        return True
     c, t = re.split(r"[\s-]+", chunk), re.split(r"[\s-]+", term)
     # Çoğul biçim zaten doğrudur: "decision trees", "confusion matrices"
     if chunk in (term + "s", term + "es") or (term.endswith("ix") and chunk == term[:-2] + "ices"):
@@ -37,6 +44,17 @@ def _is_false_match(chunk: str, term: str) -> bool:
         return True
     if len(c) == len(t) == 1 and term.startswith(chunk):
         return True
+    # Terim zaten doğru yazılmış, yanındaki kelime yutulacak: "1-specificity", "cross-validation on"
+    if len(c) > len(t) and (c[:len(t)] == t or c[-len(t):] == t):
+        return True
+    if len(c) == len(t):
+        # Yalnızca çekim farkı var: "transformed" / "transformer", "embeddingden" / "embedding"
+        if all(a == b or (len(_stem(a)) >= 4 and _stem(a) == _stem(b)) or
+               (len(b) >= 4 and a.startswith(b) and len(a) - len(b) >= 2) for a, b in zip(c, t)):
+            return True
+        # Farklı bir sözlük terimi: "elastic regression" / "logistic regression"
+        if any(a != b and a in vocab for a, b in zip(c, t)):
+            return True
     # Kelimelerden biri hiç benzemiyor: "regression to" / "regression tree"
     return len(c) == len(t) and any(_ratio(a, b) < 60 for a, b in zip(c, t))
 
@@ -64,6 +82,7 @@ def correct(text: str, glossary: list[str], threshold: int = 85) -> str:
         if wc == 1 and len(g_low) >= 7:
             compound_single.append((g_low, g_clean))
 
+    vocab = frozenset(w for g_low in seen for w in re.split(r"[\s-]+", g_low))
     n_max = max(by_len.keys(), default=1)
     if compound_single:
         n_max = max(n_max, 2)
@@ -98,7 +117,7 @@ def correct(text: str, glossary: list[str], threshold: int = 85) -> str:
             cand_lows = [c[0] for c in pool]
             eff_thr = 95 if (n == 1 and len(chunk) <= 4) else threshold
             hit = _match(chunk, cand_lows, eff_thr)
-            if hit and not _is_false_match(chunk.lower(), hit[0]):
+            if hit and not _is_false_match(chunk.lower(), hit[0], vocab):
                 idx = cand_lows.index(hit[0])
                 canonical = pool[idx][1]
                 should_case_fix = any(c.isupper() for c in canonical) and chunk != canonical

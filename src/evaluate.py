@@ -6,6 +6,7 @@ import re
 from collections import Counter
 from difflib import SequenceMatcher
 
+from rapidfuzz import fuzz
 from rapidfuzz.distance import LCSseq, Levenshtein
 
 EXPECTED_NOTE_SECTIONS = [
@@ -296,6 +297,37 @@ def _is_term_grounded(alts: list[list[str]], tx_norm_str: str, tx_word_set: set[
     return False
 
 
+def topic_coverage(notes_text: str, min_words: int = 15) -> dict:
+    """
+    "İşlenen Ana Başlıklar" listesindeki her konunun "Kapsamlı Notlar" altında en az min_words kelimelik
+    bir bölümde işlenip işlenmediğini ölçer. Eşleşme sözcükseldir: listeye hiç alınmayan konuyu göremez,
+    bambaşka sözcüklerle anlatılan konuyu eksik sayabilir.
+    """
+    def section(name: str) -> str:
+        m = re.search(rf"^##\s[^\n]*{name}[^\n]*\n(.*?)(?=^##\s|\Z)", notes_text, flags=re.I | re.S | re.M)
+        return m.group(1) if m else ""
+
+    topics = [" ".join(norm(t)) for t in re.findall(r"^(?:\d+[.)]|[-*])\s+(.+)$", section("işlenen ana başlıklar"), flags=re.M)]
+    parts = re.split(r"^#{3,4}\s+(.+)$", section("kapsamlı notlar"), flags=re.M)
+    bodies = [(" ".join(norm(h)), norm(b)) for h, b in zip(parts[1::2], parts[2::2]) if len(norm(b)) >= min_words]
+
+    def covered(topic: str) -> bool:
+        # Türkçe ekler nedeniyle sözcükler ilk 5 harfleriyle karşılaştırılır
+        stems = {w[:5] for w in topic.split() if len(w) >= 4}
+        return any(
+            fuzz.token_set_ratio(topic, h) >= 70
+            or (stems and len(stems & {w[:5] for w in h.split() + b}) / len(stems) >= 0.75)
+            for h, b in bodies
+        )
+
+    missing = [t for t in topics if not covered(t)]
+    return {
+        "topics_listed": len(topics),
+        "topic_coverage": round(1 - len(missing) / len(topics), 4) if topics else None,
+        "missing_topics": missing,
+    }
+
+
 def notes_quality_metrics(transcript_text: str, notes_text: str, transcript_lang: str = "tr") -> dict:
     """
     Üretilen ders notunun yapısal bütünlüğünü, sıkıştırma oranını,
@@ -343,6 +375,7 @@ def notes_quality_metrics(transcript_text: str, notes_text: str, transcript_lang
         "compression_ratio": round(notes_words / max(1, tx_words), 4),
         "section_completeness": round(section_completeness, 4),
         "missing_sections": missing,
+        **topic_coverage(notes_text),
         "key_terms_checked": len(term_groups),
         "grounding_rate": round(grounding_rate, 4) if grounding_rate is not None else None,
         "summary_rouge_l": rl_comp["f1"],

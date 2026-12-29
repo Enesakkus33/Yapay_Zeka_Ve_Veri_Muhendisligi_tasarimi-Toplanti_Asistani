@@ -1,0 +1,9 @@
+[
+  {
+    "tur": "terim",
+    "eski_metin": "StandardScaler.fit_transform()",
+    "yeni_metin": "`standard scaler fit underscore transform` yerine transkriptte belirtilen biçimiyle `standard scaler fit underscore transform` geçmektedir, ancak kod ifadesi olarak `standard_scaler.fit_transform()` veya metne uygun olarak standart scaler fit underscore transform",
+    "kanit": "Alternatively, we could have used standard scaler fit underscore transform.",
+    "sonuc": "sesli_okunus"
+  }
+]

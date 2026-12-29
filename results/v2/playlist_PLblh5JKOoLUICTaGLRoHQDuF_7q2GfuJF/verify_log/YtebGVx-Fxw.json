@@ -1,0 +1,9 @@
+[
+  {
+    "tur": "celiski",
+    "eski_metin": "Düşük olasılıklı turunçgil şaşkınlığı yüksek olsa da olasılık düşük olduğu için toplam entropi mavi tavuğun şaşkınlığına yaklaşır.",
+    "yeni_metin": "Düşük olasılıklı turuncu tavuk şaşkınlığı yüksek olsa da olasılık düşük olduğu için toplam entropi mavi tavuğun şaşkınlığına yaklaşır.",
+    "kanit": "In this case, the surprise for picking up an orange chicken is relatively high, but the probability of it happening is so low that the total entropy is much closer to the surprise associated with picking up a blue chicken.",
+    "sonuc": "uygulandi"
+  }
+]

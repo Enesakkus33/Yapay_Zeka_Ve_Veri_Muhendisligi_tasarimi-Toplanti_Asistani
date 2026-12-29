@@ -1,0 +1,16 @@
+[
+  {
+    "tur": "terim",
+    "eski_metin": "korumalı değişkenlerin",
+    "yeni_metin": "korelasyonlu değişkenlerin",
+    "kanit": "",
+    "sonuc": "uygulandi"
+  },
+  {
+    "tur": "terim",
+    "eski_metin": "bir specificity",
+    "yeni_metin": "bir s",
+    "kanit": "We use the list of fits list and fit.name to pass a specificity to the predict function",
+    "sonuc": "metin_bulunamadi"
+  }
+]

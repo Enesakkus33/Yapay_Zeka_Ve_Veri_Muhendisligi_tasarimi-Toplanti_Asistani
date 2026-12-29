@@ -1,0 +1,136 @@
+{
+  "ogeler": [
+    {
+      "zaman": "01:12",
+      "tur": "formul",
+      "icerik": "\\text{the sum of the squared residuals} + \\lambda_{1} \\times (|\\text{variable}_{1}| + ... + |\\text{variable}_{x}|) + \\lambda_{2} \\times (\\text{variable}_{1}^{2} + ... + \\text{variable}_{x}^{2})"
+    },
+    {
+      "zaman": "02:00",
+      "tur": "formul",
+      "icerik": "\\text{the sum of the squared residuals} + \\lambda \\times [(1) \\times (\\text{variable}_{1}^{2} + ... + \\text{variable}_{x}^{2})]"
+    },
+    {
+      "zaman": "02:06",
+      "tur": "formul",
+      "icerik": "\\text{the sum of the squared residuals} + \\lambda \\times (\\text{variable}_{1}^{2} + ... + \\text{variable}_{x}^{2})"
+    },
+    {
+      "zaman": "02:27",
+      "tur": "formul",
+      "icerik": "\\text{the sum of the squared residuals} + \\lambda \\times [\\alpha \\times (|\\text{variable}_{1}| + ... + |\\text{variable}_{x}|) + (1-\\alpha) \\times (\\text{variable}_{1}^{2} + ... + \\text{variable}_{x}^{2})]"
+    },
+    {
+      "zaman": "02:45",
+      "tur": "formul",
+      "icerik": "\\text{the sum of the squared residuals} + 0 \\times [\\alpha \\times (|\\text{variable}_{1}| + ... + |\\text{variable}_{x}|) + (1-\\alpha) \\times (\\text{variable}_{1}^{2} + ... + \\text{variable}_{x}^{2})]"
+    },
+    {
+      "zaman": "03:00",
+      "tur": "formul",
+      "icerik": "\\text{the sum of the squared residuals} + \\lambda \\times [\\alpha \\times |\\text{variable}_{1}| + ... + |\\text{variable}_{x}| + (1-\\alpha) \\times \\text{variable}_{1}^{2} + ... + \\text{variable}_{x}^{2}]"
+    },
+    {
+      "zaman": "03:48",
+      "tur": "kod",
+      "icerik": "> library(glmnet)\\n> set.seed(42)"
+    },
+    {
+      "zaman": "04:09",
+      "tur": "kod",
+      "icerik": "> library(glmnet)\\n> set.seed(42)\\n> \\n> n <- 1000\\n> p <- 5000\\n> real_p <- 15"
+    },
+    {
+      "zaman": "04:27",
+      "tur": "kod",
+      "icerik": "> library(glmnet)\\n> set.seed(42)\\n> \\n> n <- 1000\\n> p <- 5000\\n> real_p <- 15\\n> \\n> x <- matrix(rnorm(n*p), nrow=n, ncol=p)"
+    },
+    {
+      "zaman": "05:09",
+      "tur": "kod",
+      "icerik": "> library(glmnet)\\n> set.seed(42)\\n> \\n> n <- 1000\\n> p <- 5000\\n> real_p <- 15\\n> \\n> x <- matrix(rnorm(n*p), nrow=n, ncol=p)\\n> y <- apply(x[,1:real_p], 1, sum) + rnorm(n)"
+    },
+    {
+      "zaman": "06:18",
+      "tur": "kod",
+      "icerik": "> library(glmnet)\\n> set.seed(42)\\n> \\n> n <- 1000\\n> p <- 5000\\n> real_p <- 15\\n> \\n> x <- matrix(rnorm(n*p), nrow=n, ncol=p)\\n> y <- apply(x[,1:real_p], 1, sum) + rnorm(n)\\n> \\n> train_rows <- sample(1:n, .66*n)"
+    },
+    {
+      "zaman": "07:09",
+      "tur": "kod",
+      "icerik": "> x.train <- x[train_rows, ]\\n> x.test <- x[-train_rows, ]"
+    },
+    {
+      "zaman": "07:27",
+      "tur": "kod",
+      "icerik": "> x.train <- x[train_rows, ]\\n> x.test <- x[-train_rows, ]\\n> \\n> y.train <- y[train_rows]\\n> y.test <- y[-train_rows]"
+    },
+    {
+      "zaman": "08:03",
+      "tur": "kod",
+      "icerik": "> alpha0.fit <- cv.glmnet(x.train, y.train, type.measure=\"mse\",\\n+ alpha=0, family=\"gaussian\")"
+    },
+    {
+      "zaman": "09:51",
+      "tur": "kod",
+      "icerik": "> alpha0.predicted <-\\n+ predict(alpha0.fit, s=alpha0.fit$lambda.1se, newx=x.test)"
+    },
+    {
+      "zaman": "11:24",
+      "tur": "kod",
+      "icerik": "> mean((y.test - alpha0.predicted)^2)"
+    },
+    {
+      "zaman": "11:45",
+      "tur": "sonuc",
+      "icerik": "[1] 14.47932"
+    },
+    {
+      "zaman": "11:45",
+      "tur": "kod",
+      "icerik": "> alpha1.fit <- cv.glmnet(x.train, y.train, type.measure=\"mse\",\\n+ alpha=1, family=\"gaussian\")"
+    },
+    {
+      "zaman": "12:33",
+      "tur": "sonuc",
+      "icerik": "[1] 1.198003"
+    },
+    {
+      "zaman": "13:03",
+      "tur": "kod",
+      "icerik": "> alpha0.5.fit <- cv.glmnet(x.train, y.train, type.measure=\"mse\",\\n+ alpha=0.5, family=\"gaussian\")"
+    },
+    {
+      "zaman": "13:27",
+      "tur": "sonuc",
+      "icerik": "[1] 1.246073"
+    },
+    {
+      "zaman": "13:45",
+      "tur": "kod",
+      "icerik": "> list.of.fits <- list()"
+    },
+    {
+      "zaman": "14:03",
+      "tur": "kod",
+      "icerik": "> for (i in 0:10) {\\n+ fit.name <- paste0(\"alpha\", i/10)\\n+\\n+ list.of.fits[[fit.name]] <-\\n+ cv.glmnet(x.train, y.train, type.measure=\"mse\", alpha=i/10,\\n+ family=\"gaussian\")\\n+ }"
+    },
+    {
+      "zaman": "15:33",
+      "tur": "kod",
+      "icerik": "> results <- data.frame()\\n> for (i in 0:10) {\\n+ fit.name <- paste0(\"alpha\", i/10)\\n+\\n+ predicted <-\\n+ predict(list.of.fits[[fit.name]],\\n+ s=list.of.fits[[fit.name]]$lambda.1se, newx=x.test)\\n+\\n+ mse <- mean((y.test - predicted)^2)\\n+\\n+ temp <- data.frame(alpha=i/10, mse=mse, fit.name=fit.name)\\n+ results <- rbind(results, temp)\\n+ }"
+    },
+    {
+      "zaman": "16:45",
+      "tur": "tablo",
+      "icerik": "alpha | mse | fit.name\\n0.0 | 15.076227 | alpha0\\n0.1 | 2.172192 | alpha0.1\\n0.2 | 1.529678 | alpha0.2\\n0.3 | 1.337475 | alpha0.3\\n0.4 | 1.328255 | alpha0.4\\n0.5 | 1.260684 | alpha0.5\\n0.6 | 1.279557 | alpha0.6\\n0.7 | 1.254910 | alpha0.7\\n0.8 | 1.220391 | alpha0.8\\n0.9 | 1.207736 | alpha0.9\\n1.0 | 1.185053 | alpha1"
+    }
+  ],
+  "meta": {
+    "slide_frames": 52,
+    "slide_items": 25,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 20.53
+  }
+}

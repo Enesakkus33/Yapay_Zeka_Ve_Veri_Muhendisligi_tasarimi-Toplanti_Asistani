@@ -1,0 +1,16 @@
+﻿index,video_id,ai_transcript_score_1_5,ai_notes_score_1_5,ai_hallucination_0_1,ai_findings
+1,Gv9_4yMHFhI,5,5,0,"Not: ""yanıcı"" ve şarkı uydurması giderilmiş. Transkript: Yalnızca küçük adlar farklı (SOSCI yerine SOSA)."
+5,PWvfrTgaPBI,3,3,0,"Not: Recall adı notta hiç geçmiyor; bölüm başlığı onun yerine ""Gerçek Pozitif Oranı"" diyor. Transkriptteki ""Rico"" hatasından. Transkript: ""Recall"" hâlâ ""Rico"" yazılmış; dört temel terimden biri."
+6,EuBBz3bI-aA,5,4,0,Not: Bir sınav sorusu dalgalı çizginin eğitim setinde başarısız olduğunu söylüyor; doğrusu test seti. Transkript: Belirgin hata yok.
+7,YtebGVx-Fxw,4,4,0,"Not: Para örneğinin sayısal sonucu (0.47) ve entropi formülleri yok; TSNE yazımı. Transkript: ""Kullback"" yerine ""Kohlbeck"", ""stat squatch"" yerine ""sasquatch""."
+10,7ArmBVF2dCs,4,4,0,"Not: F formülünün kareler toplamı ve serbestlik derecesiyle açık hali yok; yazım hataları (fazleyse, Tavciyeler). Transkript: ""favorite"" yerine ""plus favored""; terimler doğru."
+11,zITIFTsivN8,4,4,0,"Not: R² ve F formülleri yazılı değil. Transkript: Bir cümlede ""squares has to estimate"" düşmüş, ""spins"" yerine ""spends""."
+27,Xm2C_gTAl8c,5,5,0,"Not: ""Kare cezası"" için uydurulan gerekçe giderilmiş. Transkript: Belirgin hata yok."
+28,1dKRdX9bfIo,5,4,0,"Not: Ekrandaki model ve ceza formülleri yok; küçük biçim hataları. Transkript: Tek yerde ""laso""."
+29,ctmNq7FgbvI,4,3,1,"Not: Videoda geçmeyen ""Özgülük (Specificity)"" sözlüğe eklenmiş ve transkriptte anıldığı söylenmiş. CV.GLMNet yazımı R'de çalışmaz. ""So, so far, Lasso wins. Yee-haw!"" çevrilmemiş. Standart hata çevirisi ve eksik son bölüm giderilmiş. Transkript: ""train underscore rows"" gibi kod adları sözle yazılmış, ""stack"" yerine ""stat""; lasso/ridge hataları giderilmiş."
+34,Lsue2gEM9D0,4,4,0,"Not: Dersin konusu kod olduğu halde kod blokları yok; yıldız işleci açıklaması karışık. Transkript: ""prcomp"" yerine ""per comp"", ""scree"" yerine ""screed""."
+36,i4iUvjsGCMc,4,5,0,"Not: Yalnızca yazım hatası: ""bamlama"". Transkript: ""tiny bam"" düşmüş."
+37,GEn-_dAyYME,4,4,0,"Not: ""Principal coordinate analysis"" baştan sona ""temel bileşen koordinat analizi"" diye çevrilmiş; ""multidisipliner"" hatası giderilmiş. Transkript: ""principal"" üç yerde ""principle"" yazılmış."
+41,4b5d3muPQmA,5,5,0,Not: Belirgin hata yok. Transkript: Belirgin hata yok.
+43,HVXime0nQeI,5,5,0,Not: Belirgin hata yok. Transkript: Belirgin hata yok.
+48,g9c66TUylZ4,5,5,0,"Not: Eşikler (14.5, 23.5, 29) ve yaprak değerleri eklenmiş; ""yanıcı"" giderilmiş. Transkript: Belirgin hata yok."

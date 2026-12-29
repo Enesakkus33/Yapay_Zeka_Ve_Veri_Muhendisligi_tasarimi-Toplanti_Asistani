@@ -8,12 +8,11 @@ from scipy.stats import wilcoxon
 from rapidfuzz.distance import Levenshtein as L
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, ".")
-import src.terms as v3
 from src.evaluate import cer, norm, strip_timestamps, term_accuracy, term_occurrence_counts, wer
 from src.playlist_eval import DEFAULT_TECH_GLOSSARY as G
 def load(n):
     s = importlib.util.spec_from_file_location(n, HERE / f"{n}.py"); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
-v1, v2 = load("terms_v1"), load("terms_v2")
+v1, v2, v3 = load("terms_v1"), load("terms_v2"), load("terms_v3")
 P = Path("results/playlist_PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF")
 def tracer(mod):
     c = inspect.getsource(mod.correct).replace("def correct(", "def traced(").replace("out: list[str] = []", "out: list[str] = []; log = []")

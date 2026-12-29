@@ -1,0 +1,26 @@
+{
+  "ogeler": [
+    {
+      "zaman": "05:33",
+      "tur": "tablo",
+      "icerik": "Dosage | Drug Effect.\n10 | 58\n20 | 60\n35 | 57\n5 | 44\netc... | etc..."
+    },
+    {
+      "zaman": "05:54",
+      "tur": "tablo",
+      "icerik": "Dosage | Age | Sex | Etc. | Drug Effect.\n10 | 25 | Female | ... | 98\n20 | 73 | Male | ... | 0\n35 | 54 | Female | ... | 100\n5 | 12 | Male | ... | 44\netc... | etc... | etc... | etc... | etc..."
+    },
+    {
+      "zaman": "11:09",
+      "tur": "formul",
+      "icerik": "(0 - 0)^{2} + (0 - 38.8)^{2} + (0 - 38.8)^{2} + (0 - 38.8)^{2} + (5 - 38.8)^{2} + (20 - 38.8)^{2} + (100 - 38.8)^{2} + (100 - 38.8)^{2} + ... + (0 - 38.8)^{2}"
+    }
+  ],
+  "meta": {
+    "slide_frames": 53,
+    "slide_items": 3,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 19.07
+  }
+}

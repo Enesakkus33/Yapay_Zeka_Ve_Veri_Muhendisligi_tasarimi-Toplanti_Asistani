@@ -1,0 +1,71 @@
+{
+  "video_id": "P_FFdtfht4Y",
+  "title": "Hücre İskeleti (Biyoloji / Hücrenin Yapısı)",
+  "language": "tr",
+  "llm_sec": 33.6,
+  "model": "gemini-3.5-flash-lite",
+  "caption_is_auto": true,
+  "wer": {
+    "ham": 0.0743,
+    "kural": 0.0743,
+    "genel": 0.0685
+  },
+  "transcript_fixes": [
+    {
+      "satir": 4,
+      "eski": "Mesela burada hücre çekirdeğini görüyoruz. Endoplazmik retikulum ve golge aygıtını da görüyoruz.",
+      "yeni": "Mesela burada hücre çekirdeğini görüyoruz. Endoplazmik retikulum ve golgi aygıtını da görüyoruz.",
+      "gerekce": "Golgi aygıtı özel isim olduğu ve bağlamda bu şekilde geçtiği için 'golge aygıtı' ifadesi düzeltilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "Golgi aygıtı özel adı doğru bir şekilde düzeltilmiştir."
+    },
+    {
+      "satir": 10,
+      "eski": "Bugün bile hala hücre İskeletinin nasıl çalıştığını, hücre yapısını nasıl oluşturduğunu ve ona şeklini nasıl verdiğini,",
+      "yeni": "Bugün bile hala hücre iskeletinin nasıl çalıştığını, hücre yapısını nasıl oluşturduğunu ve ona şeklini nasıl verdiğini,",
+      "gerekce": "Hücre iskeleti terimi özel bir kavram olduğundan küçük harfle yazılması gereken yerdeki büyük harf kullanımı bağlama uygun olarak düzeltilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "Hücre iskeleti terimi bağlama uygun olarak küçük harfle düzeltilmiştir."
+    },
+    {
+      "satir": 22,
+      "eski": "Bu yüzden aklımızı da canlandırmamız için yardımcı olacağını bize düşündüm.",
+      "yeni": "Bu yüzden aklınızda da canlandırmamız için yardımcı olacağını bize düşündüm.",
+      "gerekce": "Konuşmadaki 'aklımızı da' ifadesi anlam bütünlüğünü sağlamak için 'aklınızda' olarak düzeltilmiştir.",
+      "sonuc": "reddedildi",
+      "hakem": "Ses kaydı ve bağlam 'aklımızı da' biçimini desteklemektedir, yeni hal konuşmayla uyuşmamaktadır."
+    },
+    {
+      "satir": 28,
+      "eski": "Ölçeyi anlayabilmemiz için hücre ile kıyaslayacak olursak da bir hücre aşağı yukarı 6-7 mikrometre ya da biraz daha büyük bir çapa sahip öyle söyleyeyim.",
+      "yeni": "Ölçeği anlayabilmemiz için hücre ile kıyaslayacak olursak da bir hücre aşağı yukarı 6-7 mikrometre ya da biraz daha büyük bir çapa sahip öyle söyleyeyim.",
+      "gerekce": "Metindeki 'Ölçeyi' sözcüğü konuşma dilindeki karşılığı olan 'Ölçeği' olarak düzeltilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "Ölçeği kelimesi konuşmada ve metinde doğru olarak düzeltilmiştir."
+    },
+    {
+      "satir": 62,
+      "eski": "Burada yeşil sarı renkte gördüğümüz yapılar mikro tübüller. Bu pembe turuncu renkte gördüğümüz yapılarda mikro filamentler.",
+      "yeni": "[07:23]| Burada yeşil sarı renkte gördüğümüz yapılar mikrotübüller. Bu pembe turuncu renkte gördüğümüz yapılarda mikrofilamentler.",
+      "gerekce": "Mikrotübül ve mikrofilament kelimelerinin orijinal metinde ve biyoloji terminolojisinde bitişik yazılması gerekmektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "Mikrotübül ve mikrofilament kelimelerinin bitişik yazımı doğrudur."
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 921,
+    "compression_ratio": 1.0899,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 19,
+    "grounding_rate": 0.9474,
+    "summary_rouge_l": 0.0549,
+    "summary_rouge_l_precision": 0.3846,
+    "is_cross_lingual": false
+  }
+}

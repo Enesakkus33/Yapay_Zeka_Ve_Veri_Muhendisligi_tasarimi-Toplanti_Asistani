@@ -1,0 +1,16 @@
+﻿index,video_id,ai_transcript_score_1_5,ai_notes_score_1_5,ai_hallucination_0_1,ai_findings
+1,Gv9_4yMHFhI,5,4,0,"Not: StatQuest'i sevmeyenler için videoda olmayan ""ciddiye almayanlar"" ifadesi kullanılmış. Transkript: Yalnızca küçük adlar farklı (SOSCI yerine SOSA)."
+5,PWvfrTgaPBI,3,5,0,"Not: Recall tanımlanmış; aynı Türkçe karşılık iki kez geçtiği için cümleler tekrarlı. Transkript: ""Recall"" hâlâ ""Rico"" yazılmış; dört temel terimden biri."
+6,EuBBz3bI-aA,5,5,0,Not: Belirgin hata yok. Transkript: Belirgin hata yok.
+7,YtebGVx-Fxw,4,5,0,"Not: Formüller ve para örneğinin sayıları (3.62, 46.7, 0.47) eklenmiş; TSNE yazımı. Transkript: ""Kullback"" yerine ""Kohlbeck"", ""stat squatch"" yerine ""sasquatch""."
+10,7ArmBVF2dCs,4,5,0,"Not: Formüller eklenmiş. F formülünün payındaki parantez slaytta da olmadığı için notta da yok; yazım hataları. Transkript: ""favorite"" yerine ""plus favored""; terimler doğru."
+11,zITIFTsivN8,4,4,0,"Not: ""karmaşık dursaulatory modelimize"", ""denklemmize"" bozuk ifadeleri. Formüller eklenmiş. Transkript: Bir cümlede ""squares has to estimate"" düşmüş, ""spins"" yerine ""spends""."
+27,Xm2C_gTAl8c,5,5,0,Not: Belirgin hata yok. Transkript: Belirgin hata yok.
+28,1dKRdX9bfIo,5,5,0,"Not: Formüller eklenmiş; bir yerde ""kare kalıntıların toplamı"" denmiş. Transkript: Tek yerde ""laso""."
+29,ctmNq7FgbvI,4,4,1,"Not: R kodu ve sonuç tablosu eklenmiş. 0,66n eğitim payı için ""üçte biri"" denmiş; doğrusu üçte ikisi. Videoda geçmeyen ""Özgülük (Specificity)"" sözlükte duruyor. Transkript: ""train underscore rows"" gibi kod adları sözle yazılmış, ""stack"" yerine ""stat""; lasso/ridge hataları giderilmiş."
+34,Lsue2gEM9D0,4,5,0,"Not: Kod blokları ve çıktılar eklenmiş. Transkript: ""prcomp"" yerine ""per comp"", ""scree"" yerine ""screed""."
+36,i4iUvjsGCMc,4,5,0,"Not: Belirgin hata yok. Transkript: ""tiny bam"" düşmüş."
+37,GEn-_dAyYME,4,5,0,"Not: PCoA doğru çevrilmiş, mesafe formülleri eklenmiş. Transkript: ""principal"" üç yerde ""principle"" yazılmış."
+41,4b5d3muPQmA,5,5,0,Not: Belirgin hata yok. Transkript: Belirgin hata yok.
+43,HVXime0nQeI,5,4,0,"Not: ""Ties"" (eşitlik) ""Bağlantı Durumları"" diye çevrilmiş. Transkript: Belirgin hata yok."
+48,g9c66TUylZ4,5,4,0,Not: Örnek ağacın eşikleri ve yaprak değerleri yine yok. Transkript: Belirgin hata yok.

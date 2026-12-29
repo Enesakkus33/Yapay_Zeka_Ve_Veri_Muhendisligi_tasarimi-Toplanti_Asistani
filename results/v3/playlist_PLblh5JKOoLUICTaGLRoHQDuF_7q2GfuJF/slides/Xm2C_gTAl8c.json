@@ -1,0 +1,46 @@
+{
+  "ogeler": [
+    {
+      "zaman": "02:30",
+      "tur": "formul",
+      "icerik": "${\\text{Sum of } \\text{Squared} \\text{ Residuals}} + {\\lambda \\times \\text{Slope}^2}$"
+    },
+    {
+      "zaman": "02:51",
+      "tur": "formul",
+      "icerik": "${\\text{Sum of the } \\text{Squared} \\text{ Residuals}} + 0$"
+    },
+    {
+      "zaman": "03:18",
+      "tur": "formul",
+      "icerik": "${\\text{Sum of the } \\text{Squared} \\text{ Residuals}} + {(\\lambda \\times \\text{Slope}^2)}$"
+    },
+    {
+      "zaman": "03:24",
+      "tur": "formul",
+      "icerik": "${\\text{Sum of the } \\text{Squared} \\text{ Residuals}} + {(10 \\times \\text{Slope}^2)}$"
+    },
+    {
+      "zaman": "03:54",
+      "tur": "formul",
+      "icerik": "${\\text{Sum of the } \\text{Squared} \\text{ Residuals}} + 0.4$"
+    },
+    {
+      "zaman": "06:06",
+      "tur": "formul",
+      "icerik": "${\\text{Sum of } \\text{Squared} \\text{ Residuals}} + {\\lambda \\times |\\text{Slope}|}$"
+    },
+    {
+      "zaman": "06:24",
+      "tur": "formul",
+      "icerik": "${\\text{Sum of the } \\text{Squared} \\text{ Residuals}} + {(\\lambda \\times |\\text{Slope}|)}$"
+    }
+  ],
+  "meta": {
+    "slide_frames": 33,
+    "slide_items": 7,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 8.16
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "total_videos": 1,
+  "succeeded": 1,
+  "failed": 0,
+  "success_rate": 1.0,
+  "languages": {
+    "tr": 1
+  },
+  "devices_used": {
+    "cuda": 1
+  },
+  "llm_models_used": {
+    "gemini-3.5-flash-lite": 1
+  },
+  "manual_caption_count": 0,
+  "auto_caption_count": 1,
+  "metrics": {
+    "duration_min": {
+      "count": 1,
+      "mean": 14.87,
+      "median": 14.87,
+      "min": 14.87,
+      "max": 14.87,
+      "p95": 14.87
+    },
+    "download_time_sec": {
+      "count": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
+    },
+    "asr_time_sec": {
+      "count": 1,
+      "mean": 64.57,
+      "median": 64.57,
+      "min": 64.57,
+      "max": 64.57,
+      "p95": 64.57
+    },
+    "llm_time_sec": {
+      "count": 1,
+      "mean": 102.82,
+      "median": 102.82,
+      "min": 102.82,
+      "max": 102.82,
+      "p95": 102.82
+    },
+    "pipeline_time_sec": {
+      "count": 1,
+      "mean": 167.39,
+      "median": 167.39,
+      "min": 167.39,
+      "max": 167.39,
+      "p95": 167.39
+    },
+    "pipeline_time_per_10min_sec": {
+      "count": 1,
+      "mean": 112.5563,
+      "median": 112.5563,
+      "min": 112.5563,
+      "max": 112.5563,
+      "p95": 112.5563
+    },
+    "total_time_sec": {
+      "count": 1,
+      "mean": 104.64,
+      "median": 104.64,
+      "min": 104.64,
+      "max": 104.64,
+      "p95": 104.64
+    },
+    "total_time_per_10min_sec": {
+      "count": 1,
+      "mean": 70.362,
+      "median": 70.362,
+      "min": 70.362,
+      "max": 70.362,
+      "p95": 70.362
+    },
+    "rtf": {
+      "count": 1,
+      "mean": 0.0724,
+      "median": 0.0724,
+      "min": 0.0724,
+      "max": 0.0724,
+      "p95": 0.0724
+    },
+    "time_per_10min_sec": {
+      "count": 1,
+      "mean": 43.42,
+      "median": 43.42,
+      "min": 43.42,
+      "max": 43.42,
+      "p95": 43.42
+    },
+    "transcript_words": {
+      "count": 1,
+      "mean": 2205.0,
+      "median": 2205.0,
+      "min": 2205.0,
+      "max": 2205.0,
+      "p95": 2205.0
+    },
+    "words_per_min": {
+      "count": 1,
+      "mean": 148.3,
+      "median": 148.3,
+      "min": 148.3,
+      "max": 148.3,
+      "p95": 148.3
+    },
+    "avg_logprob": {
+      "count": 1,
+      "mean": -0.0985,
+      "median": -0.0985,
+      "min": -0.0985,
+      "max": -0.0985,
+      "p95": -0.0985
+    },
+    "avg_no_speech_prob": {
+      "count": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
+    },
+    "low_conf_ratio": {
+      "count": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
+    },
+    "repetition_ratio": {
+      "count": 1,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
+    },
+    "caption_wer_raw": {
+      "count": 1,
+      "mean": 0.1189,
+      "median": 0.1189,
+      "min": 0.1189,
+      "max": 0.1189,
+      "p95": 0.1189
+    },
+    "caption_wer": {
+      "count": 1,
+      "mean": 0.1189,
+      "median": 0.1189,
+      "min": 0.1189,
+      "max": 0.1189,
+      "p95": 0.1189
+    },
+    "caption_cer": {
+      "count": 1,
+      "mean": 0.0398,
+      "median": 0.0398,
+      "min": 0.0398,
+      "max": 0.0398,
+      "p95": 0.0398
+    },
+    "caption_rouge_l": {
+      "count": 1,
+      "mean": 0.9042,
+      "median": 0.9042,
+      "min": 0.9042,
+      "max": 0.9042,
+      "p95": 0.9042
+    },
+    "term_acc_raw": {
+      "count": 1,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p95": 1.0
+    },
+    "term_acc_fixed": {
+      "count": 1,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p95": 1.0
+    },
+    "notes_words": {
+      "count": 1,
+      "mean": 1191.0,
+      "median": 1191.0,
+      "min": 1191.0,
+      "max": 1191.0,
+      "p95": 1191.0
+    },
+    "compression_ratio": {
+      "count": 1,
+      "mean": 0.5401,
+      "median": 0.5401,
+      "min": 0.5401,
+      "max": 0.5401,
+      "p95": 0.5401
+    },
+    "section_completeness": {
+      "count": 1,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p95": 1.0
+    },
+    "grounding_rate": {
+      "count": 1,
+      "mean": 0.9459,
+      "median": 0.9459,
+      "min": 0.9459,
+      "max": 0.9459,
+      "p95": 0.9459
+    },
+    "summary_rouge_l": {
+      "count": 1,
+      "mean": 0.0281,
+      "median": 0.0281,
+      "min": 0.0281,
+      "max": 0.0281,
+      "p95": 0.0281
+    },
+    "summary_rouge_l_precision": {
+      "count": 1,
+      "mean": 0.4267,
+      "median": 0.4267,
+      "min": 0.4267,
+      "max": 0.4267,
+      "p95": 0.4267
+    },
+    "semantic_sim_summary": {
+      "count": 1,
+      "mean": 0.8654,
+      "median": 0.8654,
+      "min": 0.8654,
+      "max": 0.8654,
+      "p95": 0.8654
+    },
+    "semantic_sim_notes": {
+      "count": 1,
+      "mean": 0.8764,
+      "median": 0.8764,
+      "min": 0.8764,
+      "max": 0.8764,
+      "p95": 0.8764
+    }
+  },
+  "manual_caption_metrics": {}
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "tur": "terim",
+    "eski_metin": "standart sapma aralığındaki",
+    "yeni_metin": "standart hata (standard error) aralığındaki",
+    "kanit": "",
+    "sonuc": "uygulandi"
+  },
+  {
+    "tur": "celiski",
+    "eski_metin": "Bu değer Lasso'nun skorundan (1.19) biraz daha büyüktür.",
+    "yeni_metin": "Bu değer Lasso'nun skorundan (1.19) biraz daha büyüktür. So, so far, Lasso wins. Yee-haw!",
+    "kanit": "This is slightly larger than the 1.19-something-something we got with Lasso Regression. So, so far, Lasso wins. Yee-haw!",
+    "sonuc": "uygulandi"
+  }
+]

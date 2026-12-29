@@ -1,0 +1,31 @@
+{
+  "ogeler": [
+    {
+      "zaman": "01:03",
+      "tur": "formul",
+      "icerik": "${\\text{Size}} = \\text{y-intercept} + \\text{slope} \\times \\text{Weight} + \\text{diet difference} \\times \\text{High Fat Diet} + \\text{astrological offset} \\times \\text{Sign} + \\text{airspeed scalar} \\times \\text{Airspeed of Swallow}$"
+    },
+    {
+      "zaman": "01:21",
+      "tur": "formul",
+      "icerik": "${\\text{Size}} = \\text{y-intercept} + \\text{slope}_1 \\times \\text{Weight} + \\text{diet difference} \\times \\text{High Fat Diet} + \\text{slope}_2 \\times \\text{Age} + \\text{slope}_3 \\times \\text{Size of Father}$"
+    },
+    {
+      "zaman": "01:54",
+      "tur": "formul",
+      "icerik": "${\\text{Size}} = \\text{y-intercept} + \\text{slope}_1 \\times \\text{Weight} + \\text{diet difference} \\times \\text{High Fat Diet} + \\text{slope}_2 \\times \\text{Age} + \\text{slope}_3 \\times \\text{Size of Father} + \\dots + \\text{tons more variables}\\dots$"
+    },
+    {
+      "zaman": "02:48",
+      "tur": "formul",
+      "icerik": "$\\text{the sum of the squared residuals} + \\lambda_1 \\times |\\text{variable}_1| + \\dots + |\\text{variable}_x| + \\lambda_2 \\times \\text{variable}_1^2 + \\dots + \\text{variable}_x^2$"
+    }
+  ],
+  "meta": {
+    "slide_frames": 18,
+    "slide_items": 4,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 6.64
+  }
+}

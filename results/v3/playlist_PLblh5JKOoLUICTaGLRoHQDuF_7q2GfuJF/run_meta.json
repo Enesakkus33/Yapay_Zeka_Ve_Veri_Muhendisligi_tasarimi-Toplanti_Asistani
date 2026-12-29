@@ -1,0 +1,12 @@
+{
+  "playlist_url": "https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF",
+  "playlist_title": "Machine Learning",
+  "whisper_model": "large-v3-turbo",
+  "device": "cuda",
+  "hotwords": "video_basligi",
+  "notes_input": "terim_duzeltilmis",
+  "verify_notes": true,
+  "slides": true,
+  "pin_model": true,
+  "limit": 50
+}

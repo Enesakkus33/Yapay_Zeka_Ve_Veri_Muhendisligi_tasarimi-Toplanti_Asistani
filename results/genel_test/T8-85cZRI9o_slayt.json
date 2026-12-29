@@ -1,0 +1,45 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:45",
+   "tur": "liste",
+   "icerik": "PURCHASING POWER: The amount of physical goods and services that can be bought by a given amount of money"
+  },
+  {
+   "zaman": "01:30",
+   "tur": "liste",
+   "icerik": "INFLATION: An increase in a currency supply relative to the number of people using it, resulting in rising prices of goods and services over time"
+  },
+  {
+   "zaman": "02:39",
+   "tur": "liste",
+   "icerik": "CONSUMER PRICE INDEX: A statistical estimate constructed using the prices of a sample of representative items whose prices are collected periodically"
+  },
+  {
+   "zaman": "03:36",
+   "tur": "sonuc",
+   "icerik": "SINCE WE HAVE TO KEEP THE MARKET BASKET CONSTANT OVER TIME, A TRADITIONAL CPI WON'T ADJUST FOR EITHER NEW PRODUCTS OR INCREASES IN PRODUCT QUALITY."
+  },
+  {
+   "zaman": "04:57",
+   "tur": "tablo",
+   "icerik": "PIZZA per slice | CHEESE 1.75 | PEPPERONI 2.00 | HAWAIIAN 2.75"
+  },
+  {
+   "zaman": "05:03",
+   "tur": "tablo",
+   "icerik": "PIZZA per slice | CHEESE 8.75 | PEPPERONI 10.00 | HAWAIIAN 13.75"
+  },
+  {
+   "zaman": "07:30",
+   "tur": "liste",
+   "icerik": "SPECULATION: Trading a financial instrument involving high risk, in expectation of significant returns"
+  }
+ ],
+ "meta": {
+  "slide_frames": 42,
+  "slide_items": 7,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

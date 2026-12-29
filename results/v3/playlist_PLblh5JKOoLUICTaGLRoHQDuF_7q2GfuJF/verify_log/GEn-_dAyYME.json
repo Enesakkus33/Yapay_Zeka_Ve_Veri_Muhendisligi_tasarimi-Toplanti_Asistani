@@ -1,0 +1,9 @@
+[
+  {
+    "tur": "celiski",
+    "eski_metin": "MDS ve PCoA ise örnekler arasındaki korelasyonlar yerine mesafeleri 2 boyutlu bir grafiğe dönüştürür.",
+    "yeni_metin": "MDS ve PCoA ise örnekler arasındaki mesafeleri 2 boyutlu bir grafiğe dönüştürür.",
+    "kanit": "Multidimensional scaling, MDS, and principal coordinate analysis, PCoA, are very similar to PCA, except that instead of converting correlations into a 2D graph, they convert distances among the samples into a 2D graph.",
+    "sonuc": "metin_bulunamadi"
+  }
+]

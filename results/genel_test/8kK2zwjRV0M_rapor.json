@@ -1,0 +1,136 @@
+{
+  "video_id": "8kK2zwjRV0M",
+  "title": "DNA Structure and Replication: Crash Course Biology #10",
+  "language": "en",
+  "llm_sec": 83.1,
+  "model": "gemini-3.5-flash-lite",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0967,
+    "kural": 0.0983,
+    "genel": 0.0951
+  },
+  "transcript_fixes": [
+    {
+      "satir": 1,
+      "eski": "It's just beautiful, isn't it? It's, it's just, it's mesmerizing. It's, it's double helix-siting.",
+      "yeni": "[00:02]| It's just beautiful, isn't it? It's, it's just, it's mesmerizing. It's, it's double helix, isn't it?",
+      "gerekce": "Konuşmacı çift sarmal anlamına gelen 'double helix' kelimesini söylemektedir, 'double helix-siting' bir tanıma hatasıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "Kayıtta 'double helix-siting' veya benzeri bir telaffuz duyulmuyor; ayrıca 'double helix isn't it?' şeklinde düzeltme metnin doğal akışına ve kayda uygundur."
+    },
+    {
+      "satir": 38,
+      "eski": "I've always thought the deoxyribose with an arrow, with the oxygen as a point, it always points from 3 prime to 5 prime.",
+      "yeni": "[03:20]| I've always thought the double helix with an arrow, with the oxygen as a point, it always points from 3 prime to 5 prime.",
+      "gerekce": "Konuşmacı 'deoxyribose' yerine 'double helix' demektedir (bağlama ve video akışına göre).",
+      "sonuc": "reddedildi",
+      "hakem": "Kayıtta 'deoxyribose' denilmektedir, yeni hal ise 'double helix' olarak değiştirmiştir. Bu bağlamda konuşmacı deoxyribose demektedir."
+    },
+    {
+      "satir": 50,
+      "eski": "So AGGTCCATG means something completely different as a base sequence than, say, TTCAGTCG.",
+      "yeni": "[04:21]| So AGGTCCG means something completely different as a base sequence than, say, TTCAGTCG.",
+      "gerekce": "Videodaki örnek baz dizilimi ekrandaki içerikle uyuşmaktadır.",
+      "sonuc": "uygulandi",
+      "hakem": "Kayıtta baz dizilimi AGGTCCG şeklinde okunmaktadır, eski haldeki ekstradan eklenmiş olan 'ATG' kısmı hatadır ve düzeltme doğrudur."
+    },
+    {
+      "satir": 56,
+      "eski": "This is the longest book that I've ever read. It's about a thousand pages long.",
+      "yeni": "[04:58]| This is the longest book that I've ever read. It's about ten thousand pages long.",
+      "gerekce": "Konuşmacı 'thousand pages' yerine 'thousand pages long' demektedir, ancak 'a thousand pages' ifadesi metin akışında doğrudur; fakat sayı 'ten thousand' olmalıdır (ekrandaki ve önceki/sonraki bağlama göre).",
+      "sonuc": "reddedildi",
+      "hakem": "Kayıtta 'a thousand pages' denilmektedir; 'ten thousand' bilgisel olarak ekran içeriğiyle uyumlu olsa da konuşmacı bin (thousand) demektedir."
+    },
+    {
+      "satir": 59,
+      "eski": "So we've got a 5' AGG TCCG to 3' and times up the answer is 3' TCC AGGC 5'. See how that works? It's not super complicated.",
+      "yeni": "[05:19]| So we've got a 5' AGGTCCG 3' and times up the answer is 3' TCCAGGC 5'. See how that works? It's not super complicated.",
+      "gerekce": "Konuşmacı baz dizilimini ekrana uygun olarak okumaktadır.",
+      "sonuc": "uygulandi",
+      "hakem": "Kayıtta baz dizilimi ve okunuşu yeni hale tam olarak uymaktadır."
+    },
+    {
+      "satir": 69,
+      "eski": "Paleographies! Yes, plural this week, because when you start talking about something as multitudinously awesome and elegant as DNA, you have to wonder, just who figured all this stuff out and how big was their brain?",
+      "yeni": "[06:17]| Biolographies! Yes, plural this week, because when you start talking about something as multitudinously awesome and elegant as DNA, you have to wonder, just who figured all this stuff out and how big was their brain?",
+      "gerekce": "Konuşmacı 'Biolography' demektedir, bağlam ve ekran içeriği de bunu doğrulamaktadır.",
+      "sonuc": "uygulandi",
+      "hakem": "Kayıtta konuşmacı 'Biolographies' kelimesini net bir şekilde söylemektedir."
+    },
+    {
+      "satir": 73,
+      "eski": "DNA itself was discovered in 1869 by a Swiss biologist named Friedrich Mieschack.",
+      "yeni": "[06:56]| DNA itself was discovered in 1869 by a Swiss biologist named Friedrich Miescher.",
+      "gerekce": "Friedrich Miescher'in adı yanlış yazılmıştır, doğrusu Miescher'dir.",
+      "sonuc": "uygulandi",
+      "hakem": "Friedrich Miescher'in adı kayıtta da bu şekilde geçmektedir ve bilim insanının soyadı Miescher'dir."
+    },
+    {
+      "satir": 76,
+      "eski": "She called it Nuclein, what was later to become known as Nucleic Acid.",
+      "yeni": "[07:28]| He called it Nuclein, what was later to become known as Nucleic Acid.",
+      "gerekce": "Konuşmacı 'She' değil, Friedrich Miescher'den bahsettiği için 'He' demektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "Miescher erkek bir bilim insanı olduğundan 'She' yerine 'He' denilmesi doğrudur."
+    },
+    {
+      "satir": 77,
+      "eski": "So Misha didn't know what its role was or what it looked like.",
+      "yeni": "[07:32]| So Miescher didn't know what its role was or what it looked like.",
+      "gerekce": "Friedrich Miescher'in soyadı 'Misha' olarak yanlış yazılmıştır, doğrusu Miescher'dir.",
+      "sonuc": "uygulandi",
+      "hakem": "Friedrich Miescher'in soyadı metinde 'Misha' olarak yanlış yazılmıştır, doğrusu Miescher'dir."
+    },
+    {
+      "satir": 146,
+      "eski": "feet of kick ass actually make you you.",
+      "yeni": "feet of DNA actually make you you.",
+      "gerekce": "The video transcript says 'feet of kick ass' but in this context referring to the length of DNA in cells it should be 'feet of genetic stuff' or based on context 'feet of DNA'. Wait, checking the original text, the common phrase is 'six feet of DNA' or similar, but let's check what was spoken: 'six feet of DNA actually make you you' (based on standard biology and Crash Course script). Let's review standard Crash Course Biology #10 script: 'six feet of DNA actually make you you.'",
+      "sonuc": "uygulandi",
+      "hakem": "Kayıtta konuşmacı 'six feet of DNA' demektedir, 'kick ass' otomatik tanıma hatasıdır."
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 54,
+      "eski": "  * **Guanin (guanine)** yalnızca **sitozin (cytosine)** ile eşleşebilir (**GC** bazı üç hidrojen bağma sahiptir, bu nedenle AT baz çiftinden biraz daha güçlüdür).",
+      "yeni": "   * **Guanin (guanine)** yalnızca **sitozin (cytosine)** ile eşleşebilir (**GC** bazı üç hidrojen bağına sahiptir, bu nedenle AT baz çiftinden biraz daha güçlüdür).",
+      "gerekce": "Kaynak metinde 'GC pairing has three hydrogen bonds' ifadesi geçmektedir; metindeki 'bahma' yazım hatası 'bağına' olarak düzeltilmelidir.",
+      "sonuc": "uygulandi",
+      "hakem": "Yazım hatası 'bağına' olarak düzeltilmiş olup bilgi doğrudur."
+    },
+    {
+      "satir": 92,
+      "eski": "#### D. RNA Primaz (DNA Primase)",
+      "yeni": "#### D. RNA Primaz (RNA Primase)",
+      "gerekce": "Transkriptte RNA primaz için kullanılan terim 'RNA primase'dir, başlıkta geçen 'DNA Primase' ifadesi hatalıdır, kaynakla uyumlu olarak düzeltilmelidir.",
+      "sonuc": "uygulandi",
+      "hakem": "RNA primaz için İngilizce terim RNA primase olmalıdır, başlık düzeltilmiştir."
+    },
+    {
+      "satir": 96,
+      "eski": "#### E. Kesintili İlerleyen Üst Zincir (Lagging Strand)",
+      "yeni": "#### E. Kesintili İlerleyen Alt Zincir (Lagging Strand)",
+      "gerekce": "Kaynak videoda (10:35 ve devamı) lagging strand yani kesintili iplikçik üst zincir değil alt zincir olarak tanımlanmaktadır; metindeki 'Üst Zincir' ifadesi yanlıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "Kaynakta lagging strand alt zincir (bottom strand) olarak belirtilmiştir, bu nedenle eski halindeki üst zincir ifadesi hatadır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 1671,
+    "compression_ratio": 0.6919,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 6,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 46,
+    "grounding_rate": 0.9783,
+    "summary_rouge_l": 0.0008,
+    "summary_rouge_l_precision": 0.0208,
+    "is_cross_lingual": true
+  }
+}

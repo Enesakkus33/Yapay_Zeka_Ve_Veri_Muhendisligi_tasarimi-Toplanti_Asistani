@@ -1,0 +1,15 @@
+{
+ "ogeler": [
+  {
+   "zaman": "04:39",
+   "tur": "formul",
+   "icerik": "G_{\\mu\\nu} R - g_{\\mu\\nu} \\Lambda = - \\frac{8 \\pi G}{c^4} T_{\\mu\\nu}"
+  }
+ ],
+ "meta": {
+  "slide_frames": 21,
+  "slide_items": 1,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

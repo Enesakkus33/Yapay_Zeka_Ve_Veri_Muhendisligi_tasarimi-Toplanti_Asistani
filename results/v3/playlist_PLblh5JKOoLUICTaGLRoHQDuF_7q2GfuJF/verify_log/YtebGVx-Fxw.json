@@ -1,0 +1,16 @@
+[
+  {
+    "tur": "celiski",
+    "eski_metin": "ve cross entropy,",
+    "yeni_metin": "ve cross entropy,",
+    "kanit": "aka the Kohlbeck-Leibler distance, and cross entropy,",
+    "sonuc": "degisiklik_yok"
+  },
+  {
+    "tur": "celiski",
+    "eski_metin": "ilk akza gelen",
+    "yeni_metin": "ilk akla gelen",
+    "kanit": "it's tempting to just use the inverse of probability to calculate surprise.",
+    "sonuc": "uygulandi"
+  }
+]

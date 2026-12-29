@@ -1,0 +1,156 @@
+{
+  "ogeler": [
+    {
+      "zaman": "00:24",
+      "tur": "formul",
+      "icerik": "\\sum x P(X = x)"
+    },
+    {
+      "zaman": "03:36",
+      "tur": "formul",
+      "icerik": "\\frac{1}{\\text{Probability}}"
+    },
+    {
+      "zaman": "04:45",
+      "tur": "formul",
+      "icerik": "\\log\\left(\\frac{1}{p(\\text{Heads})}\\right)"
+    },
+    {
+      "zaman": "04:45",
+      "tur": "formul",
+      "icerik": "\\log\\left(\\frac{1}{p(\\text{Tails})}\\right)"
+    },
+    {
+      "zaman": "05:03",
+      "tur": "formul",
+      "icerik": "\\log\\left(\\frac{1}{p(\\text{Heads})}\\right) = \\log\\left(\\frac{1}{1}\\right) = \\log(1) = 0"
+    },
+    {
+      "zaman": "05:30",
+      "tur": "formul",
+      "icerik": "\\log\\left(\\frac{1}{p(\\text{Tails})}\\right) = \\log\\left(\\frac{1}{0}\\right) = \\log(1) - \\log(0) = \\text{Undefined}"
+    },
+    {
+      "zaman": "05:48",
+      "tur": "formul",
+      "icerik": "\\log\\left(\\frac{1}{\\text{Probability}}\\right)"
+    },
+    {
+      "zaman": "06:06",
+      "tur": "formul",
+      "icerik": "\\text{Surprise} = \\log_{2}\\left(\\frac{1}{\\text{Probability}}\\right)"
+    },
+    {
+      "zaman": "06:27",
+      "tur": "formul",
+      "icerik": "\\log_{2}\\left(\\frac{1}{p(\\text{Heads})}\\right) = \\log_{2}\\left(\\frac{1}{0.9}\\right) = \\log_{2}(1) - \\log_{2}(0.9) = 0.15"
+    },
+    {
+      "zaman": "06:27",
+      "tur": "formul",
+      "icerik": "\\log_{2}\\left(\\frac{1}{p(\\text{Tails})}\\right) = \\log_{2}\\left(\\frac{1}{0.1}\\right) = \\log_{2}(1) - \\log_{2}(0.1) = 3.32"
+    },
+    {
+      "zaman": "06:45",
+      "tur": "formul",
+      "icerik": "0.9 \\times 0.9 \\times 0.1"
+    },
+    {
+      "zaman": "07:03",
+      "tur": "formul",
+      "icerik": "\\text{Surprise} = \\log_{2}\\left(\\frac{1}{0.9 \\times 0.9 \\times 0.1}\\right)"
+    },
+    {
+      "zaman": "07:27",
+      "tur": "formul",
+      "icerik": "= 0.15 + 0.15 + 3.32 = 3.62"
+    },
+    {
+      "zaman": "07:45",
+      "tur": "formul",
+      "icerik": "\\text{Total Surprise} = 0.15 + 0.15 + 3.32 = 3.62"
+    },
+    {
+      "zaman": "08:33",
+      "tur": "formul",
+      "icerik": "(0.9 \\times 100) \\times 0.15"
+    },
+    {
+      "zaman": "08:54",
+      "tur": "formul",
+      "icerik": "(0.1 \\times 100) \\times 3.32"
+    },
+    {
+      "zaman": "09:15",
+      "tur": "formul",
+      "icerik": "(0.9 \\times 100) \\times 0.15 + (0.1 \\times 100) \\times 3.32 = 46.7"
+    },
+    {
+      "zaman": "09:45",
+      "tur": "formul",
+      "icerik": "\\frac{(0.9 \\times 100) \\times 0.15 + (0.1 \\times 100) \\times 3.32}{100} = \\frac{46.7}{100} = 0.47"
+    },
+    {
+      "zaman": "09:54",
+      "tur": "formul",
+      "icerik": "E(\\text{Surprise}) = \\frac{(0.9 \\times 100) \\times 0.15 + (0.1 \\times 100) \\times 3.32}{100} = \\frac{46.7}{100} = 0.47"
+    },
+    {
+      "zaman": "10:18",
+      "tur": "formul",
+      "icerik": "E(\\text{Surprise}) = (0.9 \\times 0.15) + (0.1 \\times 3.32)"
+    },
+    {
+      "zaman": "10:48",
+      "tur": "formul",
+      "icerik": "E(\\text{Surprise}) = (0.9 \\times 0.15) + (0.1 \\times 3.32) = 0.47 = \\sum x P(X = x)"
+    },
+    {
+      "zaman": "11:51",
+      "tur": "formul",
+      "icerik": "\\sum \\log\\left(\\frac{1}{p(x)}\\right)p(x)"
+    },
+    {
+      "zaman": "12:18",
+      "tur": "formul",
+      "icerik": "\\text{Entropy} = \\sum p(x)\\log\\left(\\frac{1}{p(x)}\\right)"
+    },
+    {
+      "zaman": "12:18",
+      "tur": "formul",
+      "icerik": "\\text{Entropy} = \\sum \\log\\left(\\frac{1}{p(x)}\\right)p(x)"
+    },
+    {
+      "zaman": "12:48",
+      "tur": "formul",
+      "icerik": "\\text{Entropy} = -\\sum p(x)\\log(p(x))"
+    },
+    {
+      "zaman": "13:33",
+      "tur": "formul",
+      "icerik": "= (0.86 \\times 0.22) + (0.14 \\times 2.81)"
+    },
+    {
+      "zaman": "14:15",
+      "tur": "formul",
+      "icerik": "= 1/11 \\times \\log_{2}\\left(\\frac{1}{1/11}\\right) + 10/11 \\times \\log_{2}\\left(\\frac{1}{10/11}\\right)"
+    },
+    {
+      "zaman": "14:15",
+      "tur": "formul",
+      "icerik": "= (0.09 \\times 3.46) + (0.91 \\times 0.14)"
+    },
+    {
+      "zaman": "14:54",
+      "tur": "formul",
+      "icerik": "= (0.5 \\times 1) + (0.5 \\times 1)"
+    }
+  ],
+  "meta": {
+    "slide_frames": 56,
+    "slide_items": 29,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 19.94
+  }
+}

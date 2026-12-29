@@ -1,0 +1,26 @@
+{
+  "ogeler": [
+    {
+      "zaman": "05:21",
+      "tur": "liste",
+      "icerik": "Bilgisayarlar kelimeleri doğrudan anlayamaz; Metin -> sayısal vektör dönüşümü gerekir; Naive yöntemler: One-Hot Encoding; Sürekli ve yoğun (dense) vektör temsili; Semantik olarak benzer kelimeler -> yakın vektörler; Düşük boyutlu uzayda öğrenilmiş ilişkiler"
+    },
+    {
+      "zaman": "08:12",
+      "tur": "liste",
+      "icerik": "Word2Vec (Continuous Bag-of-Words (CBOW) & Skip-Gram): Bağlamdan hedef kelime; SVD (Singular Value Decomposition); GloVe: Global kelime-ortam istatistikleri; FastText: Alt-kelime (n-gram) temelli yaklaşım"
+    },
+    {
+      "zaman": "11:18",
+      "tur": "liste",
+      "icerik": "CBOW: \"Çevreden merkezi kelimeyi tahmin et\"; Girdi (X): Çevredeki kelimeler (context); Çıktı (y): Ortadaki hedef kelime (center/target word); Amaç: Kelimenin anlamını bağlamı üzerinden öğrenmek; Veri akışı: context -> center; Örnek: Cümle: \"The quick brown fox jumps over the lazy dog\" Target = \"fox\", Context = [quick, brown, jumps, over] Model şu soruyu sorar: \"Bu bağlamda geçen ortadaki kelime hangisidir?\"; Özellikleri: Daha hızlı öğrenir, Sık kelimelerde daha başarılı, Gürültülü verilerle daha iyi başa çıkar; Skip-gram: \"Merkezi kelimeden çevreyi tahmin et\"; Girdi (X): Merkezi kelime (center); Çıktı (y): Çevredeki kelimeler (context); Amaç: Kelimenin bağlamını tahmin ederek temsilini öğrenmek; Veri akışı: center -> context; Örnek: Target = \"fox\", Model tahmin etmeye çalışır: [quick, brown, jumps, over]; Özellikleri: Daha yavaş ama güçlü, Seyrek (rare) kelimeler için daha başarılı, Büyük veri ile daha derin ilişkiler öğrenir"
+    }
+  ],
+  "meta": {
+    "slide_frames": 38,
+    "slide_items": 3,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 18.59
+  }
+}

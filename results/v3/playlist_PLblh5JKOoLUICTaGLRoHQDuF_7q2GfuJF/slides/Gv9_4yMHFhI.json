@@ -1,0 +1,31 @@
+{
+  "ogeler": [
+    {
+      "zaman": "09:24",
+      "tur": "tablo",
+      "icerik": "Silly Songs | Machine Learning | Statistics | Love StatQuest? \n Yes | No | Yes | Yes \n No | No | Yes | Yes"
+    },
+    {
+      "zaman": "09:42",
+      "tur": "tablo",
+      "icerik": "Silly Songs | Machine Learning | Statistics | Love StatQuest? \n No | No | No | Yes \n Yes | Yes | No | Yes"
+    },
+    {
+      "zaman": "10:12",
+      "tur": "tablo",
+      "icerik": "Silly Songs | Machine Learning | Statistics | Love StatQuest? \n No | No | No | Yes"
+    },
+    {
+      "zaman": "10:54",
+      "tur": "tablo",
+      "icerik": "Silly Songs | Machine Learning | Statistics | Love StatQuest? \n No | No | No | Yes \n Yes | Yes | No | Yes \n Yes | No | Yes | Yes \n ... | ... | ... | ..."
+    }
+  ],
+  "meta": {
+    "slide_frames": 44,
+    "slide_items": 4,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 3,
+    "slide_time_sec": 41.13
+  }
+}

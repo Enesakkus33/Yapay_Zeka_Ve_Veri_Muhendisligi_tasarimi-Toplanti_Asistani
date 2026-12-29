@@ -1,0 +1,131 @@
+{
+  "ogeler": [
+    {
+      "zaman": "00:42",
+      "tur": "liste",
+      "icerik": "How to make up some data that we can apply PCA to., How to use the PCA() function from sklearn to do PCA."
+    },
+    {
+      "zaman": "00:54",
+      "tur": "liste",
+      "icerik": "How to make up some data that we can apply PCA to., How to use the PCA() function from sklearn to do PCA., How to determine how much variation each principal component accounts for., How to draw a fancy PCA graph using matplotlib."
+    },
+    {
+      "zaman": "01:00",
+      "tur": "liste",
+      "icerik": "How to make up some data that we can apply PCA to., How to use the PCA() function from sklearn to do PCA., How to determine how much variation each principal component accounts for., How to draw a fancy PCA graph using matplotlib., How to examine the loading scores to determine what variables have the largest effect on the graph."
+    },
+    {
+      "zaman": "01:27",
+      "tur": "kod",
+      "icerik": "import pandas as pd\nimport numpy as np\nimport random as rd"
+    },
+    {
+      "zaman": "01:42",
+      "tur": "kod",
+      "icerik": "import pandas as pd\nimport numpy as np\nimport random as rd\nfrom sklearn.decomposition import PCA"
+    },
+    {
+      "zaman": "02:12",
+      "tur": "kod",
+      "icerik": "import pandas as pd\nimport numpy as np\nimport random as rd\nfrom sklearn.decomposition import PCA\nfrom sklearn import preprocessing\nimport matplotlib.pyplot as plt"
+    },
+    {
+      "zaman": "02:36",
+      "tur": "kod",
+      "icerik": "import pandas as pd\nimport numpy as np\nimport random as rd\nfrom sklearn.decomposition import PCA\nfrom sklearn import preprocessing\nimport matplotlib.pyplot as plt\n\ngenes = ['gene' + str(i) for i in range(1,101)]"
+    },
+    {
+      "zaman": "02:54",
+      "tur": "kod",
+      "icerik": "import pandas as pd\nimport numpy as np\nimport random as rd\nfrom sklearn.decomposition import PCA\nfrom sklearn import preprocessing\nimport matplotlib.pyplot as plt\n\ngenes = ['gene' + str(i) for i in range(1,101)]\n\nwt = ['wt' + str(i) for i in range(1,6)]\nko = ['ko' + str(i) for i in range(1,6)]"
+    },
+    {
+      "zaman": "03:24",
+      "tur": "kod",
+      "icerik": "import pandas as pd\nimport numpy as np\nimport random as rd\nfrom sklearn.decomposition import PCA\nfrom sklearn import preprocessing\nimport matplotlib.pyplot as plt\n\ngenes = ['gene' + str(i) for i in range(1,101)]\n\nwt = ['wt' + str(i) for i in range(1,6)]\nko = ['ko' + str(i) for i in range(1,6)]\n\ndata = pd.DataFrame(columns=[*wt, *ko], index=genes)"
+    },
+    {
+      "zaman": "03:54",
+      "tur": "kod",
+      "icerik": "import pandas as pd\nimport numpy as np\nimport random as rd\nfrom sklearn.decomposition import PCA\nfrom sklearn import preprocessing\nimport matplotlib.pyplot as plt\n\ngenes = ['gene' + str(i) for i in range(1,101)]\n\nwt = ['wt' + str(i) for i in range(1,6)]\nko = ['ko' + str(i) for i in range(1,6)]\n\ndata = pd.DataFrame(columns=[*wt, *ko], index=genes)\n\nfor gene in data.index:\n    data.loc[gene,'wt1':'wt5'] = np.random.poisson(lam=rd.randrange(10,1000), size=5)\n    data.loc[gene,'ko1':'ko5'] = np.random.poisson(lam=rd.randrange(10,1000), size=5)"
+    },
+    {
+      "zaman": "04:45",
+      "tur": "tablo",
+      "icerik": "wt1 wt2 wt3 wt4 wt5 ko1 ko2 ko3 ko4 ko5\ngene1 647 640 624 614 623 426 377 367 408 394\ngene2 128 149 133 138 139 249 258 242 244 248\ngene3 480 484 478 479 509 564 591 543 557 562\ngene4 51 62 58 51 50 1033 1031 994 957 959\ngene5 952 885 888 935 917 446 464 443 421 434"
+    },
+    {
+      "zaman": "05:00",
+      "tur": "kod",
+      "icerik": "print(data.head())\nprint(data.shape)"
+    },
+    {
+      "zaman": "05:21",
+      "tur": "kod",
+      "icerik": "scaled_data = preprocessing.scale(data.T)"
+    },
+    {
+      "zaman": "06:12",
+      "tur": "kod",
+      "icerik": "StandardScaler().fit_transform(data.T)"
+    },
+    {
+      "zaman": "06:39",
+      "tur": "formul",
+      "icerik": "\\frac{( \\text{measurements} - \\text{mean} )^2}{\\text{the number of measurements}}"
+    },
+    {
+      "zaman": "06:57",
+      "tur": "formul",
+      "icerik": "\\frac{( \\text{measurements} - \\text{mean} )^2}{\\text{the number of measurements} - 1}"
+    },
+    {
+      "zaman": "07:54",
+      "tur": "kod",
+      "icerik": "pca = PCA()"
+    },
+    {
+      "zaman": "08:27",
+      "tur": "kod",
+      "icerik": "pca.fit(scaled_data)\npca_data = pca.transform(scaled_data)"
+    },
+    {
+      "zaman": "08:57",
+      "tur": "kod",
+      "icerik": "per_var = np.round(pca.explained_variance_ratio_* 100, decimals=1)\nlabels = ['PC' + str(x) for x in range(1, len(per_var)+1)]\n\nplt.bar(x=range(1,len(per_var)+1), height=per_var, tick_label=labels)\nplt.ylabel('Percentage of Explained Variance')\nplt.xlabel('Principal Component')\nplt.title('Scree Plot')\nplt.show()"
+    },
+    {
+      "zaman": "09:42",
+      "tur": "kod",
+      "icerik": "pca_df = pd.DataFrame(pca_data, index=[*wt, *ko], columns=labels)\n\nplt.scatter(pca_df.PC1, pca_df.PC2)\nplt.title('My PCA Graph')\nplt.xlabel('PC1 - {0}%'.format(per_var[0]))\nplt.ylabel('PC2 - {0}%'.format(per_var[1]))\n\nfor sample in pca_df.index:\n    plt.annotate(sample, (pca_df.PC1.loc[sample], pca_df.PC2.loc[sample]))"
+    },
+    {
+      "zaman": "09:45",
+      "tur": "kod",
+      "icerik": "plt.show()"
+    },
+    {
+      "zaman": "10:30",
+      "tur": "kod",
+      "icerik": "loading_scores = pd.Series(pca.components_[0], index=genes)"
+    },
+    {
+      "zaman": "10:54",
+      "tur": "kod",
+      "icerik": "sorted_loading_scores = loading_scores.abs().sort_values(ascending=False)\n\ntop_10_genes = sorted_loading_scores[0:10].index.values"
+    },
+    {
+      "zaman": "11:06",
+      "tur": "sonuc",
+      "icerik": "gene11 0.105300\ngene38 0.105283\ngene65 -0.105253\ngene20 -0.105229\ngene47 0.105225\ngene27 -0.105220\ngene30 -0.105220\ngene72 -0.105207\ngene68 -0.105198\ngene64 0.105192\ndtype: float64"
+    }
+  ],
+  "meta": {
+    "slide_frames": 39,
+    "slide_items": 24,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 15.65
+  }
+}

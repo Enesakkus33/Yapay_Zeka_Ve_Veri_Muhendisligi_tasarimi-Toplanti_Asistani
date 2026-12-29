@@ -1,0 +1,65 @@
+{
+ "ogeler": [
+  {
+   "zaman": "01:27",
+   "tur": "liste",
+   "icerik": "46 Chromosomes"
+  },
+  {
+   "zaman": "01:36",
+   "tur": "liste",
+   "icerik": "Nucleic Acid"
+  },
+  {
+   "zaman": "01:57",
+   "tur": "liste",
+   "icerik": "POLYMERS"
+  },
+  {
+   "zaman": "02:21",
+   "tur": "liste",
+   "icerik": "5 - CARBON SUGAR MOLECULE\nA PHOSPHATE GROUP\n1 OF 4 NITROGEN BASES"
+  },
+  {
+   "zaman": "02:51",
+   "tur": "liste",
+   "icerik": "Double Helix"
+  },
+  {
+   "zaman": "03:33",
+   "tur": "liste",
+   "icerik": "5' (5 PRIME) & 3' (3 PRIME)\n[5' --> 3']"
+  },
+  {
+   "zaman": "04:21",
+   "tur": "liste",
+   "icerik": "Base Sequence"
+  },
+  {
+   "zaman": "04:57",
+   "tur": "sonuc",
+   "icerik": "6 billion"
+  },
+  {
+   "zaman": "05:24",
+   "tur": "liste",
+   "icerik": "5' - AGGTCCG - 3'"
+  },
+  {
+   "zaman": "06:03",
+   "tur": "liste",
+   "icerik": "RNA\nSINGLE STRAND\nSUGAR PHOSPHATE BACKBONE\nNUCLEOTIDE BASES\nRIBOSE (ONE MORE OXYGEN)"
+  },
+  {
+   "zaman": "12:27",
+   "tur": "liste",
+   "icerik": "1) NUCLEIC ACIDS\n2) DNA\n   A) POLYMERS, NUCLEOTIDES & POLYNUCLEOTIDES\n   B) THREE INGREDIENTS FOR A NUCLEOTIDE\n   C) 5' --> 3' AND 3' --> 5'\n   D) BASE PAIRS\n   E) BASE SEQUENCES\n3) POP QUIZ\n4) RNA\n   A) THREE DIFFERENCES FROM DNA\n5) BIOLO - GRAPHY\n6) REPLICATION\n   A) HELICASE AND UNZIPPING\n   B) LEADING STRAND\n   C) DNA POLYMERASE\n   D) RNA PRIMASE\n   E) LAGGING STRAND\n   F) OKAZAKI FRAGMENTS\n   G) DNA LIGASE"
+  }
+ ],
+ "meta": {
+  "slide_frames": 50,
+  "slide_items": 11,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

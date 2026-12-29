@@ -1,0 +1,9 @@
+[
+  {
+    "tur": "celiski",
+    "eski_metin": "sol taraf encoder (kod çözücü olmayan/kodlayıcı), sağ taraf ise decoder (kod çözücü) yapısını temsil eder.",
+    "yeni_metin": "sol taraf encoder, sağ taraf ise decoder yapısını temsil eder.",
+    "kanit": "Yani şu sol taraftaki kutu enkoder, sağ taraftaki kutu decoder olarak düşünülebilir.",
+    "sonuc": "metin_bulunamadi"
+  }
+]

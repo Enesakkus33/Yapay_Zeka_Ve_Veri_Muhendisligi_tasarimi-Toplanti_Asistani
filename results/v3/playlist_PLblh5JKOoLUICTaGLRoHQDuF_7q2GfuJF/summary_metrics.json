@@ -1,0 +1,309 @@
+{
+  "total_videos": 15,
+  "succeeded": 15,
+  "failed": 0,
+  "success_rate": 1.0,
+  "languages": {
+    "en": 15
+  },
+  "devices_used": {
+    "cuda": 15
+  },
+  "llm_models_used": {
+    "gemini-3.5-flash-lite": 15
+  },
+  "manual_caption_count": 6,
+  "auto_caption_count": 9,
+  "metrics": {
+    "duration_min": {
+      "count": 15,
+      "mean": 10.732,
+      "median": 8.5,
+      "min": 0.7,
+      "max": 27.44,
+      "p95": 24.017
+    },
+    "download_time_sec": {
+      "count": 15,
+      "mean": 0.0013,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.01,
+      "p95": 0.01
+    },
+    "asr_time_sec": {
+      "count": 15,
+      "mean": 20.742,
+      "median": 14.82,
+      "min": 1.81,
+      "max": 51.39,
+      "p95": 46.567
+    },
+    "llm_time_sec": {
+      "count": 15,
+      "mean": 17.1273,
+      "median": 13.66,
+      "min": 8.0,
+      "max": 46.43,
+      "p95": 31.128
+    },
+    "pipeline_time_sec": {
+      "count": 15,
+      "mean": 37.8693,
+      "median": 33.39,
+      "min": 15.64,
+      "max": 97.82,
+      "p95": 75.77
+    },
+    "pipeline_time_per_10min_sec": {
+      "count": 15,
+      "mean": 53.423,
+      "median": 35.6574,
+      "min": 22.7333,
+      "max": 224.4976,
+      "p95": 136.0788
+    },
+    "total_time_sec": {
+      "count": 15,
+      "mean": 19.898,
+      "median": 15.23,
+      "min": 9.69,
+      "max": 48.21,
+      "p95": 42.645
+    },
+    "total_time_per_10min_sec": {
+      "count": 15,
+      "mean": 40.9058,
+      "median": 21.5751,
+      "min": 5.4949,
+      "max": 220.0478,
+      "p95": 166.3062
+    },
+    "rtf": {
+      "count": 15,
+      "mean": 0.0329,
+      "median": 0.029,
+      "min": 0.027,
+      "max": 0.0672,
+      "p95": 0.0505
+    },
+    "time_per_10min_sec": {
+      "count": 15,
+      "mean": 19.7173,
+      "median": 17.42,
+      "min": 16.22,
+      "max": 40.31,
+      "p95": 30.265
+    },
+    "transcript_words": {
+      "count": 15,
+      "mean": 1410.8,
+      "median": 1122.0,
+      "min": 52.0,
+      "max": 3689.0,
+      "p95": 3070.2
+    },
+    "words_per_min": {
+      "count": 15,
+      "mean": 128.3333,
+      "median": 130.3,
+      "min": 74.6,
+      "max": 156.5,
+      "p95": 143.27
+    },
+    "avg_logprob": {
+      "count": 15,
+      "mean": -0.1651,
+      "median": -0.1612,
+      "min": -0.2762,
+      "max": -0.1268,
+      "p95": -0.1318
+    },
+    "avg_no_speech_prob": {
+      "count": 15,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
+    },
+    "low_conf_ratio": {
+      "count": 15,
+      "mean": 0.0,
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "p95": 0.0
+    },
+    "repetition_ratio": {
+      "count": 15,
+      "mean": 0.0442,
+      "median": 0.0412,
+      "min": 0.0,
+      "max": 0.1131,
+      "p95": 0.091
+    },
+    "caption_wer_raw": {
+      "count": 15,
+      "mean": 0.0372,
+      "median": 0.0324,
+      "min": 0.0138,
+      "max": 0.0687,
+      "p95": 0.0639
+    },
+    "caption_wer": {
+      "count": 15,
+      "mean": 0.0364,
+      "median": 0.0327,
+      "min": 0.0127,
+      "max": 0.0618,
+      "p95": 0.0582
+    },
+    "caption_cer": {
+      "count": 15,
+      "mean": 0.025,
+      "median": 0.0257,
+      "min": 0.004,
+      "max": 0.0496,
+      "p95": 0.0494
+    },
+    "caption_rouge_l": {
+      "count": 15,
+      "mean": 0.9741,
+      "median": 0.9765,
+      "min": 0.9572,
+      "max": 0.9913,
+      "p95": 0.9891
+    },
+    "term_acc_raw": {
+      "count": 15,
+      "mean": 0.9656,
+      "median": 1.0,
+      "min": 0.75,
+      "max": 1.0,
+      "p95": 1.0
+    },
+    "term_acc_fixed": {
+      "count": 15,
+      "mean": 0.9656,
+      "median": 1.0,
+      "min": 0.75,
+      "max": 1.0,
+      "p95": 1.0
+    },
+    "notes_words": {
+      "count": 15,
+      "mean": 938.0667,
+      "median": 937.0,
+      "min": 283.0,
+      "max": 1429.0,
+      "p95": 1343.6
+    },
+    "compression_ratio": {
+      "count": 15,
+      "mean": 1.1524,
+      "median": 0.8447,
+      "min": 0.3626,
+      "max": 5.4423,
+      "p95": 2.748
+    },
+    "section_completeness": {
+      "count": 15,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p95": 1.0
+    },
+    "grounding_rate": {
+      "count": 15,
+      "mean": 0.7429,
+      "median": 0.7778,
+      "min": 0.3846,
+      "max": 1.0,
+      "p95": 0.95
+    },
+    "summary_rouge_l": {
+      "count": 15,
+      "mean": 0.0098,
+      "median": 0.0089,
+      "min": 0.0,
+      "max": 0.0223,
+      "p95": 0.0217
+    },
+    "summary_rouge_l_precision": {
+      "count": 15,
+      "mean": 0.1144,
+      "median": 0.1081,
+      "min": 0.0,
+      "max": 0.2456,
+      "p95": 0.2083
+    },
+    "semantic_sim_summary": {
+      "count": 15,
+      "mean": 0.811,
+      "median": 0.8107,
+      "min": 0.7143,
+      "max": 0.8673,
+      "p95": 0.863
+    },
+    "semantic_sim_notes": {
+      "count": 15,
+      "mean": 0.8538,
+      "median": 0.8554,
+      "min": 0.7443,
+      "max": 0.8876,
+      "p95": 0.8867
+    }
+  },
+  "manual_caption_metrics": {
+    "caption_wer_raw": {
+      "count": 6,
+      "mean": 0.0362,
+      "median": 0.0338,
+      "min": 0.0138,
+      "max": 0.0687,
+      "p95": 0.063
+    },
+    "caption_wer": {
+      "count": 6,
+      "mean": 0.0347,
+      "median": 0.0384,
+      "min": 0.0127,
+      "max": 0.0567,
+      "p95": 0.054
+    },
+    "caption_cer": {
+      "count": 6,
+      "mean": 0.0262,
+      "median": 0.0264,
+      "min": 0.004,
+      "max": 0.0496,
+      "p95": 0.0483
+    },
+    "caption_rouge_l": {
+      "count": 6,
+      "mean": 0.9777,
+      "median": 0.9745,
+      "min": 0.9668,
+      "max": 0.9913,
+      "p95": 0.9905
+    },
+    "term_acc_raw": {
+      "count": 6,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p95": 1.0
+    },
+    "term_acc_fixed": {
+      "count": 6,
+      "mean": 1.0,
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0,
+      "p95": 1.0
+    }
+  }
+}

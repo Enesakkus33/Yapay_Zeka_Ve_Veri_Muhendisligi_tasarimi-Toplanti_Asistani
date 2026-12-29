@@ -16,8 +16,10 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from src.extractor import download_audio, transcribe_audio_with_whisper
+from src.extractor import DEFAULT_WHISPER_MODEL, download_audio, fetch_description, transcribe_audio_with_whisper
+from src.fixer import fix_transcript
 from src.summarizer import generate_study_notes
+from src.slides import download_video, frames_of_items, read_slides, slides_to_text
 from src.terms import correct
 
 logging.basicConfig(
@@ -54,10 +56,11 @@ def main():
         description="Whisper (Tam Transkript) + Gemini (Ders Notu) Hibrit Asistan",
     )
     parser.add_argument("url", help="YouTube video URL'si")
-    parser.add_argument("--whisper-model", default="base", help="Whisper model boyutu (varsayılan: base)")
+    parser.add_argument("--whisper-model", default=DEFAULT_WHISPER_MODEL, help="Whisper model boyutu (varsayılan: %(default)s)")
     parser.add_argument("--gemini-model", default=None, help="Gemini model adı (varsayılan: .env)")
     parser.add_argument("--glossary", default="", help="Düzeltilecek alan terimleri (; ile ayrılmış)")
     parser.add_argument("--output", default="output", help="Çıktı klasörü (varsayılan: ./output)")
+    parser.add_argument("--slides", action="store_true", help="Ekrandaki formül, kod ve tabloları da nota ekle (videoyu indirir, kareleri Gemini'ye gönderir)")
     parser.add_argument("--keep-audio", action="store_true", help="İndirilen ses dosyasını silme")
     args = parser.parse_args()
 
@@ -84,6 +87,7 @@ def main():
         language, full_transcript, segments = transcribe_audio_with_whisper(
             audio_path=audio_path,
             model_size=args.whisper_model,
+            hotwords=title,
         )
     except Exception as e:
         logger.error(f"Whisper transkripsiyon hatası: {e}")
@@ -95,6 +99,26 @@ def main():
     if glossary:
         full_transcript = "\n".join(correct(line, glossary) for line in full_transcript.splitlines())
 
+    slides_text, frames = "", []
+    if args.slides:
+        print("🖼️ Ekrandaki formül, kod ve tablolar okunuyor...")
+        try:
+            video_path = download_video(args.url, Path("temp_audio"))
+            items, _ = read_slides(video_path, title, args.gemini_model)
+            slides_text = slides_to_text(items)
+            frames = frames_of_items(video_path, items) if items else []
+            video_path.unlink(missing_ok=True)
+        except Exception as e:
+            logger.warning(f"Ekran içeriği okunamadı, yalnızca konuşma kullanılacak: {e}")
+
+    print("🔎 Transkriptteki tanıma hataları düzeltiliyor...")
+    try:
+        full_transcript, fix_meta = fix_transcript(full_transcript, title, fetch_description(args.url), slides_text, args.gemini_model, audio_path, language)
+        applied = [f for f in fix_meta["fixes"] if f["sonuc"] == "uygulandi"]
+        print(f"   ✅ {len(applied)} düzeltme yapıldı\n")
+    except Exception as e:
+        logger.warning(f"Transkript düzeltilemedi, olduğu gibi kullanılacak: {e}")
+
     # 3. Ders Notu Üretimi (Gemini)
     print("🧠 Adım 3/3: Gemini transkripti inceliyor, ders notu ve özet hazırlanıyor...")
     try:
@@ -102,6 +126,9 @@ def main():
             transcript_text=full_transcript,
             video_title=title,
             model_name=args.gemini_model,
+            slides_text=slides_text,
+            general_fixer=True,
+            frames=frames,
         )
     except Exception as e:
         logger.error(f"Gemini analiz hatası: {e}")

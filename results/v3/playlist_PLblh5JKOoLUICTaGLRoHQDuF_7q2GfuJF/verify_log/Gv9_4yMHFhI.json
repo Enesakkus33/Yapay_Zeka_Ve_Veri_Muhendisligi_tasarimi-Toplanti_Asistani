@@ -1,0 +1,9 @@
+[
+  {
+    "tur": "celiski",
+    "eski_metin": "Bu karar ağacının amacı, bir kişinin StatQuest'i sevip sevmeyeceğini **tahmin etmek** veya kişiyi StatQuest'i sevenler/ciddiye almayanlar olarak **sınıflandırmaktır**.",
+    "yeni_metin": "Bu karar ağacının amacı, bir kişinin StatQuest'i sevip sevmeyeceğini **tahmin etmek** veya kişiyi StatQuest'i sevenler/ciddiye almayanlar olarak **sınıflandırmaktır**.",
+    "kanit": "Alternatively, we could say that this decision tree classifies a person as either someone who loves StatQuest or someone who doesn't.",
+    "sonuc": "degisiklik_yok"
+  }
+]

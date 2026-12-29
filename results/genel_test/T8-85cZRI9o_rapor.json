@@ -1,0 +1,63 @@
+{
+  "video_id": "T8-85cZRI9o",
+  "title": "Inflation and Bubbles and Tulips: Crash Course Economics #7",
+  "language": "en",
+  "llm_sec": 48.3,
+  "model": "gemini-3.5-flash-lite",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.1027,
+    "kural": 0.1032,
+    "genel": 0.1027
+  },
+  "transcript_fixes": [
+    {
+      "satir": 1,
+      "eski": "Jacob, you're a teacher, so on behalf of students everywhere, BOP QUIZ ON YOU!",
+      "yeni": "Jacob, you're a teacher, so on behalf of students everywhere, POP QUIZ ON YOU!",
+      "gerekce": "Videodaki söylemde 'POP QUIZ ON YOU!' denmektedir, 'BOP' yanlış yazılmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: POP QUIZ"
+    },
+    {
+      "satir": 57,
+      "eski": "That last slice of pizza is $2, but Hank might offer $3. John might counteroff for $10. Actually, this might be a bad example since John and Hank would probably share the pizza with their brothers.",
+      "yeni": "That last slice of pizza is $2, but Hank might offer $3. John might counteroffer $10. Actually, this might be a bad example since John and Hank would probably share the pizza with their brothers.",
+      "gerekce": "Metinde 'counteroff for $10' şeklinde yanlış tanınan ifade konuşmacının 'counteroffer $10' (10 dolarlık karşı teklif) sözüdür.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: counteroffer"
+    },
+    {
+      "satir": 88,
+      "eski": "And economists like Robert Schiller and Nouriel Roubini were predicting a crash.",
+      "yeni": "And economists like Robert Shiller and Nouriel Roubini were predicting a crash.",
+      "gerekce": "Ekonomi alanındaki ünlü isim Shiller'ın adı metinde 'Schiller' olarak yanlış yazılmıştır, doğrusu 'Shiller'dır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Robert Shiller"
+    },
+    {
+      "satir": 94,
+      "eski": "Oh, NINJA stands for no interest, no jobs, and no assets?",
+      "yeni": "Oh, NINJA stands for no income, no job, and no assets?",
+      "gerekce": "NINJA açılımı 'no income, no job, no assets' şeklindedir (bağlama ve finansal terimlere göre).",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: no income, no job, and no assets?"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 1299,
+    "compression_ratio": 0.6859,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 31,
+    "grounding_rate": 0.7419,
+    "summary_rouge_l": 0.001,
+    "summary_rouge_l_precision": 0.0244,
+    "is_cross_lingual": true
+  }
+}

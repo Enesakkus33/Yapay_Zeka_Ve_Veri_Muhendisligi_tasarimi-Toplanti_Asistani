@@ -1,0 +1,12 @@
+{
+  "playlist_url": "https://www.youtube.com/playlist?list=PLh9ECzBB8tJMNOyR5qTmsJpAQEylrPMHF",
+  "playlist_title": "LLM (Large Language Models) Büyük Dil Modelleri",
+  "whisper_model": "large-v3-turbo",
+  "device": "cuda",
+  "hotwords": "video_basligi",
+  "notes_input": "terim_duzeltilmis",
+  "verify_notes": true,
+  "slides": true,
+  "pin_model": true,
+  "limit": 50
+}

@@ -1,0 +1,110 @@
+{
+ "ogeler": [
+  {
+   "zaman": "01:45",
+   "tur": "liste",
+   "icerik": "1791\nHaziran - Soylular kaçmaya çalıştı\nTemmuz - jakobenler"
+  },
+  {
+   "zaman": "01:57",
+   "tur": "liste",
+   "icerik": "Ev Hapsi"
+  },
+  {
+   "zaman": "02:24",
+   "tur": "liste",
+   "icerik": "1791\nHaziran - Soylular kaçmaya çalıştı\nTemmuz - jakobenler\nChamp De Mars Katliamı\nAğustos - Pillnitz Deklarasyonu"
+  },
+  {
+   "zaman": "03:15",
+   "tur": "liste",
+   "icerik": "1791 Anayasası\nMeşruti monarşi"
+  },
+  {
+   "zaman": "04:36",
+   "tur": "liste",
+   "icerik": "Fransanın para sıkıntısı\nİnsanlar Aç"
+  },
+  {
+   "zaman": "05:57",
+   "tur": "liste",
+   "icerik": "1792\n(Nisan) Avusturya'ya savaş ilanı"
+  },
+  {
+   "zaman": "07:03",
+   "tur": "liste",
+   "icerik": "Brunswick Manifestosu"
+  },
+  {
+   "zaman": "08:00",
+   "tur": "liste",
+   "icerik": "Ağustos - Tuileries saldırısı\nKrallık yönetimi geri getirilmek isteniyor"
+  },
+  {
+   "zaman": "08:39",
+   "tur": "liste",
+   "icerik": "=> 16. Louis Hapsedildi"
+  },
+  {
+   "zaman": "09:15",
+   "tur": "liste",
+   "icerik": "Cumhuriyet ilan edildi\n1400"
+  },
+  {
+   "zaman": "10:09",
+   "tur": "liste",
+   "icerik": "Eylül\nYeni Hükümet"
+  },
+  {
+   "zaman": "10:15",
+   "tur": "liste",
+   "icerik": "Eylül Valmy Çıkmazı"
+  },
+  {
+   "zaman": "10:45",
+   "tur": "liste",
+   "icerik": "1793\nOcak - 16. Louisin idamı\nGiyotin"
+  },
+  {
+   "zaman": "11:45",
+   "tur": "liste",
+   "icerik": "Şubat - Hollanda ve İngiltere ile savaş"
+  },
+  {
+   "zaman": "12:15",
+   "tur": "liste",
+   "icerik": "Genel seferberlik"
+  },
+  {
+   "zaman": "13:06",
+   "tur": "liste",
+   "icerik": "Genel seferberlik - 1 milyon asker"
+  },
+  {
+   "zaman": "14:00",
+   "tur": "liste",
+   "icerik": "Maximiliyen Robespere\nSosyal Güvenlik Komitesi"
+  },
+  {
+   "zaman": "14:45",
+   "tur": "liste",
+   "icerik": "Terörün Saltanatı\n~16,000"
+  },
+  {
+   "zaman": "15:42",
+   "tur": "liste",
+   "icerik": "Temmuz 1794\nThermidorian ayaklanması"
+  },
+  {
+   "zaman": "17:15",
+   "tur": "liste",
+   "icerik": "Toulon - 1793 Temmuz\nNapolyon Bonapart"
+  }
+ ],
+ "meta": {
+  "slide_frames": 32,
+  "slide_items": 20,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

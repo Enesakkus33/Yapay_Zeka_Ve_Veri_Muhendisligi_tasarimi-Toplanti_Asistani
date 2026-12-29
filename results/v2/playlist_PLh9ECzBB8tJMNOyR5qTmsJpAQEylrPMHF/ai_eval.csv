@@ -1,0 +1,2 @@
+﻿index,video_id,ai_transcript_score_1_5,ai_notes_score_1_5,ai_hallucination_0_1,ai_findings
+1,j-H1Ilwup40,4,4,0,"Terimler okunur hale gelmiş, one-hot uydurması ve 1,25/1,5 token hatası giderilmiş. Yazım hataları: sayrısal, neredceden."

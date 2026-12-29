@@ -1,0 +1,86 @@
+{
+  "video_id": "S4teCd9Zypk",
+  "title": "Ortaçağ ve Bizans Sanatı (Sanat Tarihi)",
+  "language": "tr",
+  "llm_sec": 30.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "hata",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.1031,
+    "kural": 0.1031,
+    "genel": 0.0897
+  },
+  "transcript_fixes": [
+    {
+      "satir": 29,
+      "eski": "Aforoze'den",
+      "yeni": "aforoz eden",
+      "gerekce": "Konuşmacı 'Aforoz eden bir mektup' demek istemiştir, konuşma tanıma bunu hatalı yazmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Hatta ikonoklazmı aforoz eden bir mektupta gönderdi.",
+      "akustik": 1.93
+    },
+    {
+      "satir": 29,
+      "eski": "mektupta",
+      "yeni": "mektup da",
+      "gerekce": "Konuşmacı 'Aforoz eden bir mektup' demek istemiştir, konuşma tanıma bunu hatalı yazmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Hatta ikonoklazmı Aforoze'den bir mektup da gönderdi.",
+      "akustik": -2.94
+    },
+    {
+      "satir": 30,
+      "eski": "Aforoze'din",
+      "yeni": "aforoz edin",
+      "gerekce": "Bağlama göre 'Aforoz edin' ifadesi geçmektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Bu bir Bizans kafiri, aforoz edin şunu, hadi!",
+      "akustik": 10.92
+    },
+    {
+      "satir": 31,
+      "eski": "batıdaki",
+      "yeni": "Batı'daki",
+      "gerekce": "Konuşmacının 'batıdaki' ifadesi konuşma tanıma tarafından küçük harfle ve yanlış yazılmış, bağlama göre 'Batı'daki' olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Sonuç olarak Batı'daki sanatçılar daha fazla yaratıcı özgürlüğe sahipti.",
+      "akustik": -2.59
+    },
+    {
+      "satir": 34,
+      "eski": "batılı",
+      "yeni": "Batılı",
+      "gerekce": "Konuşmacının 'batılı' ifadesi bağlama göre büyük harfle 'Batılı' yazılmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Ortaçağ'ın sonlarına doğru Batılı sanatçılar farklı görsel deneyimlerle ilgilenmeye başladılar.",
+      "akustik": -1.12
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 2,
+      "eski": "Bu konuşma, Ortaçağ ve Bizans döneminde sanatın gelişimini, Roma İmparatorluğu'nun ikiye bölünmesi ve sonrasındaki kültürel-politik ayrışmalar ekseninde ele almaktadır. Batı Roma İmparatorluğu'nun barbar istihlakları sonucu yıkılması ve Katolik Kilisesi'nin etkisiyle şekillenen sanat anlayışı ile bin yıl daha varlığını sürdüren Bizans İmparatorluğu'ndaki İkonoklazm hareketinin sanat üzerindeki dönüştürücü etkileri karşılaştırmalı olarak incelenmektedir.",
+      "yeni": "Bu konuşma, Ortaçağ ve Bizans döneminde sanatın gelişimini, Roma İmparatorluğu'nun ikiye bölünmesi ve sonrasındaki kültürel-politik ayrışmalar ekseninde ele almaktadır. Batı Roma İmparatorluğu'nun barbar istilaları sonucu yıkılması ve Katolik Kilisesi'nin etkisiyle şekillenen sanat anlayışı ile bin yıl daha varlığını sürdüren Bizans İmparatorluğu'ndaki İkonoklazm hareketinin sanat üzerindeki dönüştürücü etkileri karşılaştırmalı olarak incelenmektedir.",
+      "gerekce": "Kaynak metinde 'barbar istihlakları' değil 'barbar kavimler tarafından kuşatılması/işgal edilmesi' geçmektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "Kaynak metinde 'barbar istihlakları' ifadesi geçmemektedir. Metindeki 'istihlak' kelimesi hatalı kullanılmış olup doğrusu 'istilaları' olmalıdır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 669,
+    "compression_ratio": 1.5102,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 21,
+    "grounding_rate": 1.0,
+    "summary_rouge_l": 0.0648,
+    "summary_rouge_l_precision": 0.3137,
+    "is_cross_lingual": false
+  }
+}

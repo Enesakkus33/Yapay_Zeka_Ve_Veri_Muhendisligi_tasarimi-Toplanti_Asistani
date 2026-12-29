@@ -1,0 +1,51 @@
+{
+  "ogeler": [
+    {
+      "zaman": "01:09",
+      "tur": "formul",
+      "icerik": "y = y\\text{-}intercept + \\text{slope } x"
+    },
+    {
+      "zaman": "01:09",
+      "tur": "formul",
+      "icerik": "y = y\\text{-}intercept + \\text{slope } x + \\text{slope } z"
+    },
+    {
+      "zaman": "02:27",
+      "tur": "formul",
+      "icerik": "R^2 = \\frac{\\text{SS}(\\text{mean}) - \\text{SS}(\\text{fit})}{\\text{SS}(\\text{mean})}"
+    },
+    {
+      "zaman": "02:57",
+      "tur": "formul",
+      "icerik": "F = \\frac{\\text{SS}(\\text{mean}) - \\text{SS}(\\text{fit}) / (p_{\\text{fit}} - p_{\\text{mean}})}{\\text{SS}(\\text{fit}) / (n - p_{\\text{fit}})}"
+    },
+    {
+      "zaman": "03:09",
+      "tur": "sonuc",
+      "icerik": "p_{\\text{fit}} = 2"
+    },
+    {
+      "zaman": "03:15",
+      "tur": "sonuc",
+      "icerik": "p_{\\text{fit}} = 3"
+    },
+    {
+      "zaman": "04:21",
+      "tur": "formul",
+      "icerik": "F = \\frac{\\text{SS}(\\text{simple}) - \\text{SS}(\\text{multiple}) / (p_{\\text{multiple}} - p_{\\text{simple}})}{\\text{SS}(\\text{multiple}) / (n - p_{\\text{multiple}})}"
+    },
+    {
+      "zaman": "04:45",
+      "tur": "sonuc",
+      "icerik": "p_{\\text{multiple}} = 3"
+    }
+  ],
+  "meta": {
+    "slide_frames": 17,
+    "slide_items": 8,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 2,
+    "slide_time_sec": 19.0
+  }
+}

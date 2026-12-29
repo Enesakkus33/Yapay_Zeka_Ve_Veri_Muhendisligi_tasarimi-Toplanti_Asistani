@@ -1,0 +1,46 @@
+{
+  "ogeler": [
+    {
+      "zaman": "03:51",
+      "tur": "formul",
+      "icerik": "\\sqrt{(3 - 0.25)^2 + (2.9 - 0.8)^2}"
+    },
+    {
+      "zaman": "04:15",
+      "tur": "formul",
+      "icerik": "\\sqrt{(3 - 0.25)^2 + (2.9 - 0.8)^2 + (2.9 - 0.8)^2...}"
+    },
+    {
+      "zaman": "05:15",
+      "tur": "formul",
+      "icerik": "\\text{The log fold change for Gene1} = \\log(\\frac{3}{0.25})"
+    },
+    {
+      "zaman": "05:30",
+      "tur": "formul",
+      "icerik": "\\text{The log fold change for Gene2} = \\log(\\frac{2.9}{0.8})"
+    },
+    {
+      "zaman": "05:42",
+      "tur": "formul",
+      "icerik": "\\text{The log fold change for Gene8} = \\log(\\frac{1}{2.7})"
+    },
+    {
+      "zaman": "06:00",
+      "tur": "formul",
+      "icerik": "\\text{Gene1} = \\log(\\frac{3}{0.25}) = 3.58"
+    },
+    {
+      "zaman": "06:45",
+      "tur": "liste",
+      "icerik": "Manhattan Distance\\nHamming Distance\\nGreat Circle Distance"
+    }
+  ],
+  "meta": {
+    "slide_frames": 26,
+    "slide_items": 7,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 8.11
+  }
+}

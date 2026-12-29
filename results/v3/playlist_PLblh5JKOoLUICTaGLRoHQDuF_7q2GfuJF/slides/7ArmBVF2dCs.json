@@ -1,0 +1,76 @@
+{
+  "ogeler": [
+    {
+      "zaman": "05:30",
+      "tur": "formul",
+      "icerik": "SS(mean) = (data - mean)^2"
+    },
+    {
+      "zaman": "05:30",
+      "tur": "formul",
+      "icerik": "Variation\\ around\\ the\\ mean = \\frac{(data - mean)^2}{n}"
+    },
+    {
+      "zaman": "06:15",
+      "tur": "formul",
+      "icerik": "SS(fit) = (data - line)^2"
+    },
+    {
+      "zaman": "06:15",
+      "tur": "formul",
+      "icerik": "Var(fit) = \\frac{(data - line)^2}{n}"
+    },
+    {
+      "zaman": "06:27",
+      "tur": "formul",
+      "icerik": "Var(fit) = \\frac{SS(fit)}{n}"
+    },
+    {
+      "zaman": "07:00",
+      "tur": "formul",
+      "icerik": "Variance(something) = \\frac{Sums\\ of\\ squares}{The\\ number\\ of\\ those\\ things}"
+    },
+    {
+      "zaman": "07:48",
+      "tur": "formul",
+      "icerik": "R^2 = \\frac{Var(mean) - Var(fit)}{Var(mean)}"
+    },
+    {
+      "zaman": "09:21",
+      "tur": "formul",
+      "icerik": "R^2 = \\frac{SS(mean) - SS(fit)}{SS(mean)}"
+    },
+    {
+      "zaman": "17:27",
+      "tur": "formul",
+      "icerik": "R^2 = \\frac{Var(mouse\\ size) - Var(after\\ taking\\ weight\\ into\\ account)}{Var(mouse\\ size)}"
+    },
+    {
+      "zaman": "17:36",
+      "tur": "formul",
+      "icerik": "R^2 = \\frac{The\\ variation\\ in\\ mouse\\ size\\ explained\\ by\\ weight}{The\\ variation\\ in\\ mouse\\ size\\ without\\ taking\\ weight\\ into\\ account}"
+    },
+    {
+      "zaman": "18:18",
+      "tur": "formul",
+      "icerik": "F = \\frac{The\\ variation\\ in\\ mouse\\ size\\ explained\\ by\\ weight}{The\\ variation\\ in\\ mouse\\ size\\ not\\ explained\\ by\\ weight}"
+    },
+    {
+      "zaman": "19:33",
+      "tur": "formul",
+      "icerik": "F = \\frac{SS(mean) - SS(fit) / (p_{fit} - p_{mean})}{SS(fit) / (n - p_{fit})}"
+    },
+    {
+      "zaman": "24:15",
+      "tur": "formul",
+      "icerik": "F = \\frac{SS(mean) - SS(fit) / p_{extra}}{SS(fit) / (n - p_{fit})}"
+    }
+  ],
+  "meta": {
+    "slide_frames": 54,
+    "slide_items": 13,
+    "slide_model": "gemini-3.5-flash-lite",
+    "slide_attempts": 1,
+    "slide_time_sec": 14.88
+  }
+}

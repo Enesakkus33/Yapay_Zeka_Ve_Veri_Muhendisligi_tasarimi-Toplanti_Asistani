@@ -38,14 +38,18 @@ if str(ROOT_DIR) not in sys.path:
 load_dotenv(ROOT_DIR / ".env")
 
 from src.extractor import (
+    DEFAULT_WHISPER_MODEL,
     download_audio,
     fetch_playlist_videos,
     fetch_video_captions_cached,
     get_whisper_model,
     transcribe_audio_detailed,
 )
+from src import summarizer
 from src.summarizer import generate_study_notes_with_meta
 from src.extract import llm_tasks, rule_tasks
+from src.slides import download_video, read_slides, slides_to_text
+from src.terms import correct
 import src.evaluate as ev
 
 logging.basicConfig(
@@ -76,6 +80,11 @@ DEFAULT_TECH_GLOSSARY = [
     "token", "backpropagation", "neural network", "activation function", "loss function",
     "Python", "PyTorch", "TensorFlow", "Keras", "RAG", "LangChain",
 ]
+
+
+def _fix_terms_by_line(transcript: str, glossary: list[str]) -> str:
+    """Terimleri satır satır düzeltir; zaman damgalı satır yapısı korunur."""
+    return "\n".join(correct(line, glossary) for line in transcript.splitlines())
 
 
 def _safe_filename(text: str, max_len: int = 45) -> str:
@@ -433,6 +442,12 @@ def run_playlist(args) -> None:
             before = len(videos)
             videos = [v for v in videos if v["duration_sec"] <= args.max_duration_min * 60 or v["duration_sec"] == 0]
             print(f"   ⏱️ Süre filtresi (<= {args.max_duration_min} dk): {before} -> {len(videos)} video")
+        if args.video_ids:
+            wanted = {x.strip() for x in args.video_ids.split(",") if x.strip()}
+            videos = [v for v in videos if v["id"] in wanted]
+            missing = wanted - {v["id"] for v in videos}
+            if missing:
+                print(f"   ⚠️ Listede bulunamayan videolar: {', '.join(sorted(missing))}")
         pd.DataFrame(videos).to_csv(manifest_path, index=False, encoding="utf-8-sig")
     except Exception as e:
         if not args.fresh and manifest_path.exists():
@@ -446,6 +461,9 @@ def run_playlist(args) -> None:
         else:
             raise
 
+    summarizer.PIN_MODEL = args.pin_model
+    verify_dir = out_dir / "verify_log"
+    verify_dir.mkdir(exist_ok=True)
     jsonl_path = out_dir / "records.jsonl"
     if args.fresh and jsonl_path.exists():
         jsonl_path.unlink()
@@ -465,6 +483,11 @@ def run_playlist(args) -> None:
         "playlist_title": playlist_title,
         "whisper_model": args.whisper_model,
         "device": dev_used,
+        "hotwords": "video_basligi",
+        "notes_input": "terim_duzeltilmis",
+        "verify_notes": True,
+        "slides": args.slides,
+        "pin_model": args.pin_model,
         "limit": args.limit,
     }
     run_meta_path.write_text(json.dumps(meta_info, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -525,6 +548,7 @@ def run_playlist(args) -> None:
                     model_size=args.whisper_model,
                     device=dev_used,
                     vad_filter=True,
+                    hotwords=title,
                     video_id=vid,
                     title=title,
                 )
@@ -589,13 +613,34 @@ def run_playlist(args) -> None:
                 llm_meta = {"model_used": "none", "llm_time_sec": 0.0, "chunk_count": 0, "attempts": 0}
                 record.update(llm_meta)
             else:
+                notes_input = _fix_terms_by_line(asr_full_text, glossary)
+                record["notes_input"] = "terim_duzeltilmis"
+                slides_text = ""
+                if args.slides:
+                    slide_file = out_dir / "slides" / f"{vid}.json"
+                    slide_file.parent.mkdir(exist_ok=True)
+                    if slide_file.exists():
+                        items, slide_meta = json.loads(slide_file.read_text(encoding="utf-8")).values()
+                    else:
+                        t_slides = time.time()
+                        video_path = download_video(v["url"], out_dir / "video_cache", args.cookies_from_browser, args.cookies)
+                        items, slide_meta = read_slides(video_path, title, args.gemini_model)
+                        slide_meta["slide_time_sec"] = round(time.time() - t_slides, 2)
+                        slide_file.write_text(json.dumps({"ogeler": items, "meta": slide_meta}, ensure_ascii=False, indent=2), encoding="utf-8")
+                    record.update(slide_meta)
+                    slides_text = slides_to_text(items)
                 notes_text, llm_meta = generate_study_notes_with_meta(
-                    transcript_text=asr_full_text,
+                    transcript_text=notes_input,
                     video_title=title,
                     model_name=args.gemini_model,
+                    slides_text=slides_text,
                 )
+                fixes = llm_meta.pop("verify_fixes")
+                (verify_dir / f"{vid}.json").write_text(json.dumps(fixes, ensure_ascii=False, indent=2), encoding="utf-8")
+                record["verify_fixes_applied"] = sum(f["sonuc"] == "uygulandi" for f in fixes)
+                record["verify_fixes_rejected"] = len(fixes) - record["verify_fixes_applied"]
                 record.update(llm_meta)
-                notes_metrics = ev.notes_quality_metrics(asr_full_text, notes_text, transcript_lang=asr_lang)
+                notes_metrics = ev.notes_quality_metrics(notes_input, notes_text, transcript_lang=asr_lang)
                 record.update(notes_metrics)
                 if embed_client is not None:
                     try:
@@ -755,7 +800,10 @@ def reeval_playlist(args) -> None:
             if out_path.exists():
                 doc_text = out_path.read_text(encoding="utf-8")
                 notes_text = ev.extract_notes_from_markdown(doc_text)
-                rec.update(ev.notes_quality_metrics(asr_full_text, notes_text, transcript_lang=asr_lang))
+                notes_input = asr_full_text
+                if rec.get("notes_input") == "terim_duzeltilmis":
+                    notes_input = _fix_terms_by_line(asr_full_text, glossary)
+                rec.update(ev.notes_quality_metrics(notes_input, notes_text, transcript_lang=asr_lang))
                 if embed_client is not None:
                     try:
                         summary_sec = ev.extract_summary_section(notes_text)
@@ -859,7 +907,8 @@ def main():
     p_run = sub.add_parser("run", help="YouTube playlist üzerinde toplu transkript + ders notu + metrik testi çalıştır")
     p_run.add_argument("playlist_url", help="YouTube playlist URL'si")
     p_run.add_argument("--limit", type=int, default=50, help="Maksimum video sayısı (varsayılan: 50)")
-    p_run.add_argument("--whisper-model", default=os.getenv("WHISPER_MODEL", "base"), help="Whisper model boyutu (varsayılan: base)")
+    p_run.add_argument("--whisper-model", default=os.getenv("WHISPER_MODEL", DEFAULT_WHISPER_MODEL), help="Whisper model boyutu (varsayılan: %(default)s)")
+    p_run.add_argument("--video-ids", default=None, help="Yalnızca bu video kimliklerini işle (virgülle ayrılmış)")
     p_run.add_argument("--device", default="auto", choices=["auto", "cuda", "cpu"], help="ASR cihazı (varsayılan: auto)")
     p_run.add_argument("--gemini-model", default=None, help="Gemini model adı (varsayılan: .env)")
     p_run.add_argument("--max-duration-min", type=int, default=0, help="Bu dakikadan uzun videoları atla (0=sınırsız)")
@@ -874,6 +923,8 @@ def main():
     p_run.add_argument("--cookies-from-browser", default=None, help="Tarayıcı çerezleri (örn: chrome, edge, firefox)")
     p_run.add_argument("--cookies", default=None, help="Netscape cookies.txt dosya yolu")
     p_run.add_argument("--sleep-sec", type=float, default=1.0, help="Videolar arası bekleme süresi sn (varsayılan: 1.0)")
+    p_run.add_argument("--pin-model", action="store_true", help="Yoğunlukta yedek Gemini modeline geçme, aynı modeli bekle")
+    p_run.add_argument("--slides", action="store_true", help="Ekrandaki formül, kod ve tabloları da nota ekle (video indirir)")
     p_run.add_argument("--fresh", action="store_true", help="Önceki checkpoint kayıtlarını temizleyip baştan başlat")
 
     p_re = sub.add_parser("reeval", help="Mevcut playlist sonuçlarını indirme/ASR olmadan güncel metriklerle yeniden hesapla")
