@@ -195,6 +195,27 @@ def _apply_cookie_opts(
     return ydl_opts
 
 
+def download_with_retry(url: str, ydl_opts: dict, tries: int = 3, wait_sec: float = 5.0) -> tuple[dict, str]:
+    """
+    İndirme bağlantısı geçici olarak reddedilirse (HTTP 403 gibi) bekleyip bağlantıyı baştan alarak yeniden dener.
+    Gizli veya silinmiş video gibi kalıcı hatalar hemen yükseltilir. Döner: (video bilgisi, dosya yolu)
+    """
+    import yt_dlp
+
+    for attempt in range(1, tries + 1):
+        try:
+            with yt_dlp.YoutubeDL(ydl_opts) as ydl:
+                info = ydl.extract_info(url, download=True) or {}
+                return info, ydl.prepare_filename(info) if info else ""
+        except yt_dlp.utils.DownloadError as e:
+            transient = re.search(r"HTTP Error (403|408|429|5\d\d)|timed out|connection|getaddrinfo|incomplete", str(e), re.IGNORECASE)
+            if not transient or attempt == tries:
+                raise
+            logger.warning(f"[Extractor] İndirme başarısız ({attempt}/{tries}), {wait_sec * attempt:.0f} sn sonra yeniden denenecek: {e}")
+            time.sleep(wait_sec * attempt)
+    raise RuntimeError("İndirme yapılamadı")
+
+
 def _extract_subtitles_from_info(
     ydl,
     info: dict,
@@ -426,8 +447,7 @@ def download_audio(
         # android istemcisi bazı videolarda ses biçimi vermiyor
         logger.warning(f"[Extractor] android istemcisi başarısız, varsayılan istemci deneniyor: {e}")
         ydl_opts.pop("extractor_args")
-        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-            info = ydl.extract_info(url, download=True)
+        info, _ = download_with_retry(url, ydl_opts)
     title = (info or {}).get("title", video_id)
     duration_sec = float((info or {}).get("duration") or 0)
     duration = int(duration_sec // 60)
@@ -579,6 +599,16 @@ def transcribe_audio_detailed(
         device_used=dev_used,
         source=f"faster-whisper ({model_size}/{dev_used})",
     )
+
+
+def hear_words(audio_path: str, language: str, shift_sec: float, hotwords: str = "", model_size: str = DEFAULT_WHISPER_MODEL) -> list[tuple[str, float, float]]:
+    """Sesi shift_sec sonrasından başlayarak, yani farklı pencere sınırlarıyla döker. Döner: [(sözcük, başlangıç, bitiş)]"""
+    from faster_whisper.audio import decode_audio
+
+    model, _, _ = get_whisper_model(model_size)
+    segments, _ = model.transcribe(decode_audio(str(audio_path))[int(shift_sec * 16000):], language=language, beam_size=5, vad_filter=True,
+                                   condition_on_previous_text=False, hotwords=hotwords or None, word_timestamps=True)
+    return [(token, w.start + shift_sec, w.end + shift_sec) for s in segments for w in s.words for token in w.word.split()]
 
 
 def acoustic_scores(audio, language: str, start: float, end: float, texts: list[str], model_size: str = DEFAULT_WHISPER_MODEL) -> list[float]:

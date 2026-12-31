@@ -18,12 +18,14 @@ from pydantic import BaseModel
 
 logger = logging.getLogger(__name__)
 
-SAMPLE_EVERY_SEC = 3
+SAMPLE_EVERY_SEC = 1
 WINDOW_SEC = 15
 MAX_FRAMES = 60
-_W, _H = 160, 90  # Kare karşılaştırması için küçük gri görüntü
+MIN_CHANGE = 0.003  # Yeni ya da silinmiş içerik sayılacak kenar oranı
+_W, _H = 320, 180  # Kare karşılaştırması için küçük gri görüntü
 
-SLIDE_PROMPT = """Sana bir ders videosundan zaman damgalı kareler veriliyor. Ekranda görünen formül, kod, tablo, sayısal sonuç, karar ağacı ve karşılaştırma listelerini metne dök.
+SLIDE_PROMPT = """Sana bir ders videosundan zaman damgalı kareler veriliyor. Ekranda görünen formül, kod, komut, tablo, sayısal sonuç, karar ağacı, karşılaştırma listesi ve şemaları metne dök.
+- Şemada bilgi taşıyan yazıları (adım adları, değerler, adresler, sayı aralıkları, işaretlenmiş seçenekler) neyi gösterdikleriyle birlikte yaz.
 - Yalnızca karede gerçekten okunan içeriği yaz. Okunmayan kısmı tahmin etme, eksik satırı tamamlama, hesap yapma.
 - Kodu satır satır, büyük/küçük harfiyle aynen yaz. Formülü LaTeX olarak yaz; kesrin payında veya paydasında ayrıca bölme varsa parantezleri koru. Tabloyu satırlar halinde yaz.
 - Aynı içerik karelerde adım adım tamamlanıyorsa yalnızca en tam halini bir kez yaz.
@@ -33,7 +35,7 @@ SLIDE_PROMPT = """Sana bir ders videosundan zaman damgalı kareler veriliyor. Ek
 
 class SlideItem(BaseModel):
     zaman: str
-    tur: Literal["formul", "kod", "tablo", "sonuc", "liste"]
+    tur: Literal["formul", "kod", "tablo", "sonuc", "liste", "sema"]
     icerik: str
 
 
@@ -43,9 +45,7 @@ class SlideContent(BaseModel):
 
 def download_video(url: str, output_dir: Path, cookies_from_browser: str | None = None, cookies_file: str | None = None) -> Path:
     """Videonun 480p'yi aşmayan görüntüsünü (sessiz) indirir; önbellekte varsa onu döndürür."""
-    import yt_dlp
-
-    from src.extractor import _apply_cookie_opts, extract_video_id
+    from src.extractor import _apply_cookie_opts, download_with_retry, extract_video_id
 
     vid = extract_video_id(url)
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -57,28 +57,46 @@ def download_video(url: str, output_dir: Path, cookies_from_browser: str | None 
         "outtmpl": str(output_dir / f"{vid}.%(ext)s"),
         "quiet": True, "no_warnings": True, "color": "no_color",
     }, cookies_from_browser=cookies_from_browser, cookies_file=cookies_file)
-    with yt_dlp.YoutubeDL(opts) as ydl:
-        return Path(ydl.prepare_filename(ydl.extract_info(url, download=True)))
+    return Path(download_with_retry(url, opts)[1])
+
+
+def _edges(gray: np.ndarray) -> np.ndarray:
+    """Yazı ve çizim kenarlarının maskesi."""
+    g = gray.astype(np.int16)
+    out = np.zeros(g.shape, bool)
+    out[..., :, :-1] |= np.abs(np.diff(g, axis=-1)) > 25
+    out[..., :-1, :] |= np.abs(np.diff(g, axis=-2)) > 25
+    return out
 
 
 def pick_frames(gray: np.ndarray, sample_sec: float = SAMPLE_EVERY_SEC) -> list[int]:
     """
-    Videoyu eşit zaman dilimlerine böler, her dilimden kenar yoğunluğu en yüksek (en çok yazı/çizim içeren)
-    kareyi seçer ve bir öncekiyle neredeyse aynı olanları eler. gray: (kare, yükseklik, genişlik)
+    İki tür kare seçer: her eşit zaman diliminin en dolu karesi ve ekrandan içerik silinmeden hemen önceki kareler
+    (yazılan komut veya formül en tam haliyle oradadır). İçeriği komşu seçimde zaten bulunan kareler elenir.
+    gray: (kare, yükseklik, genişlik)
     """
     if len(gray) == 0:
         return []
-    g = gray.astype(np.int16)
-    ink = (np.abs(np.diff(g, axis=2)) > 25).mean(axis=(1, 2)) + (np.abs(np.diff(g, axis=1)) > 25).mean(axis=(1, 2))
-    windows = max(1, min(MAX_FRAMES, round(len(g) * sample_sec / WINDOW_SEC)))
+    ink, erased = np.zeros(len(gray)), np.zeros(len(gray))  # Kenar oranı ve sonraki karede silinen kenar oranı
+    prev = None
+    for i, frame in enumerate(gray):
+        now = _edges(frame)
+        ink[i] = now.mean()
+        if prev is not None:
+            erased[i - 1] = (prev & ~now).mean()
+        prev = now
+    windows = max(1, min(MAX_FRAMES, round(len(gray) * sample_sec / WINDOW_SEC)))
+    fullest = {int(p[np.argmax(ink[p])]) for p in np.array_split(np.arange(len(gray)), windows) if len(p)}
+    erasing = [int(i) for i in np.argsort(-erased, kind="stable") if erased[i] > MIN_CHANGE and int(i) not in fullest]
     picked: list[int] = []
-    for part in np.array_split(np.arange(len(g)), windows):
-        if len(part) == 0:
-            continue
-        best = int(part[np.argmax(ink[part])])
-        if picked and (np.abs(g[best] - g[picked[-1]]) > 25).mean() < 0.005:
-            continue
-        picked.append(best)
+    for i in sorted(fullest.union(erasing[:min(windows, MAX_FRAMES - windows)])):
+        if picked:
+            last, now = _edges(gray[picked[-1]]), _edges(gray[i])
+            if (now & ~last).mean() < MIN_CHANGE:
+                continue
+            if (last & ~now).mean() < MIN_CHANGE:
+                picked.pop()
+        picked.append(i)
     return picked
 
 

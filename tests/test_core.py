@@ -122,6 +122,76 @@ def test_fixer_word_changes():
     assert [x["sonuc"] for x in log] == ["uygulandi", "reddedildi"]
 
 
+def test_fixer_word_diff():
+    from src.fixer import _word_diff
+    assert _word_diff("### 2. Çalışma Meknizması ve", "### 2. Çalışma Mekanizması ve") == [{"eski": "Meknizması", "yeni": "Mekanizması"}]
+
+
+def test_fixer_keeps_marker():
+    from src.fixer import _keep_marker
+    assert _keep_marker("* eski satır", "yeni satır") == "* yeni satır"
+    assert _keep_marker("### 2. Başlk", "### 2. Başlık") == "### 2. Başlık"
+    assert _keep_marker("düz", "yeni") == "yeni"
+    assert _keep_marker("4. **Soru:** kat kadardır?", "   * **Cevap:** 10 kat kadardır?") == "4. **Soru:** 10 kat kadardır?"
+
+
+def test_fixer_missing_words():
+    from src.fixer import _apply_heard, _missing_words, _split_stamps
+    lines, stamps = _split_stamps("[00:01] one reason for this is\n[00:09] network by controlling the wire")
+    said = "one reason for this is to improve the net work by controlling the wiring point".split()
+    found = _missing_words(lines, [(w, float(i), i + 1.0) for i, w in enumerate(said)])
+    out, _ = _apply_heard(lines, stamps, [f[0] for f in found], [(True, "")] * len(found))
+    assert out.startswith("[00:01] one reason for this is"), out
+    assert out.endswith("controlling the wiring point"), out
+    lines, _ = _split_stamps("[00:01] one two\n[00:09] three host name")
+    found = _missing_words(lines, [(w, 0.0, 1.0) for w in "one two extra three hostname".split()])
+    assert [(f[0].line_no, f[0].start, f[0].end, f[0].words) for f in found] == [(1, 2, 2, ["extra"])]
+    assert found[0][1:3] == ("one two three host name", "one two extra three host name")
+    lines, _ = _split_stamps("[00:01] thank you for watching.\n[00:09] Please use the 2.4 band")
+    assert not _missing_words(lines, [(w, 0.0, 1.0) for w in "thank you for watching. Please please use the 2 .4 band".split()])
+
+
+def test_download_retries_only_transient_errors():
+    import yt_dlp
+    from src import extractor
+    calls = []
+
+    class Fake:
+        def __init__(self, opts): self.errors = opts["errors"]
+        def __enter__(self): return self
+        def __exit__(self, *args): return False
+        def prepare_filename(self, info): return "v.mp4"
+
+        def extract_info(self, url, download):
+            calls.append(url)
+            if self.errors:
+                raise yt_dlp.utils.DownloadError(self.errors.pop(0))
+            return {"id": "v"}
+
+    real, yt_dlp.YoutubeDL = yt_dlp.YoutubeDL, Fake
+    try:
+        assert extractor.download_with_retry("u", {"errors": ["HTTP Error 403: Forbidden"] * 2}, wait_sec=0) == ({"id": "v"}, "v.mp4")
+        assert len(calls) == 3
+        for errors, expected in ((["Private video"], 1), (["HTTP Error 403: Forbidden"] * 5, 3)):
+            calls.clear()
+            try:
+                extractor.download_with_retry("u", {"errors": errors}, wait_sec=0)
+                raise AssertionError("hata bekleniyordu")
+            except yt_dlp.utils.DownloadError:
+                assert len(calls) == expected
+    finally:
+        yt_dlp.YoutubeDL = real
+
+
+def test_pick_frames_completes_text():
+    from src.slides import pick_frames
+    import numpy as np
+    g = np.full((30, 90, 160), 255, np.uint8)
+    for i in range(12, 18):  # Yazı 15 sn'lik dilimin sınırını aşarak tamamlanıyor, sonra siliniyor
+        g[i, 40, : (i - 11) * 20 : 4] = 0
+    assert 17 in pick_frames(g, sample_sec=1), pick_frames(g, sample_sec=1)
+
+
 def test_dates():
     m = date(2026, 11, 18)
     for text, day in {"yarın": 19, "cumartesi günü": 21, "cuma günü": 20, "haftaya cumartesi": 28,

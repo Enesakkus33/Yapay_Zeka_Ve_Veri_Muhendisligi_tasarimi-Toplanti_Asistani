@@ -381,7 +381,8 @@ def generate_study_notes_with_meta(
                     client, notes_text, with_slides(transcript_text, slides_text), video_title, candidate_models, max_retries_per_model,
                 )
             total_attempts += verify_attempts
-            verify_status = "ok"
+            # Not denetlendi ama dil geçişi yapılamadıysa rapor bunu göstersin
+            verify_status = "dil_hata" if general_fixer and fix_meta["language_status"] == "hata" else "ok"
         except Exception as e:
             # Denetim başarısız olursa taslak not korunur
             verify_status = "hata"

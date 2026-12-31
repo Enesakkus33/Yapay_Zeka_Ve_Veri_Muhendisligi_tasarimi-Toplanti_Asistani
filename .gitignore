@@ -50,3 +50,7 @@ results/genel_test/cache/
 # Kör puanlama anahtarı (değerlendirici görmemeli) ve paketin açık hali
 arkadas_testi_anahtar.csv
 arkadas_testi/
+
+results/ag_testi/cache/
+results/ag_testi_v2/cache/
+results/ag_testi_son/cache/
