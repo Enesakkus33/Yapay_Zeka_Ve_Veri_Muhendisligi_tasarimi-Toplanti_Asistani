@@ -1,0 +1,96 @@
+{
+  "video_id": "gTrXgNtqyxA",
+  "title": "Tri-Band WiFi Router Explained.",
+  "language": "en",
+  "llm_sec": 71.8,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0731,
+    "kural": 0.0756,
+    "genel": 0.0706
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 9,
+      "eski": "2.4 GHz",
+      "yeni": "2 .4 gigahertz",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: 2.4 GHz"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 18,
+      "eski": "",
+      "yeni": "solve the problem of overcrowding and interference.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: for your devices to connect to. Which would help further"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 21,
+      "eski": "",
+      "yeni": "cars are If any",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: cars use that lane. But the problem is when more cars"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 25,
+      "eski": "",
+      "yeni": "freeway?",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: if you were to add a third lane to that"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 34,
+      "eski": "2.4 GHz",
+      "yeni": "2 .4 gigahertz",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: 2.4 GHz"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "icerik",
+      "satir": 48,
+      "eski": "* Çok fazla kablosuz cihazınız varsa (konuşmacıya göre 10 ile 15 arasında veya özellikle 15'ten fazla), bir üç şiddetle tavsiye edilir çünkü ağ performansında büyük bir fark görülür.",
+      "yeni": "* Çok fazla kablosuz cihazınız varsa (konuşmacıya göre 10 ile 15 arasında veya özellikle 15'ten fazla), bir üç bantlı yönlendirici şiddetle tavsiye edilir çünkü ağ performansında büyük bir fark görülür.",
+      "gerekce": "Metinde eksik kelime kalmıştır, konuşmacı 'üç bantlı yönlendirici' demektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "Metinde eksik bırakılan kelime düzeltilmiş ve anlam bütünlüğü sağlanmıştır."
+    },
+    {
+      "asama": "icerik",
+      "satir": 65,
+      "eski": "4. **Soru:** Konuşmacıya göre kaçtan fazla kablosuz cihaza sahip olunması durumunda üç şiddetle tavsiye edilir?",
+      "yeni": "4. **Soru:** Konuşmacıya göre kaçtan fazla kablosuz cihaza sahip olunması durumunda üç bantlı yönlendirici şiddetle tavsiye edilir?",
+      "gerekce": "Kaynak metinde 'one' kelimesi eksik kalmış, 'three' yerine 'three-band router' (üç bantlı yönlendirici) ifadesi tamamlanmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "Soru metnindeki eksik kavram tamamlanarak sorunun anlaşılır olması sağlanmıştır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 1003,
+    "compression_ratio": 1.2522,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 6,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 31,
+    "grounding_rate": 0.871,
+    "summary_rouge_l": 0.0277,
+    "summary_rouge_l_precision": 0.1846,
+    "is_cross_lingual": true
+  }
+}

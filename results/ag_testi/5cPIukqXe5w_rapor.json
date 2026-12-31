@@ -1,0 +1,50 @@
+{
+  "video_id": "5cPIukqXe5w",
+  "title": "What is a Proxy Server?",
+  "language": "en",
+  "llm_sec": 49.4,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0441,
+    "kural": 0.0441,
+    "genel": 0.0455
+  },
+  "transcript_fixes": [
+    {
+      "satir": 12,
+      "eski": "If you have a web page",
+      "yeni": "As the proxy server is retrieving the webpage",
+      "gerekce": "Otomatik konuşma tanıma hatası; 'If you have a' kısmı aslında konuşmacının sonraki cümleye başlarken takılması veya önceki cümlenin devamında 'As the proxy server is retrieving the webpage for you' demeye çalışırken bozulması nedeniyle ekrandaki slaytla da uyumlu olarak 'As the proxy server is retrieving the webpage for you' olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: As the proxy server is retrieving the webpage for you, only the IP address of the proxy server can be seen viewing the web page.",
+      "akustik": 0.84
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 25,
+      "eski": "*   **Bant Genişliği Tasarrufu (Saves bandwidth):** Veriler halihçidir veritabanında saklandığı için proxy sunucusu veriyi çekmek üzere internete çıkma ihtiyacını azaltır.",
+      "yeni": "*   **Bant Genişliği Tasarrufu (Saves bandwidth):** Veriler halihazırda veritabanında saklandığı için proxy sunucusu veriyi çekmek üzere internete çıkma ihtiyacını azaltır.",
+      "gerekce": "Transkriptte 'Veriler halihçidir veritabanında saklandığı' şeklinde bir ifade geçmemektedir; orijinal ifade 'Because a proxy server reduces the need to go out on the internet to retrieve data because it already has that data stored in its database.' şeklindedir. Yazım hatası ve anlamsızlık giderilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "Metindeki 'halihçidir' ifadesi yazım hatası olup, yeni satırda doğru biçimi olan 'halihazırda' kelimesiyle düzeltilmiş ve cümlenin anlam bütünlüğü ile akıcılığı sağlanmıştır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 820,
+    "compression_ratio": 1.1549,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 3,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 17,
+    "grounding_rate": 1.0,
+    "summary_rouge_l": 0.0262,
+    "summary_rouge_l_precision": 0.1923,
+    "is_cross_lingual": true
+  }
+}

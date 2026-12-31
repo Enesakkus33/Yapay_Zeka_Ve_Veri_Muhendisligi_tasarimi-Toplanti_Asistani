@@ -1,0 +1,70 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:10",
+   "tur": "sonuc",
+   "icerik": "NAT is used in routers. NAT translates a set of IP addresses to another set of IP addresses."
+  },
+  {
+   "zaman": "00:26",
+   "tur": "sonuc",
+   "icerik": "NAT helps preserve the limited amount of IPv4 public IP addresses."
+  },
+  {
+   "zaman": "00:43",
+   "tur": "sonuc",
+   "icerik": "There are 4,294,967,296 public IPv4 addresses available."
+  },
+  {
+   "zaman": "00:57",
+   "tur": "sonuc",
+   "icerik": "Engineers developed private IP addresses and network address translation (NAT)."
+  },
+  {
+   "zaman": "01:17",
+   "tur": "tablo",
+   "icerik": "Public IP: 66.94.234.13, Private IP: 10.0.0.1. Publicly registered on the internet. Must have a public IP to access the internet."
+  },
+  {
+   "zaman": "01:38",
+   "tur": "tablo",
+   "icerik": "Public IP: 66.94.234.13, Private IP: 10.0.0.1. Not publicly registered. Cannot directly access the internet with a private IP. Only used internally."
+  },
+  {
+   "zaman": "02:26",
+   "tur": "liste",
+   "icerik": "More expensive, Unnecessary, Waste of public IP addresses"
+  },
+  {
+   "zaman": "02:44",
+   "tur": "sonuc",
+   "icerik": "Our router can assign our devices private IP addresses."
+  },
+  {
+   "zaman": "03:07",
+   "tur": "sonuc",
+   "icerik": "The private IP addresses will be translated by NAT to the public IP address."
+  },
+  {
+   "zaman": "03:20",
+   "tur": "liste",
+   "icerik": "NAT translates: Private to public, Public to private"
+  },
+  {
+   "zaman": "03:40",
+   "tur": "sonuc",
+   "icerik": "In the future, we won't need NAT or private IP addresses. New generation of IP address, called IPv6"
+  },
+  {
+   "zaman": "04:02",
+   "tur": "sonuc",
+   "icerik": "Every device will have its own public IP address. Capable of producing over 340 undecillion IP addresses. 340,282,366,920,938,463,463,374,607,431,768,211,456"
+  }
+ ],
+ "meta": {
+  "slide_frames": 22,
+  "slide_items": 12,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

@@ -1,0 +1,105 @@
+{
+  "video_id": "J_bf_KE5llQ",
+  "title": "2.4 GHz vs 5 GHz WiFi: What is the difference?",
+  "language": "en",
+  "llm_sec": 69.1,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0481,
+    "kural": 0.0481,
+    "genel": 0.0518
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 22,
+      "eski": "a 2.4",
+      "yeni": "the 2 .4",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: between a 2.4 and 5 GHz"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 24,
+      "eski": "the 2.4,",
+      "yeni": "a 2 .4",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: than a 2 .4"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 30,
+      "eski": "",
+      "yeni": "walls.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: and the walls. But the"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 34,
+      "eski": "the 2.4",
+      "yeni": "a 2 .4",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: of a 2 .4 GHz"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 34,
+      "eski": "",
+      "yeni": "better.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: solid objects better. However,"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 35,
+      "eski": "",
+      "yeni": "it's also",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: and it's also slower"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "icerik",
+      "satir": 20,
+      "eski": "* Birçok newer (yeni) Wi-Fi yönlendiricisi ise hem 2.4 hem de 5 GHz bantlarını aynı anda yayınlar; bunlara da **çift bant Wi-Fi yönlendiricileri (dual band Wi-Fi routers)** adı verilir.",
+      "yeni": "* Birçok yeni (newer) Wi-Fi yönlendiricisi ise hem 2.4 hem de 5 GHz bantlarını aynı anda yayınlar; bunlara da **çift bant Wi-Fi yönlendiricileri (dual band Wi-Fi routers)** adı verilir.",
+      "gerekce": "Transkriptte 'newer' İngilizce bir kelime olarak geçmektedir, çeviri yapılmadan olduğu gibi bırakılmalı veya düzgün Türkçeye çevrilmelidir.",
+      "sonuc": "uygulandi",
+      "hakem": "Transkriptte 'newer' İngilizce bir kelime olup Türkçe derste 'yeni' olarak kullanılmaktadır. Çeviri veya parantez içi ekleme öğrencinin konuyu anlamasını kolaylaştırır ve ders notu kalitesini artırır."
+    },
+    {
+      "asama": "dil",
+      "satir": 66,
+      "eski": "   * **Cevap:** 2.4 GHz bandının 3 çakışmeyen kanalı varken, 5 GHz bandının 25 çakışmeyen kanalı vardır.",
+      "yeni": "    * **Cevap:** 2.4 GHz bandının 3 çakışmayan kanalı varken, 5 GHz bandının 25 çakışmeyen kanalı vardır.",
+      "gerekce": "\"çakışmeyen\" sözcüğü Türkçe yazım kuralına göre yanlıştır, doğrusu \"çakışmayan\" olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "Metnin daha önceki kısımlarında (örneğin 34. ve 58. satırlarda) \"çakışmayan\" terimi doğru biçimde kullanılmıştır. \"çakışmeyen\" biçimi yazım hatasıdır ve düzeltilmesi yerindedir."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 952,
+    "compression_ratio": 1.1724,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 7,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 34,
+    "grounding_rate": 0.9118,
+    "summary_rouge_l": 0.021,
+    "summary_rouge_l_precision": 0.1915,
+    "is_cross_lingual": true
+  }
+}

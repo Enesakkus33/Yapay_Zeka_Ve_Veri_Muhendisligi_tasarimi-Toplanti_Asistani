@@ -1,0 +1,107 @@
+{
+  "video_id": "6_giEv20En0",
+  "title": "Subnets vs VLANs",
+  "language": "en",
+  "llm_sec": 98.8,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0112,
+    "kural": 0.0112,
+    "genel": 0.0134
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 11,
+      "eski": "",
+      "yeni": "which",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: entire network. And every computer that's connected to this switch will receive the broadcast. This is known as a broadcast"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 16,
+      "eski": "",
+      "yeni": "separate They can",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: or subnets, which is known as subnetting. Creating subnets will separate and physically break down this network into smaller networks."
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 22,
+      "eski": "",
+      "yeni": "departments",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: switch, well that means that everyone in all the departments are able to see all the computers and servers in"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 57,
+      "eski": "",
+      "yeni": "video.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: there's only so much you can learn from a video. I recently purchased a small VLAN switch from my home"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 64,
+      "eski": "",
+      "yeni": "Please",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: I want to thank everyone for watching this video. Please subscribe and I will see you in the next video."
+    },
+    {
+      "asama": "tanima",
+      "satir": 57,
+      "eski": "video.",
+      "yeni": "",
+      "gerekce": "Konuşmacı 'video' sözünü yanlışlıkla arka arkaya iki kez söylemiş (video. video.), ancak metinde bu tekrarların giderilmesi talimatı verilmediği için, konuşma tanıma hatası olan mükerrer sözlerden biri bağlama uygun şekilde düzeltilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: So guys, if you never worked with VLANs before, there's only so much you can learn from a video. video.",
+      "akustik": 13.31
+    },
+    {
+      "asama": "tanima",
+      "satir": 64,
+      "eski": "Please",
+      "yeni": "",
+      "gerekce": "Konuşmacı 'Please subscribe and I will see you in the next video.' demektedir, 'Please' sözcüğü mükerrer değildir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Please Please subscribe and I will see you in the next video.",
+      "akustik": 11.26
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "icerik",
+      "satir": 31,
+      "eski": "* Ağ yöneticisi, departmanlar arasındaki ağ trafiğini izole etmelidir (örneğin Sales departmanı IT trafiğini görmemelidir).",
+      "yeni": "* Ağ yöneticisi, departmanlar arasındaki ağ trafiğini izole etmelidir (örneğin IT departmanı service trafiğini görmemelidir).",
+      "gerekce": "Kaynak videoda (02:46) IT departmanının service trafiğini görmemesi gerektiği belirtilmektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "Kaynak videoda (02:46) 'IT doesn't see traffic from service' ifadesi yer almaktadır, bu nedenle düzeltme uygundur."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 828,
+    "compression_ratio": 0.9251,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 23,
+    "grounding_rate": 0.8696,
+    "summary_rouge_l": 0.0147,
+    "summary_rouge_l_precision": 0.1228,
+    "is_cross_lingual": true
+  }
+}

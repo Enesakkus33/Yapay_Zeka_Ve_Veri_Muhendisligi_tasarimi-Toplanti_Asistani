@@ -1,0 +1,45 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:31",
+   "tur": "liste",
+   "icerik": "Improve performance, Security, Manageability"
+  },
+  {
+   "zaman": "01:15",
+   "tur": "sema",
+   "icerik": "Broadcast domain etrafında yeşil daire ile çevrili bilgisayarlar ve switch şeması"
+  },
+  {
+   "zaman": "02:15",
+   "tur": "sema",
+   "icerik": "Sales, I.T., Service departmanlarına bağlı bilgisayarlar ve switch şeması"
+  },
+  {
+   "zaman": "03:35",
+   "tur": "sema",
+   "icerik": "VLAN - Virtual Local Area Network, VLANs are created on a VLAN enabled switch, The ports on a VLAN switch can be configured to separate network traffic"
+  },
+  {
+   "zaman": "04:20",
+   "tur": "sema",
+   "icerik": "16 Port VLAN Switch üzerinde VLAN 1 ve VLAN 2 port dağılımı"
+  },
+  {
+   "zaman": "04:35",
+   "tur": "sema",
+   "icerik": "16 Port VLAN Switch üzerinde VLAN 3, VLAN 1 ve VLAN 2 port dağılımı"
+  },
+  {
+   "zaman": "05:05",
+   "tur": "sema",
+   "icerik": "VLAN 3, VLAN 1 ve VLAN 2 bölgelerine ayrılmış ağ şeması"
+  }
+ ],
+ "meta": {
+  "slide_frames": 35,
+  "slide_items": 7,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

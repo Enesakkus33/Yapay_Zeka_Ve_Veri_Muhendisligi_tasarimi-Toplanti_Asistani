@@ -1,0 +1,12 @@
+﻿no,tur,asama,satir,eski,yeni,sinif
+1,transkript,eksik_soz,7,,it.,dogru
+1,transkript,eksik_soz,25,,home using a coaxial cable.,dogru
+1,transkript,tanima,20,uses,connects,etkisiz
+1,not,icerik,21,giden giden,giden,dogru
+2,transkript,eksik_soz,74,,data,dogru
+2,not,icerik,82,Tavsiyere,Tavsiyeler,dogru
+2,not,dil,39,hedeflenen hedef porta,hedef porta,dogru
+2,not,dil,60,hedeflenen hedef bilgisayara,hedef bilgisayara,dogru
+3,transkript,eksik_soz,17,medium-sized,medium size,dogru
+3,transkript,tanima,31,Enter VLAN,Inter-VLAN,dogru
+5,transkript,eksik_soz,59,Mbps.,megabits per second.,etkisiz

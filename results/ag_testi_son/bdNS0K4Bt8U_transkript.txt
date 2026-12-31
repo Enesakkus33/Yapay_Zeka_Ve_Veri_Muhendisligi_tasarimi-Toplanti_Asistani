@@ -1,0 +1,50 @@
+[00:00] Hello everyone. In this video we're going to be talking about the difference between Layer 2 and Layer 3 Switches.
+[00:07] So the first thing we have to determine is, well, what is a switch?
+[00:11] Now a switch is a device that has multiple ports that accepts Ethernet connections from network devices.
+[00:17] And its function is to create a network by allowing devices to talk to each other and exchange data.
+[00:24] Now the term layer refers to the different layers in the OSI model.
+[00:29] OSI stands for Open Systems Interconnection. And this model was created as a standard that describes how information from software in one device moves through a network to reach software in another device. And it does this by breaking down the huge task of data communication into seven different layers, giving control of a data being sent from one layer to another.
+[00:54] So a Layer 2 switch, just like its name says, operates at Layer 2 of the OSI model, which is the data link layer.
+[01:03] This layer deals with MAC addresses, and a Layer 2 switch uses the MAC address of a device to determine where to send data.
+[01:12] So when devices connect to a Layer 2 switch, the switch will learn the MAC addresses of those devices and store them in its table.
+[01:20] So when a data packet is sent from a device connected to a Layer 2 switch,
+[01:26] the switch will forward the data to the intended destination port.
+[01:30] So as an example, if computer A wanted to talk to computer B,
+[01:35] computer A will put computer B's MAC address in the data packet and then send it to the switch.
+[01:41] And then the switch will read the destination's MAC address and then look at its table to determine
+[01:46] which port matches the specified MAC address. And then it'll forward the data to that port where
+[01:52] Computer B is connected. Layer 2 Switches are by far the most common type of switches. These are the
+[02:00] traditional switches that you'll find in homes and small to medium size businesses. Now a Layer 3
+[02:06] switch, which is also called a multi-layer switch, operates at Layer 3 of the OSI model. Layer 3 is
+[02:13] is the network layer. And this has to do with routing, which deals with IP addresses. So a Layer 3 Switch can route data using IP addresses. But in addition to operating at Layer 3, it can also operate at Layer 2. So it can forward data by using MAC addresses, which are Layer 2, and it can also route data using IP addresses, which are Layer 3. So as an example, let's say that in a business they wanted to separate the network traffic from a couple of different departments.
+[02:43] so that the support department doesn't see any traffic from sales and vice versa.
+[02:49] And the best and easiest way to do this is by creating a couple of VLANs.
+[02:54] VLANs divide a network into separate broadcast domains.
+[02:58] So for the support department, we'll create a VLAN,
+[03:01] and then we'll give it this IP address group, and then we'll call it VLAN 10.
+[03:06] And then we'll configure a VLAN for the sales department with a different IP address group,
+[03:11] and then we'll call it VLAN 20.
+[03:13] So now, because of the VLANs, each department is on their own subnet, and the devices in each VLAN can't see or communicate with devices in the other VLAN.
+[03:24] But what if, for some reason, the network administrator wanted to allow communication to happen between the two VLANs?
+[03:32] But because the VLANs have different IP address groups, in order for communication to happen, this requires a Layer 3 device.
+[03:40] Now it could use a router to do this because routers route by IP addresses, but a better and easier way to do this is by using a Layer 3 Switch.
+[03:51] By using and configuring a Layer 3 Switch, it'll allow communication between the VLANs, which is known as Inter-VLAN Routing.
+[03:59] And the way it does this is by creating SVIs, or Switch Virtual Interfaces, on the Layer 3 Switch.
+[04:06] These virtual interfaces allow data to be routed between VLANs by creating default gateways.
+[04:14] So for example, when Computer A on VLAN 10 wants to communicate with Computer D on VLAN 20,
+[04:21] Computer A will send the data packet to the default gateway, which is the SVI assigned to VLAN 10,
+[04:27] and then the Layer 3 switch will check its routing table just like a router would,
+[04:32] and then we'll forward the packet to VLAN 20's SVI and then to Computer D.
+[04:38] So in a nutshell, that's how a Layer 3 Switch works.
+[04:43] Now there are other devices that operate at Layer 3 and these are routers.
+[04:48] And routers only operate at Layer 3.
+[04:50] But Layer 3 Switches operate at both Layer 3 and Layer 2.
+[04:55] So they basically combine the functionality of a router and a switch.
+[04:59] However, a Layer 3 Switch cannot do everything that a router does. It doesn't have the complete routing capabilities of a router.
+[05:08] So as a review, Layer 2 Switches forward data based on MAC addresses, while Layer 3 Switches route data based on IP addresses.
+[05:16] But it can also forward data based on MAC addresses. Layer 2 Switches cannot route data between VLANs, while Layer 3 Switches can.
+[05:26] Layer 2 Switches require little to no configuration, while Layer 3 Switches require a more complex configuration.
+[05:34] And as far as price, Layer 2 Switches are relatively inexpensive, and Layer 3 Switches are significantly more expensive.
+[05:42] And as far as speed, Layer 2 Switches are very fast, while Layer 3 Switches are slower.
+[05:48] So guys, I want to thank you for watching this video on the difference between Layer 2 and Layer 3 Switches.
+[05:54] Please subscribe and I will see you in the next video.

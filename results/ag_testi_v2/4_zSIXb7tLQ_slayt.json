@@ -1,0 +1,60 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:15",
+   "tur": "liste",
+   "icerik": "Network types depend on how large they are and how much of an area they cover geographically. Most people who have a basic knowledge of networking are familiar with the terms LAN and WAN."
+  },
+  {
+   "zaman": "01:07",
+   "tur": "liste",
+   "icerik": "Network that is used on a personal level. PANs use wireless technologies such as: Bluetooth, Infrared, NFC. Can also connect by using a USB cable."
+  },
+  {
+   "zaman": "01:34",
+   "tur": "liste",
+   "icerik": "A group of devices (computers, servers, switches, & printers) that are located in the same building. In close proximity to each other. The most common type of LAN is an Ethernet LAN."
+  },
+  {
+   "zaman": "01:51",
+   "tur": "liste",
+   "icerik": "Uses wireless communication instead of wired communication."
+  },
+  {
+   "zaman": "02:20",
+   "tur": "liste",
+   "icerik": "A WLAN is a LAN but without using cables."
+  },
+  {
+   "zaman": "02:32",
+   "tur": "liste",
+   "icerik": "A network that joins 2 or more LANs together within a limited area."
+  },
+  {
+   "zaman": "03:28",
+   "tur": "liste",
+   "icerik": "Larger than a CAN. Spans over several buildings in a city or town."
+  },
+  {
+   "zaman": "03:55",
+   "tur": "sema",
+   "icerik": "Disk arrays is connected to switches. Switches are connected to Servers."
+  },
+  {
+   "zaman": "03:55",
+   "tur": "liste",
+   "icerik": "A special high-speed network that stores and provides access to large amounts of data."
+  },
+  {
+   "zaman": "04:37",
+   "tur": "liste",
+   "icerik": "Largest type of network. Spans over a large geographical area. The internet is an example of a WAN."
+  }
+ ],
+ "meta": {
+  "slide_frames": 27,
+  "slide_items": 10,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 2
+ }
+}

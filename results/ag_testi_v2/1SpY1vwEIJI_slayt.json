@@ -1,0 +1,30 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:20",
+   "tur": "liste",
+   "icerik": "Sometimes there might be cases in your home or office where you wanted a certain computer to be able to access the internet. But for whatever reason, network cabling or wi-fi just wasn't an option."
+  },
+  {
+   "zaman": "00:44",
+   "tur": "liste",
+   "icerik": "A newer technology gave the ability to network using the existing electrical system of a building. Powerline networking gives the ability of Ethernet networking over power."
+  },
+  {
+   "zaman": "02:12",
+   "tur": "liste",
+   "icerik": "Works similar to DSL technology. In DSL, the same phone line is able to carry both data and voice, but on different frequencies."
+  },
+  {
+   "zaman": "02:27",
+   "tur": "liste",
+   "icerik": "In powerline networking, the same lines are used to carry electricity and network data at different frequencies."
+  }
+ ],
+ "meta": {
+  "slide_frames": 18,
+  "slide_items": 4,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 2
+ }
+}

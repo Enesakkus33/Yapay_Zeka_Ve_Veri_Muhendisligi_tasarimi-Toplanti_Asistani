@@ -1,0 +1,55 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:40",
+   "tur": "liste",
+   "icerik": "Bluetooth is a low power, wireless technology that uses a short-range radio that provides a way to connect nearby devices to each other."
+  },
+  {
+   "zaman": "01:44",
+   "tur": "liste",
+   "icerik": "Wi-Fi is a wireless technology that uses radio waves that allows devices to be able to connect to the internet."
+  },
+  {
+   "zaman": "02:20",
+   "tur": "sonuc",
+   "icerik": "RANGE: 100 - 300 feet"
+  },
+  {
+   "zaman": "02:38",
+   "tur": "liste",
+   "icerik": "Bluetooth: Used for connecting devices to each other. Wi-Fi: Used for connecting devices to the internet."
+  },
+  {
+   "zaman": "02:50",
+   "tur": "liste",
+   "icerik": "Bluetooth: Slower transfer rate and shorter range. Wi-Fi: Faster transfer rate and longer range."
+  },
+  {
+   "zaman": "03:19",
+   "tur": "liste",
+   "icerik": "Bluetooth: Used for connecting devices to each other., Slower transfer rate and shorter range., Uses less power / longer battery life. Wi-Fi: Used for connecting devices to the internet., Faster transfer rate and longer range., Uses more power / shorter battery life. Both operate at 2.4 GHz"
+  },
+  {
+   "zaman": "03:39",
+   "tur": "liste",
+   "icerik": "Bluetooth uses FHSS (Frequency Hopping Spread Spectrum)."
+  },
+  {
+   "zaman": "03:49",
+   "tur": "liste",
+   "icerik": "Bluetooth uses FHSS (Frequency Hopping Spread Spectrum)., The signal hops between 79 different channels., Changes channels 1600 times per second."
+  },
+  {
+   "zaman": "03:58",
+   "tur": "liste",
+   "icerik": "Bluetooth: Used for connecting devices to each other., Slower transfer rate and shorter range., Uses less power / longer battery life., Less vulnerable to interference., Simpler to use / no password. Wi-Fi: Used for connecting devices to the internet., Faster transfer rate and longer range., Uses more power / shorter battery life., Vulnerable to interference., Often requires a password."
+  }
+ ],
+ "meta": {
+  "slide_frames": 30,
+  "slide_items": 9,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

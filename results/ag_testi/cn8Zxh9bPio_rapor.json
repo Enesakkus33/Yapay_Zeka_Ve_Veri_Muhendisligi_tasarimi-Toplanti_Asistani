@@ -1,0 +1,40 @@
+{
+  "video_id": "cn8Zxh9bPio",
+  "title": "ARP Explained - Address Resolution Protocol",
+  "language": "en",
+  "llm_sec": 22.7,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0072,
+    "kural": 0.0251,
+    "genel": 0.0072
+  },
+  "transcript_fixes": [],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 46,
+      "eski": "C:\\Users\\Admin> arp -s 10.0.0.3 90-02-",
+      "yeni": "C:\\Users\\Admin> arp -s  10.0.0.3 90-02-",
+      "gerekce": "Ekran karesinde ve kaynak kodunda komut satırının tam hali 'C:\\Users\\Admin> arp -s  10.0.0.3 90-02-' şeklindedir, kesik kısmın eksiksiz verilmesi gerekir.",
+      "sonuc": "reddedildi",
+      "hakem": "Kaynak video ekran görüntüsünde [03:39] komut satırında 'arp -s  10.0.0.3 90-02-' şeklinde boşluk ve eksik kalan MAC adresi görülmektedir ancak metindeki mevcut hali de gayet anlaşılır ve standart bir komut gösterimidir."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 912,
+    "compression_ratio": 1.6257,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 24,
+    "grounding_rate": 0.875,
+    "summary_rouge_l": 0.0332,
+    "summary_rouge_l_precision": 0.2381,
+    "is_cross_lingual": true
+  }
+}

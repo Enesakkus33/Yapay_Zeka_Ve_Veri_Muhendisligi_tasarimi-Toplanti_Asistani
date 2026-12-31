@@ -1,0 +1,60 @@
+{
+  "video_id": "uwoD5YsGACg",
+  "title": "TCP vs UDP Comparison",
+  "language": "en",
+  "llm_sec": 48.9,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.069,
+    "kural": 0.069,
+    "genel": 0.0197
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 32,
+      "eski": "",
+      "yeni": "So thank you for watching this video on the comparison between TCP and UDP. Please subscribe and I'll see you in the next video. Thank you.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: of not guaranteeing data delivery, UDP is faster than TCP."
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "dil",
+      "satir": 6,
+      "eski": "2. TCP'nin Çalışma Meknizması ve Üç Yollu El Sıkışma (Three-Way Handshake) Süreci",
+      "yeni": "2. TCP'nin Çalışma Mekanizması ve Üç Yollu El Sıkışma (Three-Way Handshake) Süreci",
+      "gerekce": "\"Meknizması\" sözcüğü yazım hatası içermektedir, doğrusu \"mekanizması\" olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "\"Meknizması\" kelimesindeki yazım yanlışı \"mekanizması\" şeklinde doğru olarak düzeltilmiştir."
+    },
+    {
+      "asama": "dil",
+      "satir": 58,
+      "eski": "## 🚀 Sonraki Adımlar ve Tavsiyesler",
+      "yeni": "## 🚀 Sonraki Adımlar ve Tavsiyeler",
+      "gerekce": "\"Tavsiyesler\" sözcüğü yazım hatası içermektedir, doğrusu \"Tavsiyeler\" olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "\"Tavsiyesler\" kelimesindeki yazım yanlışı \"tavsiyeler\" şeklinde doğru olarak düzeltilmiştir."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 761,
+    "compression_ratio": 1.5069,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 21,
+    "grounding_rate": 0.9048,
+    "summary_rouge_l": 0.0293,
+    "summary_rouge_l_precision": 0.1905,
+    "is_cross_lingual": true
+  }
+}

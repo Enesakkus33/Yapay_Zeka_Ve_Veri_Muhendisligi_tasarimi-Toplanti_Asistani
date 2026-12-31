@@ -1,0 +1,30 @@
+{
+ "ogeler": [
+  {
+   "zaman": "01:15",
+   "tur": "liste",
+   "icerik": "Dual-band routers will broadcast 2 bands. They broadcast the 2.4 GHz & the 5 GHz band."
+  },
+  {
+   "zaman": "02:09",
+   "tur": "liste",
+   "icerik": "Tri-band routers will broadcast 3 bands."
+  },
+  {
+   "zaman": "04:00",
+   "tur": "liste",
+   "icerik": "Smart Connect intelligently assigns each wireless device to a wi-fi band. Automatically separates the slower devices from the faster devices."
+  },
+  {
+   "zaman": "05:00",
+   "tur": "liste",
+   "icerik": "Link in the description below of a tri-band router that I recommend."
+  }
+ ],
+ "meta": {
+  "slide_frames": 17,
+  "slide_items": 4,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "video_id": "FTUV0t6JaDA",
+  "title": "NAT Explained - Network Address Translation",
+  "language": "en",
+  "llm_sec": 42.2,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0347,
+    "kural": 0.0399,
+    "genel": 0.0295
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 17,
+      "eski": "",
+      "yeni": "public IP address.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: every single device in the world will have its own public IP address."
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 1091,
+    "compression_ratio": 1.9107,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 6,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 15,
+    "grounding_rate": 0.7333,
+    "summary_rouge_l": 0.0316,
+    "summary_rouge_l_precision": 0.1613,
+    "is_cross_lingual": true
+  }
+}

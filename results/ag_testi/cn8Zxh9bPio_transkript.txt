@@ -1,0 +1,29 @@
+[00:00] ARP stands for Address Resolution Protocol. Now this is a protocol that is used to resolve IP addresses to MAC addresses.
+[00:10] The MAC address is a physical address of a device. It's a globally unique number that is assigned to every network interface card.
+[00:20] Whenever a device needs to communicate with another device on a local area network, it needs the MAC address for that device.
+[00:29] And devices use ARP to acquire the MAC address for that device.
+[00:37] So as an example, let's say that Computer A wants to communicate with Computer B. Now Computer
+[00:43] A already knows the IP address for Computer B. But in order to communicate with Computer
+[00:50] B, it still needs its MAC address. Now an IP address is used to locate a device
+[00:57] on a network, and the MAC address is what identifies the actual device.
+[01:04] So in order to find the MAC address, Computer A will first look at its internal list called
+[01:10] an ARP Cache to see if Computer B's IP address already has a matching MAC address.
+[01:19] In fact we can check this ourselves at a Windows command prompt by using the ARP utility and
+[01:26] by typing ARP space minus A. And as you can see in the output, it has no entries at all. The ARP cache is empty.
+[01:37] So now Computer A will send out a broadcast message out on the network asking every device which computer has the specific IP address and will ask for their MAC address.
+[01:50] Then the computer that has the matching IP Address will then respond back and tell Computer A its MAC Address.
+[01:59] Then once it receives the MAC Address, the communication can now take place between the two.
+[02:06] Now once Computer A has the MAC Address, it'll store this information in the ARP Cache.
+[02:13] So now let's do the same commands as before.
+[02:16] And now you can see that the IP Address and matching MAC Address have been added to the ARP Cache.
+[02:24] The ARP Cache is used to make a network more efficient.
+[02:29] It stores IP Address to MAC Address associations so that the next time it needs to communicate with a device on the network,
+[02:37] it doesn't have to broadcast a message out on the entire network. It can just look in the ARP Cache.
+[02:45] And there are also two different types of ARP entries, dynamic and static. A dynamic entry is created automatically when a device sends out a broadcast message out on the network requesting a MAC address, just like in the example we just did.
+[03:04] Dynamic entries are not permanent. They are flushed out periodically so that the cache doesn't get filled up with too many entries that are not being used.
+[03:15] And a static entry is where someone manually enters an IP Address to MAC Address Association using the ARP command line utility.
+[03:26] So for example, let's create a static ARP entry. So at a command prompt, you would type ARP space minus S and then the IP Address followed by the MAC Address.
+[03:41] So now if we look at the ARP cache again, we would see our static ARP entry. Network administrators would use
+[03:51] static entries to reduce any unnecessary ARP broadcast traffic on a network. For example,
+[03:59] static entries are ideal if you know that two devices are constantly going to be communicating
+[04:05] with each other.

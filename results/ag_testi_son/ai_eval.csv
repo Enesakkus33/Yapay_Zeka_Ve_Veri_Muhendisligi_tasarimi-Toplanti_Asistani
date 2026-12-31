@@ -1,0 +1,6 @@
+﻿no,video_id,ai_not_puani_1_5,uydurma_0_1,yanlislar,eksikler
+1,Mad4kQ5835Y,4,0,"'switch (switch)' ve 'telefon hat bağlantısı' yazım bozuklukları; 'İnternet, içindeki tüm router'lar ile birlikte başlar' anlamsız çeviri",
+2,1z0ULvg_pW8,3,1,"MAC tablosu ile ARP tablosu aynı şey gibi yazılmış, videoda ARP geçmiyor; 'birbirine bağlamaya benzediğini' ve 'kendi ağı için anlam ifade ediyorsa' anlatım bozuklukları",
+3,bdNS0K4Bt8U,4,0,'Layer 2 bir switch' anlatım bozukluğu,Ekrandaki 192.168.10.0/24 ve 192.168.20.0/24 adres grupları notta yok (ekran okuma bulmuştu)
+4,OxiY4yf6GGg,5,0,,
+5,qQYiwmamq38,4,0,'total internal reflection' için 'ışık kırılması' yazılmış (doğrusu tam iç yansıma); 'yüksek hızda erişim teknolojisidir' ve yinelenen 'telefon hatlarını kullanan' anlatım bozuklukları,

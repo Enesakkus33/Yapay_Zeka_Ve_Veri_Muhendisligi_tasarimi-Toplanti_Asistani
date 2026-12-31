@@ -1,0 +1,31 @@
+{
+  "video_id": "ZwQREzriwpA",
+  "title": "MAC Flooding Attack Explained",
+  "language": "en",
+  "llm_sec": 18.6,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0074,
+    "kural": 0.0148,
+    "genel": 0.0074
+  },
+  "transcript_fixes": [],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 841,
+    "compression_ratio": 1.2422,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 20,
+    "grounding_rate": 0.95,
+    "summary_rouge_l": 0.0167,
+    "summary_rouge_l_precision": 0.1429,
+    "is_cross_lingual": true
+  }
+}

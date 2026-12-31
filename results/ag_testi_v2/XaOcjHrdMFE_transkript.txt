@@ -1,0 +1,28 @@
+[00:00] What is Mesh Wifi? So that is the topic of this video. Now a lot of us use wireless internet in our homes, and the reason we use wireless internet is because we want the freedom of accessing the internet from anywhere in our home. Whether it's in the kitchen, bedroom, or living room, Wi-Fi gives us the ability and freedom to do just that from all of our devices. However, sometimes the Wi-Fi signal can be a little spotty. For example, there
+[00:30] There might be areas in your home where the Wifi signal is weak or it may be totally dead. Therefore, you're going to have slow internet speeds or you may not even have internet access at all. And this creates a lot of frustration. Now this could be caused for several reasons. For example, it could be the construction of the building that's interfering with the signal. Or it could be the placement of the Wifi router in the home. For example, if the Wifi router is down here in the living room,
+[01:00] You might have a weak signal or no signal up here in the bedroom. Because the The further you get from the
+[01:06] Wifi router, the weaker this signal will be. So to remedy this problem a lot of times people would
+[01:14] buy a Wifi extender to extend the Wifi signal. Now even though Wifi extenders do work, the problem is
+[01:22] is that Wifi extenders create their own Wifi network with their own separate SSID. So you would have to
+[01:30] Connect to the Wifi Router or the Wifi Extenders Network depending on where you are in the home.
+[01:36] So if you're closer to the router, then you would connect to the router. Or if you're closer to the
+[01:42] extender, then you would connect to the extender. So this can be a little extra work. Or another
+[01:49] solution could be is to place the Wifi Router to a different location in the home. But this can also
+[01:56] It could also be an issue if the modem has to be in a certain place in your home because of cabling issues.
+[02:02] But even if you were to place the Wi-Fi router to a better spot, the signal still may not be strong enough to cover the entire home.
+[02:11] But there is a better solution for this, and this is by using a mesh Wi-Fi system.
+[02:18] Mesh Wi-Fi is the latest technology to solve the issue of weak or dead spot issues with Wi-Fi.
+[02:25] The mesh Wifi system is a group of routers or Wifi points that are placed in different locations inside a home. And it provides a blanket of Wifi coverage all throughout the home. So it does a pretty good job of eliminating weak Wifi signals or dead spots in the home. A great feature of mesh Wifi systems is that the Wifi points communicate with each other wirelessly to create one large Wifi network.
+[02:55] So there's no cables involved when the Wifi points are communicating with each other,
+[03:00] which makes the placement of the Wifi points that much easier.
+[03:04] So for example, if you wanted to set up a mesh Wifi system in your home, normally you would
+[03:10] have a modem that brings the internet into your home, and then you would attach one of
+[03:15] the mesh Wifi points to the modem using an ethernet cable, and then you would place the
+[03:21] other Wi-Fi points in different locations all throughout your home. Then once this is done the Wi-Fi points will all talk to each other to create a seamless internet connection that covers your entire home for all your wireless devices to connect to. Now this system creates one large Wi-Fi network. So it's not like each Wi-Fi point is creating their own Wi-Fi network with its own SSID like an extender would. It's all
+[03:51] One network with a single SSID. So if you have a wireless laptop that's connected to your mesh
+[03:57] Wifi, you can move from room to room seamlessly. Because as you move to different areas in your
+[04:04] home, your laptop will always connect to the nearest Wifi point. It will seamlessly disconnect
+[04:11] from a Wifi point and then reconnect to another one. So it eliminates any hassle of you manually
+[04:18] Connecting to different Wifi Points. So if you're interested in getting a mesh
+[04:24] Wifi system, I'll put a link in the description below of this video of the
+[04:29] mesh Wifi system that I personally recommend. And thank you for watching.

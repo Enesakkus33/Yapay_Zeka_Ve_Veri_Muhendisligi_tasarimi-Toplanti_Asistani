@@ -1,0 +1,25 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:11",
+   "tur": "liste",
+   "icerik": "APIPA: Automatic Private IP Addressing."
+  },
+  {
+   "zaman": "00:59",
+   "tur": "liste",
+   "icerik": "Automatic Private IP Addressing. (169.254.0.1 - 169.254.255.254) Subnet Mask: 255.255.0.0"
+  },
+  {
+   "zaman": "01:58",
+   "tur": "kod",
+   "icerik": "Microsoft Windows\nC:\\Users\\Admin>ipconfig\nWindows IP Configuration\nEthernet adapter Local Area Connection:\nConnection-specific DNS Suffix . . . . . : hdsl.fl.comcast.net.\nIPv6 Address . . . . . . . . . . . . . . : 2601:589:4b01:77b0:10b1:4d31:bb81:d712\nAutoconfiguration IPv4 Address . . . . . : 169.254.47.4\nSubnet Mask . . . . . . . . . . . . . . . : 255.255.0.0\nDefault Gateway . . . . . . . . . . . . ."
+  }
+ ],
+ "meta": {
+  "slide_frames": 27,
+  "slide_items": 3,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 2
+ }
+}

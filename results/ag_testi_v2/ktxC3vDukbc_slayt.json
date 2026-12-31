@@ -1,0 +1,45 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:44",
+   "tur": "liste",
+   "icerik": "Public Hotspots: Coffee Shops, Hotels, Airports, Airplanes, Starship???"
+  },
+  {
+   "zaman": "01:06",
+   "tur": "liste",
+   "icerik": "Connections are available, Wireless Network Connection, Coffee Shop"
+  },
+  {
+   "zaman": "01:28",
+   "tur": "liste",
+   "icerik": "Connections are available, Wireless Network Connection, Coffee Shop CONNECTED, Hotel, Some public hotspots are free. But some require $$$$$"
+  },
+  {
+   "zaman": "02:43",
+   "tur": "liste",
+   "icerik": "Mobile Hotspot, On, SSID My phone, Password 12345678"
+  },
+  {
+   "zaman": "03:29",
+   "tur": "liste",
+   "icerik": "Available through major cell phone carriers."
+  },
+  {
+   "zaman": "04:11",
+   "tur": "liste",
+   "icerik": "Public Hotspot Precautions, Turn off folder sharing or password protect them., Install an antivirus program., Turn on firewall."
+  },
+  {
+   "zaman": "04:27",
+   "tur": "liste",
+   "icerik": "Public Hotspot Precautions, Turn off folder sharing or password protect them., Install an antivirus program., Turn on firewall., Install a VPN."
+  }
+ ],
+ "meta": {
+  "slide_frames": 33,
+  "slide_items": 7,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

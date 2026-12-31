@@ -1,0 +1,59 @@
+{
+  "video_id": "rOLGvZagdC0",
+  "title": "DDNS - Dynamic DNS Explained",
+  "language": "en",
+  "llm_sec": 33.2,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0111,
+    "kural": 0.0124,
+    "genel": 0.0111
+  },
+  "transcript_fixes": [
+    {
+      "satir": 15,
+      "eski": "an IP address",
+      "yeni": "a device",
+      "gerekce": "Konuşmacı 'where an IP address gets an IP' yerine 'where an internet connection gets an IP' veya ekran içeriğine de bakıldığında 'where a device gets an IP' demek istemiş, ancak STT 'where an IP address gets an IP' olarak yanlış anlamış; bağlama göre ilk 'IP address' aslında 'device' olmalıdır.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: sese uymuyor",
+      "akustik": -15.62
+    },
+    {
+      "satir": 39,
+      "eski": "The IP",
+      "yeni": "",
+      "gerekce": "Konuşmacı 'IP address' sözünü kekeleyerek tekrarlamıştır ve ekran içeriğindeki 'The IP address is mapped to your custom hostname.' cümlesi bağlamına göre fazla tekrarlı kısım metinden çıkarılmıştır.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: The IP address is mapped to your custom hostname.",
+      "akustik": 1.04
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 24,
+      "eski": "* Evlerde kullanılan internet servisleri sabit IP yerine dinamik IP verir. Örneğin, işte ailenizin veya evdeki bilgisayarınızın IP adresini bilerek **Microsoft Remote Desktop** (Uzak Masaüstü) servisi ile bağlanmak istediğinizde, IP adresi değiştiğinde artık eski IP ile bağlanamazsınız.",
+      "yeni": "Evlerde kullanılan internet servisleri sabit IP yerine dinamik IP verir. Örneğin, işte evdeki bilgisayarınızın IP adresini bilerek **Microsoft Remote Desktop** (Uzak Masaüstü) servisi ile bağlanmak istediğinizde, IP adresi değiştiğinde artık eski IP ile bağlanamazsınız.",
+      "gerekce": "Kaynak videoda (02:49) iş yerinden evdeki bilgisayara bağlanma senaryosundan bahsedilmektedir; 'işte ailenizin' ifadesi anlamı bozmaktadır.",
+      "sonuc": "uygulandi",
+      "hakem": "Kaynak videoda iş yerinden evdeki bilgisayara erişim senaryosu anlatılmaktadır ('işte' kelimesi 'iş yerinde' anlamındadır), 'ailenizin' ifadesi hataya sebep olmaktadır ve düzeltme bunu doğru bir şekilde gidermiştir."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 838,
+    "compression_ratio": 1.0308,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 25,
+    "grounding_rate": 0.84,
+    "summary_rouge_l": 0.0276,
+    "summary_rouge_l_precision": 0.2105,
+    "is_cross_lingual": true
+  }
+}

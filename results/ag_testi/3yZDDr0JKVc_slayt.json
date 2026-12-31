@@ -1,0 +1,70 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:21",
+   "tur": "liste",
+   "icerik": "Centralized storage device for storing data on a network."
+  },
+  {
+   "zaman": "00:39",
+   "tur": "liste",
+   "icerik": "Will have multiple hard drives in a RAID configuration."
+  },
+  {
+   "zaman": "00:57",
+   "tur": "liste",
+   "icerik": "Directly attaches to a switch or router on a network."
+  },
+  {
+   "zaman": "01:09",
+   "tur": "liste",
+   "icerik": "Are used in homes and small to medium-size businesses."
+  },
+  {
+   "zaman": "01:42",
+   "tur": "liste",
+   "icerik": "A special, high speed network that stores and provides access to large amounts of data."
+  },
+  {
+   "zaman": "02:09",
+   "tur": "liste",
+   "icerik": "SANs are fault tolerant. Data is shared among several disk arrays."
+  },
+  {
+   "zaman": "02:18",
+   "tur": "liste",
+   "icerik": "Servers access this data as if it was a local hard drive."
+  },
+  {
+   "zaman": "02:54",
+   "tur": "liste",
+   "icerik": "Interconnected using Fibre Channel."
+  },
+  {
+   "zaman": "03:06",
+   "tur": "liste",
+   "icerik": "Speeds between 2 Gbit/s - 128 Gbit/s."
+  },
+  {
+   "zaman": "03:27",
+   "tur": "liste",
+   "icerik": "iSCSI (Internet Small Computer System Interface) - which is a cheaper alternative to using Fibre Channel."
+  },
+  {
+   "zaman": "03:39",
+   "tur": "liste",
+   "icerik": "SANs are not affected by network traffic, such as bottlenecks in a local area network."
+  },
+  {
+   "zaman": "04:09",
+   "tur": "liste",
+   "icerik": "SANs are not cheap. Mainly used by large companies."
+  }
+ ],
+ "meta": {
+  "slide_frames": 17,
+  "slide_items": 12,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

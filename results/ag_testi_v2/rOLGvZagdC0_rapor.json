@@ -1,0 +1,68 @@
+{
+  "video_id": "rOLGvZagdC0",
+  "title": "DDNS - Dynamic DNS Explained",
+  "language": "en",
+  "llm_sec": 66.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0111,
+    "kural": 0.0124,
+    "genel": 0.0111
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 9,
+      "eski": "",
+      "yeni": "a",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: address must not change. In other words, it must be a static IP. Because if YouTube's IP address changes to"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 11,
+      "eski": "",
+      "yeni": "24 hours.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: however, the problem is, is that it could take up to 24 hours for DNS to update their database with the new IP"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 26,
+      "eski": "",
+      "yeni": "if",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: Dynamic DNS allows you to access your home computer even if your IP address changes. It allows you to create a"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 37,
+      "eski": "",
+      "yeni": "be connected. You will",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: Because whenever you want to access a device in your home you will always use your custom host name instead of the IP address."
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 1038,
+    "compression_ratio": 1.2768,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 32,
+    "grounding_rate": 0.5,
+    "summary_rouge_l": 0.0276,
+    "summary_rouge_l_precision": 0.2069,
+    "is_cross_lingual": true
+  }
+}

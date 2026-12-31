@@ -1,0 +1,70 @@
+{
+  "video_id": "qQYiwmamq38",
+  "title": "Cable vs DSL vs Fiber Internet Explained",
+  "language": "en",
+  "llm_sec": 44.5,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0206,
+    "kural": 0.0227,
+    "genel": 0.0227
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 13,
+      "eski": "",
+      "yeni": "The mobile",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: were to order cable internet for your home, your cable internet provider would send you a modem or typically they"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 59,
+      "eski": "Mbps.",
+      "yeni": "megabits per second.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: today. It It has download and upload speeds of 1,000 Mbps. So it's very fast. And the reason why it's so"
+    },
+    {
+      "asama": "tanima",
+      "satir": 30,
+      "eski": "",
+      "yeni": "voice and data at the same time over phone lines.",
+      "gerekce": "Konuşmacı 'both voice and data' demektedir, otomatik tanıma 'with voice' şeklinde yanlış yazmıştır.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: sese uymuyor",
+      "akustik": -36.86
+    },
+    {
+      "asama": "tanima",
+      "satir": 55,
+      "eski": "DSL.",
+      "yeni": "Rate Digital Subscriber Line.",
+      "gerekce": "Ekran içeriğinde ve terimin standardında 'Very High Bit Rate Digital Subscriber Line' geçmektedir, otomatik tanıma 'Very High Bit Rate' kısmını eksik yazmıştır.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: sese uymuyor",
+      "akustik": -61.41
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 1099,
+    "compression_ratio": 1.1203,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 3,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 30,
+    "grounding_rate": 0.9667,
+    "summary_rouge_l": 0.0118,
+    "summary_rouge_l_precision": 0.15,
+    "is_cross_lingual": true
+  }
+}

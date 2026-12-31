@@ -1,0 +1,35 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:21",
+   "tur": "kod",
+   "icerik": "Microsoft Windows\nC:\\Users\\Admin> telnet example.com 1234\nUsername: Admin\nPassword: *******"
+  },
+  {
+   "zaman": "00:50",
+   "tur": "liste",
+   "icerik": "Run programs\nCreate folders\nDelete files\nCreate files\nTransfer files\nBrowse directories\nStart/stop services"
+  },
+  {
+   "zaman": "01:12",
+   "tur": "kod",
+   "icerik": "Microsoft Windows\nC:\\Users\\Admin> telnet 192.168.0.15 25"
+  },
+  {
+   "zaman": "01:40",
+   "tur": "kod",
+   "icerik": "Microsoft Windows\nC:\\Users\\Admin>"
+  },
+  {
+   "zaman": "04:48",
+   "tur": "kod",
+   "icerik": "eather Conditions at 08:21 AM EST on 17 Jan 2020 for Miani, FL.\nemp<F> Humidity<%> Wind<mph> Pressure<in> Weather\n=======================================================================\n 73 79% NORTH at 0 30.25 Light Rain\n orecast for Miani, FL\n08 an EST Fri Jan 17 2020\nToday...Partly sunny this morning...then becoming mostly cloudy.\n 50 percent chance of showers. Breezy with highs in the upper\n0s. Northeast winds 15 to 20 mph.\nTonight...Mostly cloudy in the evening...then becoming partly\noudy. Breezy with lows in the mid 60s. East winds 15 to 20 mph.\nSaturday..Partly sunny and breezy. Highs in the mid 70s. East\ninds 15 to 20 mph.\nSaturday night...Mostly cloudy. Lows in the upper 60s. Southeast\ninds 10 to 15 mph.\nSunday...Mostly sunny. Highs around 80. Southeast winds 5 to\n0 mph.\nSunday night...Partly cloudy with a 20 percent chance of\nshowers. Lows in the mid 60s.\nMartin Luther King Jr day and Monday night...Mostly cloudy with\nhance of rain showers and slight chance of thunderstorms. Highs\n Pnece Return to continue M to return to menu X to exit:"
+  }
+ ],
+ "meta": {
+  "slide_frames": 30,
+  "slide_items": 5,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

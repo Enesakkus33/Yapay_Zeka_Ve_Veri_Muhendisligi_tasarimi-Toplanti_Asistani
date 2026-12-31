@@ -1,0 +1,63 @@
+[00:00] Hello everyone. In this video we're going to talk about three different internet access technologies.
+[00:06] So we're going to discuss the difference between broadband cable, DSL, and fiber. So let's start
+[00:14] with broadband cable. Now cable internet is a high-speed access technology that uses a cable
+[00:21] modem with an attached coaxial cable which provides a link to the internet service provider. Broadband
+[00:28] Broadband cable is typically provided by the same provider that provides cable television
+[00:33] to their customers.
+[00:34] And because it's provided by cable television providers, broadband cable leverages the existing
+[00:40] infrastructure from cable TV to cover large geographical areas, especially here in the
+[00:47] United States.
+[00:48] Today, if you want broadband cable, your provider offers different packages that vary in speed.
+[00:54] So for example, I use broadband cable from Xfinity and they offer download speeds anywhere
+[01:00] from 25 megabits per second all the way up to 400 megabits per second.
+[01:06] So if you were to order cable internet for your home, your cable internet provider would
+[01:10] send you a modem or typically they would send you a modem with a Wi-Fi router combo, which
+[01:17] is often referred to as a gateway.
+[01:20] And this device would be a modem with a built-in switch and Wi-Fi router all in one.
+[01:26] So when you receive this modem from your ISP, you would attach a coaxial cable that's routed
+[01:32] into your home and then you would attach it to the back of the device.
+[01:37] The modem is what brings the internet into your home.
+[01:40] And the switch and the Wi-Fi router is so that you can connect multiple wired and wireless
+[01:46] devices, such as computers, laptops, tablets, to the modem to give them internet access.
+[01:53] And that's basically it.
+[01:55] Now cable does have a downside, and that's because you, along with the other homes in
+[02:00] your neighborhood, will all have to share a pool of bandwidth that's been provided by
+[02:05] your cable provider in your area.
+[02:08] So what that basically means is that during peak hours of surfing the internet or streaming
+[02:14] or downloading, you may experience a slowdown in your internet speed, and that's because
+[02:19] the people in your neighborhood are all using the internet bandwidth.
+[02:24] Now DSL stands for Digital Subscriber Line. DSL is another popular technology that is used
+[02:31] by homes and businesses to access broadband data over the internet. DSL can carry both
+[02:37] with voice and data at the same time over phone lines.
+[02:41] It has a DSL modem like this one here that uses common telephone lines to carry its data.
+[02:48] And because DSL uses phone lines, you don't want to confuse DSL with the older and painfully
+[02:54] slow dial-up connection, which also uses phone lines.
+[02:58] DSL is a high-speed connection that is much faster than the ancient dial-up connections.
+[03:05] And with DSL, you can go on the internet and talk on a phone at the same time, unlike
+[03:10] a dial-up connection where you can only do one at a time.
+[03:14] Now DSL is not as fast as Cable, but it is cheaper.
+[03:19] And also with DSL, you don't have to share bandwidth with your neighborhood like Cable
+[03:24] does.
+[03:25] Everyone using DSL has their own dedicated connection.
+[03:28] It's not a shared line.
+[03:30] And DSL is more widely available than Cable because it uses common telephone lines which
+[03:37] are nearly everywhere.
+[03:39] Now the speed of DSL can vary depending on where you live, but on an average they offer
+[03:44] download speeds anywhere from 5 megabits per second up to 100 megabits per second.
+[03:51] And just like Cable, when you order DSL through a provider, they will also send you a DSL modem
+[03:57] Wi-Fi Router Combo. But instead of attaching a coaxial cable, you would plug a typical phone line with a phone jack to the back of the DSL modem.
+[04:08] Now there are a few different forms of DSL and one is called ADSL, which stands for Asymmetric Digital Subscriber Line.
+[04:17] Now this is called asymmetric because the download speed is considerably faster than the upload speed.
+[04:23] This type of DSL is mainly used in homes because home users typically download a lot more than
+[04:30] upload. And ADSL is the cheapest form of DSL. And there's also SDSL, which stands for Symmetric
+[04:39] Digital Subscriber Line. And this, as the name implies, the download and upload speeds are the
+[04:46] same. And this type of DSL is typically used in businesses. And finally there's VDSL,
+[04:53] which stands for Very High Bit DSL. And this is a fast form of DSL that also runs over copper wire.
+[05:00] And because it uses copper wire, it's really only made for short distances. For long distances,
+[05:07] it can also use fiber optic cable. VDSL is roughly three times faster than ADSL.
+[05:13] And finally, there's Fiber Internet. Fiber offers the fastest internet speeds available today. It
+[05:21] It has download and upload speeds of 1,000 megabits per second. So it's very fast. And the reason why it's so fast is because it uses light to send data running through fiber optic cable. And fiber optic cable is what's already used as the backbone of the internet. And in addition to the benefit of the faster speed, fiber can also travel much longer distances than DSL or cable.
+[05:48] And this is because DSL and cable transmit data using electricity over copper cable, and signals in a copper cable can be affected by electromagnetic interference as it travels, which can weaken the signal, especially over a long distance.
+[06:06] But fiber uses light to transmit its data, and it transmits it over a thin glass cable, which makes it less vulnerable to interference.
+[06:16] So, as you might have guessed, fiber is more expensive than DSL or cable. And fiber is relatively new compared to DSL or cable.
+[06:25] The infrastructure is not there yet, so fiber may not be available in many locations.

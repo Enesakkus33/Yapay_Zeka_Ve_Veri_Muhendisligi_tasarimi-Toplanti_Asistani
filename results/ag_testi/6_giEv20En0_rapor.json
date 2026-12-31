@@ -1,0 +1,41 @@
+{
+  "video_id": "6_giEv20En0",
+  "title": "Subnets vs VLANs",
+  "language": "en",
+  "llm_sec": 26.1,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0112,
+    "kural": 0.0112,
+    "genel": 0.0123
+  },
+  "transcript_fixes": [
+    {
+      "satir": 58,
+      "eski": "from",
+      "yeni": "for",
+      "gerekce": "Videodaki ses tanıma 'for my home' ifadesini 'from my home' olarak yanlış algılamıştır. Açıklamadaki kaynakta da belirtildiği gibi switch ev için satın alınmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: I recently purchased a small VLAN switch for my home and configured several VLANs as a",
+      "akustik": -1.51
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 792,
+    "compression_ratio": 0.8869,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 3,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 22,
+    "grounding_rate": 0.8636,
+    "summary_rouge_l": 0.0042,
+    "summary_rouge_l_precision": 0.0392,
+    "is_cross_lingual": true
+  }
+}

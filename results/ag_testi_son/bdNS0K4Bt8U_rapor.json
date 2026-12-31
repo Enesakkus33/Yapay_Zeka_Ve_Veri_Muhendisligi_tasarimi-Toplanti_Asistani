@@ -1,0 +1,81 @@
+{
+  "video_id": "bdNS0K4Bt8U",
+  "title": "Layer 2 vs Layer 3 Switches",
+  "language": "en",
+  "llm_sec": 60.1,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0267,
+    "kural": 0.0328,
+    "genel": 0.0246
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 17,
+      "eski": "medium-sized",
+      "yeni": "medium size",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: small to medium-sized businesses"
+    },
+    {
+      "asama": "tanima",
+      "satir": 6,
+      "eski": "a",
+      "yeni": "",
+      "gerekce": "Konuşmada 'giving control of a data' yerine 'giving control of data' denmektedir.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: giving control of a data being sent from one layer to another.",
+      "akustik": -3.06
+    },
+    {
+      "asama": "tanima",
+      "satir": 31,
+      "eski": "Enter VLAN",
+      "yeni": "Inter-VLAN",
+      "gerekce": "Otomatik konuşma tanıma 'Inter-VLAN' terimini 'Enter VLAN' olarak yanlış yazmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: which is known as Enter VLAN Routing.",
+      "akustik": -2.07
+    },
+    {
+      "asama": "tanima",
+      "satir": 37,
+      "eski": "we'll",
+      "yeni": "it'll",
+      "gerekce": "Konuşmacı 'and then it will forward' demektedir, otomatik konuşma tanıma burayı 'and then we'll forward' şeklinde yanlış yazmıştır.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: and then we'll forward the packet to VLAN 20's SVI and then to Computer D.",
+      "akustik": -7.57
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "icerik",
+      "satir": 33,
+      "eski": "* Destek departmanı için bir VLAN oluşturulur, bir IP adres grubu verilir ve **VLAN 10** adlandırılır. Satış departmanı için farklı bir IP adres grubuyla **VLAN 20** yapılandırılır.",
+      "yeni": "* Destek departmanı için bir VLAN oluşturulur, bir IP adres grubu verilir ve VLAN 10 adlandırılır. Satış departmanı için farklı bir IP adres grubuyla VLAN 20 yapılandırılır.",
+      "gerekce": "Kaynak metne göre VLAN 10 adı 'VLAN 10'dur ve eksik ifade tamamlanmalıdır.",
+      "sonuc": "reddedildi",
+      "hakem": "Metindeki kalın yazı vurgusunun kaldırılması anlamı veya doğruluğu değiştirmiyor, üslup tercihi sayılır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 1186,
+    "compression_ratio": 1.2152,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 31,
+    "grounding_rate": 0.6774,
+    "summary_rouge_l": 0.0232,
+    "summary_rouge_l_precision": 0.2105,
+    "is_cross_lingual": true
+  }
+}

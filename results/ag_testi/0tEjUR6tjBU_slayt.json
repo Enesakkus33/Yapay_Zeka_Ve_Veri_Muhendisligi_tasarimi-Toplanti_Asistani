@@ -1,0 +1,15 @@
+{
+ "ogeler": [
+  {
+   "zaman": "01:45",
+   "tur": "kod",
+   "icerik": "Microsoft Windows\nC:\\Users\\Admin>ipconfig\n\nWindows IP Configuration\n\nEthernet adapter Local Area Connection:\n\nConnection-specific DNS Suffix . . . . . : hdsl.fl.comcast.net.\nIPv6 Address . . . . . . . . . . . . . . : 2601:589:4b01:77b0:10b1:4d31:bb81:d712\nAutoconfiguration IPv4 Address . . . . . : 169.254.47.4\nSubnet Mask . . . . . . . . . . . . . . : 255.255.0.0\nDefault Gateway . . . . . . . . . . . . :"
+  }
+ ],
+ "meta": {
+  "slide_frames": 14,
+  "slide_items": 1,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

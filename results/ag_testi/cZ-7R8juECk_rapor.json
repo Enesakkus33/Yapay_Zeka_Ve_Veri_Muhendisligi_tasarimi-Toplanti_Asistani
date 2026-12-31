@@ -1,0 +1,50 @@
+{
+  "video_id": "cZ-7R8juECk",
+  "title": "ARP Spoofing | Poisoning Explained",
+  "language": "en",
+  "llm_sec": 30.8,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0119,
+    "kural": 0.0257,
+    "genel": 0.0099
+  },
+  "transcript_fixes": [
+    {
+      "satir": 19,
+      "eski": "computer's",
+      "yeni": "",
+      "gerekce": "Konuşma tanıma çıktısında tekrarlanan 'computer's computer' ifadesi hatadır, konuşmacının asıl söylemi bağlama göre 'computer will send out' şeklindedir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: The computer will send out a response on the network informing the computer that",
+      "akustik": 5.6
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 2,
+      "eski": "Bu videoda **ARP spoofing** (ARP zehirlenmesi) kavramının temelleri ele alınmaktadır. İlk olarak **ARP** protokolünün ne olduğu ve IP adreslerini **MAC** adreslerine nasıl çözüverdiği açıklanmakta, ardından bir saldırganın bu mekanizmayı manipüle ederek verileri nasıl araya girip çalabileceği detaylandırılmaktadır.",
+      "yeni": "Bu videoda **ARP spoofing** (ARP zehirlenmesi) kavramının temelleri ele alınmaktadır. İlk olarak **ARP** protokolünün ne olduğu ve IP adreslerini **MAC** adreslerine nasıl çözdüğü açıklanmakta, ardından bir saldırganın bu mekanizmayı manipüle ederek verileri nasıl araya girip çalabileceği detaylandırılmaktadır.",
+      "gerekce": "Transkriptte 'çözüverdiği' şeklinde bir ifade geçmemektedir; akademik ve teknik bağlama uygun olarak düzeltilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "Çözüverdiği kelimesi akışa ve teknik anlatıma uymamaktadır, çözdüğü kelimesi anlamı doğru ve net şekilde karşılar."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 756,
+    "compression_ratio": 1.4911,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 3,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 15,
+    "grounding_rate": 1.0,
+    "summary_rouge_l": 0.0221,
+    "summary_rouge_l_precision": 0.1622,
+    "is_cross_lingual": true
+  }
+}

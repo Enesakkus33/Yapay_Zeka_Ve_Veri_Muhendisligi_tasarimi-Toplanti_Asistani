@@ -1,0 +1,40 @@
+{
+  "video_id": "XaOcjHrdMFE",
+  "title": "Mesh Wifi Explained - Which is the best? - Google Wifi",
+  "language": "en",
+  "llm_sec": 20.9,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.084,
+    "kural": 0.084,
+    "genel": 0.084
+  },
+  "transcript_fixes": [],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "satir": 35,
+      "eski": "* **Modem:** İnterneti eve usta hat üzerinden getiren cihaz.",
+      "yeni": "* **Modem:** İnterneti eve hat üzerinden getiren cihaz.",
+      "gerekce": "Kaynak metinde 'modem that brings the internet into your home' ifadesi geçmektedir ancak 'usta hat' kelimesi hatalı ve anlamsız bir çeviridir, 'hat' veya 'kablo' olarak düzeltilmelidir.",
+      "sonuc": "uygulandi",
+      "hakem": "Kaynak metinde 'usta hat' şeklinde bir ifade geçmemektedir; bu kelime muhtemelen hatalı bir çeviri sonucu oluşmuştur ve metnin anlamını bozmaktadır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 828,
+    "compression_ratio": 1.088,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 12,
+    "grounding_rate": 1.0,
+    "summary_rouge_l": 0.027,
+    "summary_rouge_l_precision": 0.2075,
+    "is_cross_lingual": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:03",
+   "tur": "liste",
+   "icerik": "Layer 2 switch, Layer 3 switch"
+  },
+  {
+   "zaman": "01:12",
+   "tur": "sonuc",
+   "icerik": "00-04-5A-63-A1-66"
+  },
+  {
+   "zaman": "01:22",
+   "tur": "tablo",
+   "icerik": "PORT: 2, DEVICE: DETECTED, MAC ADDRESS: 00-04-5A-63-A1-66 | PORT: 3, DEVICE: DETECTED, MAC ADDRESS: 90-02-7B-C2-C0-67 | PORT: 10, DEVICE: DETECTED, MAC ADDRESS: 32-07-9A-92-A2-00 | PORT: 11, DEVICE: DETECTED, MAC ADDRESS: 72-00-FA-63-A9-52"
+  },
+  {
+   "zaman": "02:28",
+   "tur": "sonuc",
+   "icerik": "12.34.56.78"
+  },
+  {
+   "zaman": "03:16",
+   "tur": "liste",
+   "icerik": "192.168.10.0/24 VLAN 10, 192.168.20.0/24 VLAN 20"
+  },
+  {
+   "zaman": "05:58",
+   "tur": "liste",
+   "icerik": "LAYER 2 SWITCH: Forwards data based on MAC addresses., Cannot route data between VLANs., Requires little to no configuration., Relatively inexpensive., Very fast. | LAYER 3 SWITCH: Routes data based on IP addresses and forwards data based on MAC addresses., Can route data between VLANs., Requires a more complex configuration., Significantly more expensive., Slower."
+  }
+ ],
+ "meta": {
+  "slide_frames": 25,
+  "slide_items": 6,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 3
+ }
+}

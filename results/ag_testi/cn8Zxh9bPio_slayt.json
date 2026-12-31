@@ -1,0 +1,30 @@
+{
+ "ogeler": [
+  {
+   "zaman": "01:30",
+   "tur": "kod",
+   "icerik": "C:\\Users\\Admin> arp -a\n\nNo ARP Entries Found"
+  },
+  {
+   "zaman": "02:18",
+   "tur": "tablo",
+   "icerik": "Internet Address | Physical Address | Type\n10.0.0.4 | 00-0b-fc-30-e7-8d | dynamic"
+  },
+  {
+   "zaman": "03:39",
+   "tur": "kod",
+   "icerik": "C:\\Users\\Admin> arp -s 10.0.0.3 90-02-"
+  },
+  {
+   "zaman": "03:48",
+   "tur": "tablo",
+   "icerik": "Internet Address | Physical Address | Type\n10.0.0.4 | 00-0b-fc-30-e7-8d | dynamic\n10.0.0.3 | 90-02-7b-c2-c0-67 | static"
+  }
+ ],
+ "meta": {
+  "slide_frames": 16,
+  "slide_items": 4,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 2
+ }
+}

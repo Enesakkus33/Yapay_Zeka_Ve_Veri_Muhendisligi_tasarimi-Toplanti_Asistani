@@ -1,0 +1,68 @@
+{
+  "video_id": "1SpY1vwEIJI",
+  "title": "Powerline Ethernet Networking Explained",
+  "language": "en",
+  "llm_sec": 58.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0089,
+    "kural": 0.0089,
+    "genel": 0.0089
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 11,
+      "eski": "built-in",
+      "yeni": "bit of a power outlet. built -in",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: plug directly into a power outlet and they have a built-in Ethernet port for an RJ45 connector. So one adapter plugs"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 15,
+      "eski": "",
+      "yeni": "power",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: cable from the network port of the computer into the Powerline adapters Ethernet port. So now Ethernet network data will"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 20,
+      "eski": "",
+      "yeni": "at different",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: carry both data and voice but they are on different Frequencies, which is very similar to how Powerline Networking works,"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 22,
+      "eski": "",
+      "yeni": "in",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: some of these Powerline adapters, I have a link in the description below of the network adapters that I recommend."
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 611,
+    "compression_ratio": 1.3608,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 13,
+    "grounding_rate": 1.0,
+    "summary_rouge_l": 0.024,
+    "summary_rouge_l_precision": 0.1154,
+    "is_cross_lingual": true
+  }
+}

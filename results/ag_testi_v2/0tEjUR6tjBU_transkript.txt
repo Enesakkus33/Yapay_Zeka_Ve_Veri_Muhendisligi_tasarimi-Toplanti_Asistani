@@ -1,0 +1,18 @@
+[00:00] Hello everyone. Now in this video we're going to be talking about APIPA, and this stands for Automatic Private IP Addressing. Now every computer has to have an IP address to communicate on a network. And when a computer is set to automatically obtain an IP address, it gets the IP from a DHCP server. But what happens if the computer can't reach the server?
+[00:26] So for example, what happens if a DHCP server goes down or if the communication to the server is lost?
+[00:33] Now if this happens, the computers that are running Microsoft Windows, the computers themselves will self-assign their own IP address.
+[00:43] And these IP addresses will be in this range starting with 169.254.0.1.
+[00:51] This type of self-assigned IP addressing is what's called automatic private IP addressing. And in
+[00:57] addition, they will also assign themselves a 16-bit subnet mask. Now the reason why computers do this
+[01:05] is that even though they cannot get an IP address from a DHCP server, they will still be able to
+[01:11] communicate with other computers on the same local network or to be specific on the same subnet that
+[01:18] that also have self-assigned IP addresses. However, the computers will not be able to access the internet or access other devices on a different subnet with this type of IP address.
+[01:31] So if you're on a computer and you suspect that there is a networking issue and you can't access the internet, just open up a command prompt and type in ipconfig and then check your configuration.
+[01:43] And as you can see, this computer has configured itself with an automatic private IP address next to the category of auto configuration IP version 4 address. So you can see the IP address of 169.254.47.4. So step by step, let's say in this office we have three computers and they're all connected to this switch that's connected to the DHCP server.
+[02:10] And let's say, for example, that the DHCP server cannot be reached, whether it's due to a malfunction or disconnected cable, or maybe even the server caught on fire. So when we turn on these computers, they are going to ask the DHCP server for an IP address. However, since the server cannot be reached because it's on fire, the computers are going to have to self-assign their own IP address from this range of IP addresses.
+[02:40] But IP addresses have to be unique for each computer. So in order to ensure that the computers don't pick the same IP address, the computers will broadcast an ARP message on the network to make sure that no other computer picks the same IP address.
+[02:58] Then once they have all their IP addresses, they will then be able to communicate with each other on the same subnet.
+[03:05] Now every few minutes, the computers will check to see if it can contact a DHCP server, hopefully one that's not on fire. And if it detects one, the computer will replace the self-assigned IP address with the one obtained from the DHCP server.
+[03:22] So guys, I want to thank you for watching this video. And if you want to help support my channel,
+[03:28] memberships are now available. Just click the join button below to sign up and you'll get access to
+[03:34] exclusive content. And thank you very much because I do appreciate it.

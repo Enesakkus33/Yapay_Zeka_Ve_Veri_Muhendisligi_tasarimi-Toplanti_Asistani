@@ -1,0 +1,50 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:09",
+   "tur": "liste",
+   "icerik": "In a VLAN, the computers, servers, and other network devices are logically connected regardless of their physical location."
+  },
+  {
+   "zaman": "00:35",
+   "tur": "liste",
+   "icerik": "Improved security, Traffic management, Make a network simpler"
+  },
+  {
+   "zaman": "01:06",
+   "tur": "liste",
+   "icerik": "ACCOUNTING (kırmızı bilgisayar simgesi), SHIPPING (mavi bilgisayar simgesi), SUPPORT (yeşil bilgisayar simgesi)"
+  },
+  {
+   "zaman": "01:27",
+   "tur": "liste",
+   "icerik": "All the network broadcast traffic are mixed in with the other departments."
+  },
+  {
+   "zaman": "01:51",
+   "tur": "liste",
+   "icerik": "Suppose you wanted to separate the network broadcast traffic between these departments."
+  },
+  {
+   "zaman": "02:15",
+   "tur": "liste",
+   "icerik": "VLANs can logically create several virtual networks to separate the network broadcast traffic."
+  },
+  {
+   "zaman": "02:48",
+   "tur": "liste",
+   "icerik": "The network traffic between the departments are separated."
+  },
+  {
+   "zaman": "04:02",
+   "tur": "liste",
+   "icerik": "VLANs help with traffic management."
+  }
+ ],
+ "meta": {
+  "slide_frames": 24,
+  "slide_items": 8,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 3
+ }
+}

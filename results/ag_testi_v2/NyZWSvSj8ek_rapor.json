@@ -1,0 +1,77 @@
+{
+  "video_id": "NyZWSvSj8ek",
+  "title": "LAN, WAN, SUBNET - EXPLAINED",
+  "language": "en",
+  "llm_sec": 37.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0196,
+    "kural": 0.0209,
+    "genel": 0.0065
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 1,
+      "eski": "wire",
+      "yeni": "wiring point",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: wiring point"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 4,
+      "eski": "",
+      "yeni": "network.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: private network."
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 5,
+      "eski": "",
+      "yeni": "each other.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: each other."
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 24,
+      "eski": "",
+      "yeni": "is to improve the performance of a",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: is to improve the performance of a network by controlling broadcast traffic."
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 30,
+      "eski": "",
+      "yeni": "All",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: All of its computers, servers, and routers is an example of"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 853,
+    "compression_ratio": 1.1121,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 19,
+    "grounding_rate": 1.0,
+    "summary_rouge_l": 0.0247,
+    "summary_rouge_l_precision": 0.2326,
+    "is_cross_lingual": true
+  }
+}

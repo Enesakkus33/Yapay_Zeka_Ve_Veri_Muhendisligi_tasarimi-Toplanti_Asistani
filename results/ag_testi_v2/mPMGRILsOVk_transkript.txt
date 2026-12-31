@@ -1,0 +1,53 @@
+[00:00] Hello everyone. In this lesson, we're going to talk about the difference between Bluetooth and WiFi.
+[00:05] Now, both of these are radio frequency technologies that are used for wirelessly connecting electronic devices.
+[00:12] And certain devices will have both Bluetooth and WiFi functionality built into them.
+[00:18] Now, both of these do have certain things in common, but there are also some differences.
+[00:24] So, let's first talk about Bluetooth.
+[00:26] Now Bluetooth was created to get rid of the hassle of dealing with wires and cables.
+[00:31] Bluetooth is a low power wireless technology that uses a short range radio that provides a way to connect nearby devices to each other.
+[00:40] Bluetooth devices will have a computer chip inside of them that will broadcast a signal so that other Bluetooth devices can connect to them, which is known as pairing.
+[00:50] And when the devices are paired, they will then be able to exchange information between them.
+[00:56] Now the most common use for Bluetooth is for wireless audio streaming, such as pairing your cell phone to wireless earbuds or an external speaker.
+[01:06] It can also be used for pairing headphones to a TV or pairing a wireless keyboard and mouse to a tablet or computer.
+[01:15] But one of the most common uses is pairing your cell phone to your car's audio system, which enables hands-free use when you're on the phone while driving.
+[01:25] And the range of Bluetooth is approximately 30 feet or 10 meters.
+[01:34] Now let's talk about Wi-Fi.
+[01:36] Now Wi-Fi is a wireless technology that uses radio waves that allows devices such as desktop
+[01:42] computers, laptops, tablets, and cell phones to be able to connect wirelessly to the internet.
+[01:49] And the most common way that Wi-Fi devices access the internet is by connecting to a Wi-Fi
+[01:54] router.
+[01:55] WiFi routers will have a connection to an internet service provider that will broadcast
+[02:00] a WiFi signal so that nearby devices can connect to the signal and grant them internet
+[02:06] access.
+[02:07] And in addition to internet access, these devices can be configured to exchange information between
+[02:13] them by creating a network.
+[02:16] And depending upon the surrounding environment, WiFi has a range anywhere from 100 to 300 feet.
+[02:25] So what are the differences between Bluetooth and WiFi?
+[02:28] Well the main difference is that Bluetooth is for connecting devices to each other to
+[02:33] exchange data.
+[02:34] And WiFi is used to connect devices to the internet.
+[02:38] And another difference is range and speed.
+[02:41] Bluetooth has a slower transfer rate and a shorter range.
+[02:45] And the main reason for this is power.
+[02:48] Bluetooth uses less power than WiFi.
+[02:50] So even though it sacrifices in range and speed, it also has an advantage with longer battery
+[02:56] life with less frequent charging which allows Bluetooth devices to be manufactured in a
+[03:02] smaller size that doesn't require large batteries.
+[03:06] But WiFi, on the other hand, is faster than Bluetooth and has an approximate 10 times
+[03:12] longer range.
+[03:14] Now both Bluetooth and WiFi operate at 2.4 GHz.
+[03:18] But the thing is, a lot of other devices also operate at 2.4 GHz, such as microwaves and cordless
+[03:25] phones.
+[03:26] And this could interfere with wireless signals.
+[03:28] But Bluetooth is less vulnerable to interference because it uses a technology called Frequency
+[03:34] Hopping Spread Spectrum, which uses a method of transmitting signals in a pattern that
+[03:39] only the transmitting and receiving devices know.
+[03:43] The signal hops between 79 different channels and changes channels 1600 times per second,
+[03:49] which makes Bluetooth highly resistant to interference when compared to WiFi.
+[03:55] And Bluetooth devices are also simpler to connect to because there's no password required.
+[04:01] So for example, let's say you wanted to pair Bluetooth earbuds to your cell phone.
+[04:05] So you would just power on the earbuds and then you would turn on Bluetooth on your cell
+[04:10] phone. Then
+[04:11] In your device settings on your phone, you just click on earbuds when they appear, and then you're connected.
+[04:18] So thank you everyone for watching this video on the difference between Bluetooth and WiFi.
+[04:24] Please subscribe and I will see you in the next video.

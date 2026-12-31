@@ -1,0 +1,41 @@
+{
+  "video_id": "3yZDDr0JKVc",
+  "title": "NAS vs SAN - Network Attached Storage vs Storage Area Network",
+  "language": "en",
+  "llm_sec": 26.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0162,
+    "kural": 0.0194,
+    "genel": 0.0146
+  },
+  "transcript_fixes": [
+    {
+      "satir": 31,
+      "eski": "sands",
+      "yeni": "SANs",
+      "gerekce": "Videoda bahsedilen kavram SAN (Storage Area Network) kısaltmasıdır; konuşma tanıma bunu çoğul kelime olan 'sands' olarak yanlış yazmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: And also, as you might have guessed, SANs are not cheap. They come at a very high cost, which is why they are mainly used by large companies and large organizations.",
+      "akustik": -3.06
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 944,
+    "compression_ratio": 1.5375,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 3,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 21,
+    "grounding_rate": 0.8095,
+    "summary_rouge_l": 0.0247,
+    "summary_rouge_l_precision": 0.2353,
+    "is_cross_lingual": true
+  }
+}

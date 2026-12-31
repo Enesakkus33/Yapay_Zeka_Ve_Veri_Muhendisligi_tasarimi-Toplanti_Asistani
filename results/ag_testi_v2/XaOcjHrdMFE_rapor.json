@@ -1,0 +1,59 @@
+{
+  "video_id": "XaOcjHrdMFE",
+  "title": "Mesh Wifi Explained - Which is the best? - Google Wifi",
+  "language": "en",
+  "llm_sec": 73.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.084,
+    "kural": 0.084,
+    "genel": 0.0852
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 3,
+      "eski": "",
+      "yeni": "The",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: or no signal up here in the bedroom. Because the further you get from the Wifi router, the weaker the"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 7,
+      "eski": "",
+      "yeni": "depending on the Wi -Fi network. Explained",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: have to connect to the Wifi Router or the Wifi Extenders Network depending on where you are in the home. So if"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 21,
+      "eski": "",
+      "yeni": "Connections",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: you would place the other Wi-Fi points in different locations all throughout your home. Then once this is done the"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 778,
+    "compression_ratio": 1.021,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 9,
+    "grounding_rate": 1.0,
+    "summary_rouge_l": 0.0273,
+    "summary_rouge_l_precision": 0.2558,
+    "is_cross_lingual": true
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "ogeler": [
+  {
+   "zaman": "01:04",
+   "tur": "sonuc",
+   "icerik": "25 Mbps ve 400 Mbps"
+  },
+  {
+   "zaman": "01:25",
+   "tur": "liste",
+   "icerik": "Modem / Wifi Router combo, Often referred to as a Gateway, Modem, Switch, Wifi Router"
+  },
+  {
+   "zaman": "04:15",
+   "tur": "liste",
+   "icerik": "ADSL - Asymmetric Digital Subscriber Line, Download speed is considerably faster than the upload speed, Typically used in homes and is the cheapest form of DSL."
+  },
+  {
+   "zaman": "04:49",
+   "tur": "liste",
+   "icerik": "SDSL - Symmetric Digital Subscriber Line, Download and upload speeds are the same, Typically used in businesses."
+  },
+  {
+   "zaman": "05:13",
+   "tur": "liste",
+   "icerik": "VDSL - Very High Bit Rate Digital Subscriber Line, Very fast form of DSL., But because is uses copper wire, it's only made for short distances., 3 times faster than ADSL."
+  }
+ ],
+ "meta": {
+  "slide_frames": 36,
+  "slide_items": 5,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

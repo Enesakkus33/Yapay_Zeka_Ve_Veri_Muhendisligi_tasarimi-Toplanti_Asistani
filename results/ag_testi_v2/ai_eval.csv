@@ -1,0 +1,21 @@
+﻿no,video_id,ai_not_puani_1_5,uydurma_0_1,yanlislar,eksikler
+1,rOLGvZagdC0,5,0,,
+2,FTUV0t6JaDA,4,0,'sınırlı miktardaki ... adresleri korumaktır' yazım bozukluğu,
+3,0tEjUR6tjBU,4,0,'169.254.0.1 ilk atama örneği olarak vurgulanmış' yorumu dayanaksız; 'bir IP adresi sahibi olması' yazım bozukluğu,
+4,cn8Zxh9bPio,4,1,Statik girdiye videoda söylenmeyen 'kalıcı' denmiş,
+5,cZ-7R8juECk,4,0,Bölüm başlığında bozuk karakter,
+6,jC6MJTh9fRE,5,0,,
+7,6_giEv20En0,5,0,,
+8,uwoD5YsGACg,4,0,"'Meknizması' listede düzelmiş, bölüm başlığında kalmış","SYN ACK yalnızca sözlükte var, el sıkışma adımlarında yok"
+9,4_zSIXb7tLQ,5,0,,
+10,NyZWSvSj8ek,5,0,,
+11,J_bf_KE5llQ,4,0,"'çakışmeyen' aynı satırda bir kez düzelmiş, bir kez kalmış","Çakışmayan kanalların numaraları (1, 6, 11) ekranda var, notta yok"
+12,gTrXgNtqyxA,4,0,'kablosiz',
+13,XaOcjHrdMFE,5,0,,
+14,mPMGRILsOVk,4,0,Çözücü 4. sınav sorusunu 'Cevap' satırına çevirip bozmuş,
+15,ktxC3vDukbc,4,0,'Yıldız gemisi' şakası gerçek örnek gibi listelenmiş,
+16,ZwQREzriwpA,5,0,,
+17,5cPIukqXe5w,4,0,Başlıkta bozuk karakter; 'hack'çiler'; 'IP adresiniz orada durur' anlaşılmıyor,
+18,3yZDDr0JKVc,4,0,"Ekranda 'Fibre Channel', notta 'Fiber Channel'; 'performansa etkilerini' yazım bozukluğu",
+19,tZop-zjYkrU,4,0,Komutta yanlış adres: 'rainmaker.wonderground.com' (doğrusu wunderground),"Port sınama komutu (telnet 192.168.0.15 25) ekranda var, notta yok"
+20,1SpY1vwEIJI,5,0,,

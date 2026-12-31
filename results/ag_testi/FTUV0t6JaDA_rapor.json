@@ -1,0 +1,31 @@
+{
+  "video_id": "FTUV0t6JaDA",
+  "title": "NAT Explained - Network Address Translation",
+  "language": "en",
+  "llm_sec": 13.7,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0347,
+    "kural": 0.0399,
+    "genel": 0.0347
+  },
+  "transcript_fixes": [],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 887,
+    "compression_ratio": 1.5616,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 17,
+    "grounding_rate": 0.8824,
+    "summary_rouge_l": 0.0357,
+    "summary_rouge_l_precision": 0.2245,
+    "is_cross_lingual": true
+  }
+}

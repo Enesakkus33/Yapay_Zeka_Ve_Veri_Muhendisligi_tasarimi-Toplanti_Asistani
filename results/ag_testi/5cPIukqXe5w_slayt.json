@@ -1,0 +1,25 @@
+{
+ "ogeler": [
+  {
+   "zaman": "01:00",
+   "tur": "liste",
+   "icerik": "Proxy benefits: \n> Privacy - allows you to surf the internet anonymously."
+  },
+  {
+   "zaman": "02:42",
+   "tur": "tablo",
+   "icerik": "IP. ADDRESS | WEBSITE | TIME\n192.168.1.2 | www.example.com | 01.30\n192.168.1.3 | www.hotmail.com | 15.35\n192.168.1.4 | www.powercert.com | 7.55\n192.168.1.5 | www.youtube.com | 10.01\n192.168.1.6 | www.microsoft.com | 2.50\n192.168.1.7 | www.mlb.com | 1.44"
+  },
+  {
+   "zaman": "02:42",
+   "tur": "liste",
+   "icerik": "Proxy benefits: \n> Privacy - allows you to surf the internet anonymously.\n> Speed\n> Saves bandwidth\n> Activity logging"
+  }
+ ],
+ "meta": {
+  "slide_frames": 17,
+  "slide_items": 3,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 2
+ }
+}

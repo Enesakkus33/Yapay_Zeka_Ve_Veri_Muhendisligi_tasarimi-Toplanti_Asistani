@@ -1,0 +1,18 @@
+[00:00] NAT stands for Network Address Translation, and this is a service that is used in routers,
+[00:06] and its purpose is to translate a set of IP addresses to another set of IP addresses. And
+[00:13] the reason for having the NAT service is to help preserve the limited amount of IP version 4 public
+[00:22] IP addresses that we have available around the world. When the IP version 4 address was created,
+[00:29] Engineers didn't realize how big the internet would become. Because even though there were over 4 billion IPv4 addresses available, the engineers thought that that would be enough. But obviously they were wrong. So in order to prevent a shortage of public IPv4 addresses, engineers developed private IP addresses and network address translation.
+[00:56] Now there are two different types of IP version 4 addresses. There is public and there is private. Public IP addresses are publicly registered on the internet. You have to have a public IP address if you want to go on the internet. And there are approximately 4 billion public IP addresses available. So they are limited.
+[01:20] Now private IP addresses are different. Private IP addresses are not publicly registered. So you cannot directly access the internet with a private IP. Private IP addresses are only used internally, such as inside a home or business. They are not used out on the public internet. And your router is what assigns your internal devices a private IP.
+[01:48] So for example most homes and businesses are not going to have just one device that needs internet access. Chances are that they are going to have multiple devices that need access to the internet. So those devices need a public IP address if they want to access the internet.
+[02:08] Now you could contact your internet service provider and ask them for these additional public IP addresses for all of your devices, but that's going to be more expensive, unnecessary, and more importantly, it would also be a waste of public IP addresses.
+[02:26] And let's face it, if every device in the world had their own public IP address, we would have ran out of public IP addresses already.
+[02:35] So instead we can have our router assign the devices inside our home or business private IP addresses and when our devices need to access the internet their private IP address will be translated by NAT in the router to the one public IP address that we have been given.
+[02:57] So again, this is what NAT does. It translates a set of IP addresses to another set of IP addresses.
+[03:06] So not only does it translate private to public, but it also translates public to private.
+[03:13] Because if a computer out on the internet wants to communicate with a computer on this private network,
+[03:20] Then the public IP Address needs to be translated by NAT to the private IP Address for that computer.
+[03:28] Now in the future we won't need NAT or private IP Addresses. And this is because of the new generation
+[03:37] of an IP Address called IPv6. With IPv6, every single device in the world will have its own public IP address.
+[03:46] So there is no need for IP address translation. And this is because IP version 6 is able to produce over 340 undecillion IP addresses. So that's the number 340 with 36 digits after it. So with a number that huge we will never run out of IP addresses.

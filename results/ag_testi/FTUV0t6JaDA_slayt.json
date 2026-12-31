@@ -1,0 +1,55 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:09",
+   "tur": "liste",
+   "icerik": "NAT is used in routers. NAT translates a set of IP addresses to another set of IP addresses."
+  },
+  {
+   "zaman": "00:36",
+   "tur": "liste",
+   "icerik": "IPv4 address 67.123.45.67 There are 4,294,967,296 public IPv4 addresses available."
+  },
+  {
+   "zaman": "01:12",
+   "tur": "liste",
+   "icerik": "Two different types of IPv4 addresses. Public 66.94.234.13 Publicly registered on the internet. Must have a public IP to access the internet. Private 10.0.0.1"
+  },
+  {
+   "zaman": "01:42",
+   "tur": "liste",
+   "icerik": "Two different types of IPv4 addresses. Public 66.94.234.13 Private 10.0.0.1 Not publicly registered. Cannot directly access the internet with a private IP. Only used internally."
+  },
+  {
+   "zaman": "02:21",
+   "tur": "liste",
+   "icerik": "More expensive Unnecessary Waste of public IP addresses"
+  },
+  {
+   "zaman": "02:48",
+   "tur": "liste",
+   "icerik": "Our router can assign our devices private IP addresses."
+  },
+  {
+   "zaman": "03:21",
+   "tur": "liste",
+   "icerik": "NAT translates: Private to public Public to private"
+  },
+  {
+   "zaman": "03:57",
+   "tur": "liste",
+   "icerik": "In the future, we won't need NAT or private IP addresses. New generation of IP address, called IPv6 76DC:4F59:34CF:71CD:9DC6:89CD:45D6:67A2 Every device will have its own public IP address. Capable of producing over 340 undecillion IP addresses."
+  },
+  {
+   "zaman": "04:03",
+   "tur": "liste",
+   "icerik": "In the future, we won't need NAT or private IP addresses. New generation of IP address, called IPv6 76DC:4F59:34CF:71CD:9DC6:89CD:45D6:67A2 Every device will have its own public IP address. Capable of producing over 340 undecillion IP addresses. 340,282,366,920,938,463,463,374,607,431,768,211,456"
+  }
+ ],
+ "meta": {
+  "slide_frames": 14,
+  "slide_items": 9,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

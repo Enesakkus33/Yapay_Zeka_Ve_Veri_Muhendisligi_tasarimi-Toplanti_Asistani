@@ -1,0 +1,45 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:32",
+   "tur": "liste",
+   "icerik": "A modem is what brings the internet into your home or business."
+  },
+  {
+   "zaman": "00:59",
+   "tur": "liste",
+   "icerik": "A computer only reads digital signals. The internet only reads analog signals."
+  },
+  {
+   "zaman": "01:17",
+   "tur": "liste",
+   "icerik": "Modem demodulates incoming analog signals into a digital signal. Modem modulates outgoing digital signals into an analog signal."
+  },
+  {
+   "zaman": "01:59",
+   "tur": "liste",
+   "icerik": "Business router. Small office / home office router."
+  },
+  {
+   "zaman": "02:27",
+   "tur": "liste",
+   "icerik": "A router is what routes or passes your internet connection to all of your devices."
+  },
+  {
+   "zaman": "04:13",
+   "tur": "liste",
+   "icerik": "A modem / router device would have a modem with a built-in wireless router, in one device."
+  },
+  {
+   "zaman": "05:42",
+   "tur": "liste",
+   "icerik": "Most routers will have a built-in switch inside of them."
+  }
+ ],
+ "meta": {
+  "slide_frames": 29,
+  "slide_items": 7,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

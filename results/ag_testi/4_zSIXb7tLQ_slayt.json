@@ -1,0 +1,80 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:09",
+   "tur": "liste",
+   "icerik": "Network types depend on how large they are and how much of an area they cover geographically."
+  },
+  {
+   "zaman": "00:15",
+   "tur": "liste",
+   "icerik": "Most people who have a basic knowledge of networking are familiar with the terms LAN and WAN."
+  },
+  {
+   "zaman": "00:51",
+   "tur": "liste",
+   "icerik": "Network that is used on a personal level. PANs use wireless technologies such as: Bluetooth, Infrared"
+  },
+  {
+   "zaman": "01:06",
+   "tur": "liste",
+   "icerik": "Network that is used on a personal level. PANs use wireless technologies such as: Bluetooth, Infrared, NFC. Can also connect by using a USB cable."
+  },
+  {
+   "zaman": "01:21",
+   "tur": "liste",
+   "icerik": "A group of devices (computers, servers, switches, & printers) that are located in the same building."
+  },
+  {
+   "zaman": "01:36",
+   "tur": "liste",
+   "icerik": "A group of devices (computers, servers, switches, & printers) that are located in the same building. In close proximity to each other. The most common type of LAN is an Ethernet LAN."
+  },
+  {
+   "zaman": "01:51",
+   "tur": "liste",
+   "icerik": "Uses wireless communication instead of wired communication."
+  },
+  {
+   "zaman": "02:21",
+   "tur": "liste",
+   "icerik": "Uses wireless communication instead of wired communication. A WLAN is a LAN but without using cables."
+  },
+  {
+   "zaman": "02:33",
+   "tur": "liste",
+   "icerik": "A network that joins 2 or more LANs together within a limited area."
+  },
+  {
+   "zaman": "03:27",
+   "tur": "liste",
+   "icerik": "Larger than a CAN. Spans over several buildings in a city or town."
+  },
+  {
+   "zaman": "03:39",
+   "tur": "liste",
+   "icerik": "A special high-speed network that stores and provides access to large amounts of data."
+  },
+  {
+   "zaman": "03:57",
+   "tur": "liste",
+   "icerik": "Disk arrays, Servers, Switches. A special high-speed network that stores and provides access to large amounts of data."
+  },
+  {
+   "zaman": "04:27",
+   "tur": "liste",
+   "icerik": "Largest type of network. Spans over a large geographical area."
+  },
+  {
+   "zaman": "04:42",
+   "tur": "liste",
+   "icerik": "Largest type of network. Spans over a large geographical area. The internet is an example of a WAN."
+  }
+ ],
+ "meta": {
+  "slide_frames": 18,
+  "slide_items": 14,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

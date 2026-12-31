@@ -1,0 +1,80 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:19",
+   "tur": "liste",
+   "icerik": "TCP TRANSMISSION CONTROL PROTOCOL - The communication between two computers needs to be \"good\" and reliable, to guarantee that the data is received correctly."
+  },
+  {
+   "zaman": "01:20",
+   "tur": "sonuc",
+   "icerik": "Error File Incomplete"
+  },
+  {
+   "zaman": "02:06",
+   "tur": "sema",
+   "icerik": "1. SYN, 2. SYN ACK, 3. ACK RECEIVED, Connection oriented protocol."
+  },
+  {
+   "zaman": "02:26",
+   "tur": "liste",
+   "icerik": "Let me know if you are missing any data that I send."
+  },
+  {
+   "zaman": "02:37",
+   "tur": "liste",
+   "icerik": "Remember, we are TCP, we guarantee all data is received."
+  },
+  {
+   "zaman": "03:06",
+   "tur": "sema",
+   "icerik": "UDP USER DATAGRAM PROTOCOL, Are you getting all my data?, Connectionless oriented protocol."
+  },
+  {
+   "zaman": "03:12",
+   "tur": "liste",
+   "icerik": "NO, but this is fun. Please send more."
+  },
+  {
+   "zaman": "03:34",
+   "tur": "liste",
+   "icerik": "AHH!!!"
+  },
+  {
+   "zaman": "03:46",
+   "tur": "liste",
+   "icerik": "You can stop now."
+  },
+  {
+   "zaman": "03:53",
+   "tur": "liste",
+   "icerik": "Why?"
+  },
+  {
+   "zaman": "03:57",
+   "tur": "liste",
+   "icerik": "Video is over, please stop."
+  },
+  {
+   "zaman": "04:01",
+   "tur": "liste",
+   "icerik": "No, this is fun."
+  },
+  {
+   "zaman": "04:06",
+   "tur": "liste",
+   "icerik": "STOP!"
+  },
+  {
+   "zaman": "04:11",
+   "tur": "liste",
+   "icerik": "NO!"
+  }
+ ],
+ "meta": {
+  "slide_frames": 28,
+  "slide_items": 14,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

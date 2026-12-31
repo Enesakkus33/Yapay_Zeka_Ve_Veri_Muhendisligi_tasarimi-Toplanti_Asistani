@@ -1,0 +1,35 @@
+[00:00] What is a Proxy Server? So that is the topic of this video. Now a Proxy Server is a
+[00:06] server that retrieves data out on the internet such as a web page on behalf of
+[00:12] a user. So for example normally when a computer wants to view a web page out on
+[00:17] the internet you would just open up a web browser and then type in the address
+[00:22] and retrieve that web page from its web server. Now when you go through a proxy server,
+[00:28] The Proxy Server will act like a middleman and will retrieve that webpage for you.
+[00:34] So now when you want to go to a website, the Proxy Server receives the request from your
+[00:39] computer and the Proxy Server will directly retrieve the webpage on your behalf and then
+[00:45] send it to your computer.
+[00:49] So the question is why would you want to use a Proxy Server?
+[00:53] Well a proxy has several benefits, and one benefit is privacy. Because it allows you to surf the internet anonymously, because it hides your IP address, because without using a proxy and when you visit a website your public IP address is visible. So certain people can know which websites you're visiting, but when you use a proxy your IP address becomes invisible, because as the proxy server is retrieving the
+[01:23] As the proxy server is retrieving the web page for you, only the IP address of the proxy server can be seen viewing the web page.
+[01:30] So your IP address stops here and then the proxy IP does the rest of the work.
+[01:37] And another benefit of using a proxy server is speed.
+[01:41] So for example, if a company uses a proxy server and whenever a user wants to retrieve a web page,
+[01:48] The Proxy Server will retrieve the web page from the internet on behalf of the user and then it'll store that web page into a centralized cache database.
+[01:58] So if another user on a different computer goes to a web page that has been stored in the proxy database,
+[02:05] the proxy server doesn't have to go out on the internet to retrieve the web page.
+[02:10] It can simply retrieve it from its database and then send it to the user.
+[02:15] So this makes web page retrieval much faster. And another benefit of this is
+[02:21] that it saves bandwidth because a proxy server reduces the need to go out on
+[02:26] the internet to retrieve data because it already has that data stored in its
+[02:31] database. And another benefit of a proxy is activity logging. Now a lot of
+[02:38] companies will use a proxy to keep track of what websites their employees are looking at.
+[02:43] So when a company's employees are surfing the internet, the proxy will keep a record of what websites they're visiting and how long they were on those websites.
+[02:53] And in addition, a company can also configure the proxy to block certain websites to keep their employees from visiting them.
+[03:02] Now there's one notable thing that a proxy server can't do, and that is encrypt data as you surf the internet.
+[03:09] And when data is not encrypted, the data can be intercepted by hackers, ISPs, or governments with the proper equipment.
+[03:18] So this is where a VPN comes in.
+[03:21] A VPN, or Virtual Private Network, not only hides your IP address, but it also encrypts the data that's being transferred between your computer and the internet.
+[03:33] So any activity that you do on the internet, such as viewing web pages or transferring files,
+[03:39] the data is encrypted and kept private when using a VPN and no logging is involved. A VPN provides a
+[03:48] dedicated secure tunnel between two points over the internet. If you're interested in getting a VPN,
+[03:57] I personally use NordVPN. And if you go to NordVPN.com slash PowerCert and use the code PowerCert or just click the link below, you'll get 75% off a three-year plan with an extra month for free. NordVPN has over 5,000 servers in 62 countries and they use military-grade encryption with a strict no-logs policy. And they also offer a risk-free 30-day money-back guarantee.
+[04:27] So just click the link below. Thank you all for watching and I'll see you in the next video

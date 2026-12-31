@@ -1,0 +1,50 @@
+{
+  "video_id": "gTrXgNtqyxA",
+  "title": "Tri-Band WiFi Router Explained.",
+  "language": "en",
+  "llm_sec": 26.2,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0731,
+    "kural": 0.0756,
+    "genel": 0.0719
+  },
+  "transcript_fixes": [
+    {
+      "satir": 18,
+      "eski": "The problem of overcrowding and interference. But now they have tri-band routers.",
+      "yeni": "router.",
+      "gerekce": "Konuşmacı cümleyi yarıda kesip freway örneğine geçiyor; 'Which would help further' eksik kalmış ancak konuşma tanıma çıktısı olarak videodaki sesle birebir uyuşuyor, ek bir kelime duyulmuyor.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: sese uymuyor",
+      "akustik": -17.45
+    },
+    {
+      "satir": 47,
+      "eski": "This video",
+      "yeni": "Video",
+      "gerekce": "Konuşmacı 'description below of this' derken sözü tekrarlamış ve 'This' sözcüğünü fazladan söylemiştir, video açıklaması ve 46. satır bağlamına göre 'This' kelimesi metinden çıkarılmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: This video of one that I recommend, and thank you for watching.",
+      "akustik": -2.63
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 895,
+    "compression_ratio": 1.1329,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 6,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 23,
+    "grounding_rate": 0.7826,
+    "summary_rouge_l": 0.0239,
+    "summary_rouge_l_precision": 0.2174,
+    "is_cross_lingual": true
+  }
+}

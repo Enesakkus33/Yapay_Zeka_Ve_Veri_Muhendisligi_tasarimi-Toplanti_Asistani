@@ -1,0 +1,30 @@
+{
+ "ogeler": [
+  {
+   "zaman": "01:00",
+   "tur": "liste",
+   "icerik": "Proxy benefits: Privacy - allows you to surf the internet anonymously."
+  },
+  {
+   "zaman": "01:43",
+   "tur": "liste",
+   "icerik": "Proxy benefits: Privacy - allows you to surf the internet anonymously., Speed"
+  },
+  {
+   "zaman": "02:40",
+   "tur": "liste",
+   "icerik": "Proxy benefits: Privacy - allows you to surf the internet anonymously., Speed, Saves bandwidth, Activity logging"
+  },
+  {
+   "zaman": "02:42",
+   "tur": "tablo",
+   "icerik": "IP. ADDRESS: 192.168.1.2, WEBSITE: www.example.com, TIME: 01.30 | IP. ADDRESS: 192.168.1.3, WEBSITE: www.hotmail.com, TIME: 15.35 | IP. ADDRESS: 192.168.1.4, WEBSITE: www.powercert.com, TIME: 7.55 | IP. ADDRESS: 192.168.1.5, WEBSITE: www.youtube.com, TIME: 10.01 | IP. ADDRESS: 192.168.1.6, WEBSITE: www.microsoft.com, TIME: 2.50 | IP. ADDRESS: 192.168.1.7, WEBSITE: www.mlb.com, TIME: 1.44"
+  }
+ ],
+ "meta": {
+  "slide_frames": 32,
+  "slide_items": 4,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

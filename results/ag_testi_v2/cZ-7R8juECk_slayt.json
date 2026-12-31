@@ -1,0 +1,40 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:03",
+   "tur": "sema",
+   "icerik": "Bilgisayar ile Router arasındaki bağlantı şeması."
+  },
+  {
+   "zaman": "00:23",
+   "tur": "liste",
+   "icerik": "ADDRESS RESOLUTION PROTOCOL, ARP is used to resolve IP addresses to MAC addresses."
+  },
+  {
+   "zaman": "00:29",
+   "tur": "sema",
+   "icerik": "NETWORK INTERFACE CARD ve MAC address 00-04-5A-63-A1-66 fiziksel adresi gösteren şema."
+  },
+  {
+   "zaman": "01:08",
+   "tur": "sema",
+   "icerik": "Bilgisayardan 'Who is 192.168.0.1?' sorusu ve Router'dan 'I am 192.168.0.1 Here is my MAC address. 00-04-5A-63-A1-66' yanıtı."
+  },
+  {
+   "zaman": "01:27",
+   "tur": "sema",
+   "icerik": "ARP CACHE tablosunda IP 192.168.0.1 ve MAC 00-04-5A-63-A1-66 eşleşmesi."
+  },
+  {
+   "zaman": "02:28",
+   "tur": "liste",
+   "icerik": "Spoofing is when a device impersonates another device in order to intercept and steal data."
+  }
+ ],
+ "meta": {
+  "slide_frames": 19,
+  "slide_items": 6,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

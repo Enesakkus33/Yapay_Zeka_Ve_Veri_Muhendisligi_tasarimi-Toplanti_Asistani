@@ -1,0 +1,17 @@
+﻿no,tur,degisiklik,sinif,aciklama
+5,transkript,computer's > (silindi),dogru,
+7,transkript,from > for,zararli,"Altyazı ve ham Whisper ""from"" diyor"
+9,transkript,lands > LANs,dogru,
+9,transkript,it can. > a CAN.,dogru,
+10,transkript,(eksik) > each other.,dogru,
+12,transkript,This video > Video,dogru,Yinelenen sözcük silindi
+17,transkript,If you have a web page > As the proxy server is retrieving the webpage,etkisiz,Yanlış söz gitti ama önceki satırın yinelemesi geldi
+18,transkript,sands > SANs,dogru,
+19,transkript,towel dot blink and lights dot nl > towel.blinkenlights.nl,dogru,
+19,transkript,telnetrainmaker.wonderground.com > telnet rainmaker.wunderground.com,dogru,
+1,not,işte ailenizin veya evdeki > işte evdeki,dogru,Satırın madde işareti düştü
+5,not,çözüverdiği > çözdüğü,dogru,
+8,not,Mekzaniması > Mekanizması,dogru,
+13,not,usta hat > hat,dogru,
+15,not,mısındır > mıdır,dogru,
+17,not,halihçidir > halihazırda,dogru,

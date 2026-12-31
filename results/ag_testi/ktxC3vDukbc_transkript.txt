@@ -1,0 +1,46 @@
+[00:00] What is a Hotspot? So that is the topic of this video. Now a Hotspot is an
+[00:05] actual location where people can go to access the internet wirelessly with
+[00:11] their mobile device, such as a laptop, tablet, or a smartphone. And a Hotspot
+[00:16] could be either public or private. A public Hotspot location will be things
+[00:21] like a coffee shop. Now coffee shops are very common in having a Hotspot so that
+[00:27] That their customers can have internet access using their wireless device.
+[00:32] And other common public hotspots would be things like hotels, airports, and even on airplanes,
+[00:40] or maybe even on a starship.
+[00:44] But anyway, hotspots are created with a Wi-Fi router or a wireless access point that's connected
+[00:50] to an internet service provider.
+[00:53] And these routers and access points will broadcast a Wi-Fi signal so that people nearby
+[00:58] can connect and access the internet. And you would connect to these hotspots just like you would with any other Wi-Fi network. You would select the network ID or SSID and type in the password if it has one. Now some public hotspots are open with no password and some are secured with a password. So if the hotspot requires a password you need to find out what it is. And also not all public hotspots are free. There are some
+[01:28] Some that you have to pay for.
+[01:30] So these were examples of public hotspots.
+[01:33] Now an example of a private hotspot would be something like your home.
+[01:38] Now most people who have an internet connection in their home would have a Wi-Fi router that
+[01:42] would broadcast a wireless signal so that anyone inside their home, such as family and
+[01:48] friends, would be able to access the internet.
+[01:51] And another example of a private hotspot would be tethering, which is created by your smartphone.
+[01:58] Now a lot of times there might be a situation where you're away from your home and you need your laptop or your tablet to be able to access the internet.
+[02:07] And if you're not near a public hotspot, then you can use the convenience of your smartphone to create a hotspot.
+[02:15] Smartphones get their internet access by using cellular networks and you can transform your smartphone into a wireless access point
+[02:24] So it can share its internet connection with your other devices.
+[02:28] Now most smartphones would have the option of creating a hotspot at the touch of a button.
+[02:34] And once the hotspot is turned on, your phone will broadcast a Wi-Fi signal, just like a Wi-Fi router or an access point,
+[02:42] so that nearby devices can connect to its signal and access the internet from the smartphone's cellular network.
+[02:50] And another method of connecting to the internet is by using a mobile hotspot. A mobile hotspot is a portable device that uses cellular networks to connect wireless devices to the internet. So if there are wireless devices within 30 feet of a mobile hotspot, they can join it and have internet access. Now mobile hotspots come in two different forms. They will either be a freestanding device like you see here, or as I discussed previously, they can
+[03:20] It can also come as a feature built into your smartphone and mobile hotspots are available through cell phone carriers such as Verizon, AT&T, T-Mobile and Sprint.
+[03:31] So now going back to public hotspots, now there are some security concerns when you're dealing with public hotspots because they are in fact public.
+[03:41] Which means that just about anyone can connect to them and so you're going to be sharing that connection with other people.
+[03:48] Which could include hackers. So if you're going to connect to a public hotspot, you should take certain precautions.
+[03:56] So for example, if you have any folders that are shared,
+[03:59] you should turn off folder sharing or at least password protect your shared folders.
+[04:04] Another good thing to do is to install an antivirus program and if you have a firewall,
+[04:10] make sure the firewall is turned on. And it's also a good idea to install a VPN on your device.
+[04:16] A VPN will prevent hackers from stealing your data because it encrypts the data that's being transferred from your device and the internet.
+[04:25] So any activity that you do when you're connected to a public hotspot, such as visiting web pages or transferring files,
+[04:33] the data is encrypted and kept private when using a VPN.
+[04:38] So guys, just remember that a hotspot is an actual physical location. A hotspot is not hardware.
+[04:45] A hotspot is not a router, or an access point, or your mobile phone, or even a mobile hotspot,
+[04:52] or even a coffee pot that catches on fire for no apparent reason.
+[04:56] A hotspot is a location where you can go with your wireless device to access the internet.
+[05:03] And also if you're interested in getting a VPN, I'll put a link in the description below
+[05:08] of this video with a special discount.
+[05:10] So thank you everyone for watching.
+[05:12] Subscribe and also follow me on Twitter at PowerCert. Thank you.

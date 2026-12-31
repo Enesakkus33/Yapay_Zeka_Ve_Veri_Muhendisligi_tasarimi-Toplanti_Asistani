@@ -1,0 +1,52 @@
+{
+  "video_id": "4_zSIXb7tLQ",
+  "title": "Network Types:  LAN, WAN, PAN, CAN, MAN, SAN, WLAN",
+  "language": "en",
+  "llm_sec": 66.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0075,
+    "kural": 0.0075,
+    "genel": 0.0045
+  },
+  "transcript_fixes": [
+    {
+      "asama": "tanima",
+      "satir": 17,
+      "eski": "lands",
+      "yeni": "LANs",
+      "gerekce": "Ekran içeriğinde ve bağlamda 'CAN' (Campus Area Network) iki veya daha fazla LAN'ı birleştiren bir ağ olarak tanımlandığından, otomatik tanıma hatası olan 'lands' sözcüğü 'LANs' olarak düzeltilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: is a network that joins two or more LANs together within a limited area. So for example a CAN could be",
+      "akustik": -0.55
+    },
+    {
+      "asama": "tanima",
+      "satir": 22,
+      "eski": "it can.",
+      "yeni": "a CAN.",
+      "gerekce": "Önceki cümlelerde MAN'ın CAN'dan daha büyük bir ağ olduğu anlatıldığı için, konuşma tanıma hatası olan 'than it can' ifadesi 'than a CAN' olarak düzeltilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: Network. Now this is a larger network than a CAN. It's a network that spans over several",
+      "akustik": -2.16
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 834,
+    "compression_ratio": 1.2448,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 7,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 35,
+    "grounding_rate": 0.9429,
+    "summary_rouge_l": 0.0304,
+    "summary_rouge_l_precision": 0.2075,
+    "is_cross_lingual": true
+  }
+}

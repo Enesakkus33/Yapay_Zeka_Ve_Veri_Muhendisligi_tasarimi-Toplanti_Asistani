@@ -1,0 +1,69 @@
+{
+  "video_id": "ktxC3vDukbc",
+  "title": "What is a Hotspot?",
+  "language": "en",
+  "llm_sec": 73.7,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0214,
+    "kural": 0.0297,
+    "genel": 0.0202
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 12,
+      "eski": "",
+      "yeni": "Let's",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: like you would with any other Wi-Fi network. You would select the network ID or SSID and type in the"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 36,
+      "eski": "",
+      "yeni": "It's",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: from stealing your data because it encrypts the data that's being transferred from your device and the internet. So any"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 45,
+      "eski": "",
+      "yeni": "Please",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: with a special discount. So thank you everyone for watching. Subscribe and also follow me on Twitter at PowerCert. Thank"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "dil",
+      "satir": 17,
+      "eski": "Bağlantı süreci diğer herhangi bir Wi-Fi ağında olduğu gibidir: AĞ kimliği olan **SSID (Service Set Identifier)** seçilir ve varsa şifre girilir. Bazı genel hotspot'lar şifresiz ve açık durumdayken, bazıları şifre korumalıdır. Ayrıca her halka açık hotspot ücretsiz değildir; bazıları için ücret ödenmesi gerekebilir.",
+      "yeni": "Bağlantı süreci diğer herhangi bir Wi-Fi ağında olduğu gibidir: ağ kimliği olan **SSID (Service Set Identifier)** seçilir ve varsa şifre girilir. Bazı genel hotspot'lar şifresiz ve açık durumdayken, bazıları şifre korumalıdır. Ayrıca her halka açık hotspot ücretsiz değildir; bazıları için ücret ödenmesi gerekebilir.",
+      "gerekce": "Türkçe imla kurallarına göre 'AĞ' kelimesi başlık veya özel durumlar dışında büyük harfle yazılmaz, küçük harfle 'ağ' olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "AĞ kelimesinin küçük harfle ağ olarak düzeltilmesi yazım kuralına uygundur ve metnin geri kalanıyla tutarlıdır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 875,
+    "compression_ratio": 1.0306,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 6,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 18,
+    "grounding_rate": 0.9444,
+    "summary_rouge_l": 0.0133,
+    "summary_rouge_l_precision": 0.1091,
+    "is_cross_lingual": true
+  }
+}

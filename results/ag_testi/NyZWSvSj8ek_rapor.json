@@ -1,0 +1,68 @@
+{
+  "video_id": "NyZWSvSj8ek",
+  "title": "LAN, WAN, SUBNET - EXPLAINED",
+  "language": "en",
+  "llm_sec": 40.6,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0196,
+    "kural": 0.0209,
+    "genel": 0.017
+  },
+  "transcript_fixes": [
+    {
+      "satir": 5,
+      "eski": "",
+      "yeni": "each other.",
+      "gerekce": "Konuşmacı 'with each other' demektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: or an organization. So right now the computers in this network can only talk and exchange data with",
+      "akustik": -0.03
+    },
+    {
+      "satir": 23,
+      "eski": "",
+      "yeni": "business creates subnets is for manageability and security.",
+      "gerekce": "Konuşmacı 'So as I stated before, the reason why an organization or business creates subnets is for manageability and security.' cümlesine başlamaktadır.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: sese uymuyor",
+      "akustik": -54.9
+    },
+    {
+      "satir": 25,
+      "eski": "network by controlling broadcast traffic. When a computer wants",
+      "yeni": "And another reason for creating subnets is",
+      "gerekce": "Konuşmacı cümlenin başında 'Another reason...' değil, 'And another reason...' demektedir, ayrıca konuşmanın devamında ekrana göre 'Improve performance' konusuna geçmektedir.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: sese uymuyor",
+      "akustik": -41.47
+    },
+    {
+      "satir": 25,
+      "eski": "communicate with other",
+      "yeni": "improve performance of the",
+      "gerekce": "Konuşmacı cümlenin başında 'Another reason...' değil, 'And another reason...' demektedir, ayrıca konuşmanın devamında ekrana göre 'Improve performance' konusuna geçmektedir.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: sese uymuyor",
+      "akustik": -27.14
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 869,
+    "compression_ratio": 1.1464,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 6,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 23,
+    "grounding_rate": 0.913,
+    "summary_rouge_l": 0.0272,
+    "summary_rouge_l_precision": 0.2157,
+    "is_cross_lingual": true
+  }
+}

@@ -1,0 +1,30 @@
+[00:00] Hello everyone. In this video we're going to talk about the different network types. And these network types depend on how large they are and how much of an area they cover geographically.
+[00:12] Now most people who have a basic knowledge of networking are familiar with terms such as LAN and WAN.
+[00:19] But in addition to those, there are a few more network types that a lot of people are not familiar with. So that's what we're going to talk about in this video.
+[00:29] So let's first talk about a PAN. PAN stands for Personal Area Network. Now this is a type of network that is used on a personal level. It's a small network that is used for connecting devices such as smartphones, tablets, and laptops, and they connect to each other by using wireless technologies such as Bluetooth, infrared, and near-field communication or NFC.
+[00:55] But they can also connect by using a wired connection, such as a USB cable.
+[01:01] PANs are generally used for transferring small files, such as music, photos, calendar appointments, and so on.
+[01:09] And the next type of network is a LAN. Now LAN stands for Local Area Network.
+[01:17] A local area network is a group of devices, such as computers, servers, switches, and printers,
+[01:24] which are located in the same building, such as in an office or in a home. In other words, in close proximity to each other.
+[01:33] The most common type of LAN is an Ethernet LAN, where two or more computers are connected to Ethernet cables using a switch.
+[01:43] Now a WLAN or wireless local area network is a local area network that uses wireless communication
+[01:51] communication instead of wired communication. A wireless LAN is defined as having at least two
+[01:57] devices that use wireless communication to form a local area network. A wireless LAN will typically
+[02:05] have a Wi-Fi router or a wireless access point for wireless devices such as laptops, tablets,
+[02:12] wireless desktops, and smartphones to communicate. So in simple terms a wireless LAN is a LAN but
+[02:20] without using cables. And the next network type is a CAN. Now CAN stands for Campus Area Network. A CAN
+[02:30] is a network that joins two or more LANs together within a limited area. So for example a CAN could be
+[02:38] a university that has multiple buildings in the same general area that are connected to each other
+[02:44] to form a larger network. So these buildings could be different departments on a university's property
+[02:51] with each building having their own LAN in their department. And then the buildings are connected
+[02:57] to form a campus area network. And the next network type is a MAN. MAN stands for Metropolitan Area
+[03:08] Network. Now this is a larger network than a CAN. It's a network that spans over several
+[03:14] buildings in a city or town. MANs are typically connected using a high-speed
+[03:20] connection such as fiber optic cable. It's a high-speed network that gives the
+[03:25] ability for sharing data and resources within a city. And the next one is a SAN
+[03:32] or storage area network. Now a SAN is a special high-speed network that stores
+[03:39] It stores and provides access to large amounts of data. Basically what a SAN is, is that it's a dedicated network that's used for data storage. This network consists of multiple disk arrays, switches, and servers. One of the main reasons for using a SAN is because SANs are not affected by network traffic such as bottlenecks that can happen in a local area network. And that's because SANs aren't really a part of a local area network.
+[04:09] it's partitioned off. It's a network all by itself. And then finally there's the Wide Area Network or WAN.
+[04:18] A WAN is the largest type of network. A WAN includes multiple LANs, CANs, and MANs. It's a network that spans over a large geographical area such as a country, continent, or even the entire globe.
+[04:34] A good example of a wide area network is the internet.

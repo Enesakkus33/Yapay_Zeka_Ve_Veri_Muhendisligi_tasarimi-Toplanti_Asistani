@@ -1,0 +1,51 @@
+{
+  "video_id": "mPMGRILsOVk",
+  "title": "Bluetooth vs WiFi - What's the difference?",
+  "language": "en",
+  "llm_sec": 84.7,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0328,
+    "kural": 0.0343,
+    "genel": 0.0313
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 50,
+      "eski": "",
+      "yeni": "Then",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: then you would turn on Bluetooth on your cell phone. In your device settings on your phone, you just click"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "icerik",
+      "satir": 79,
+      "eski": "4. **Soru:** Wi-Fi'ın menzili Bluetooth'a göre yaklaşık olarak kat kadardır ve metrik olarak aralık nedir?",
+      "yeni": "   * **Cevap:** Wi-Fi'ın menzili Bluetooth'a göre yaklaşık olarak 10 kat daha uzun kadardır ve metrik olarak aralık nedir?",
+      "gerekce": "Metinde 'yaklaşık olarak kat kadardır' ifadesi eksik kalmış; videoda ve genel bağlamda Wi-Fi menzilinin Bluetooth'tan yaklaşık 10 kat daha uzun olduğu belirtilmektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "Metindeki 'kat kadardır' eksikliği videodaki 10 kat bilgisiyle doğru bir şekilde tamamlanmıştır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 1089,
+    "compression_ratio": 1.6038,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 23,
+    "grounding_rate": 0.6087,
+    "summary_rouge_l": 0.0083,
+    "summary_rouge_l_precision": 0.0698,
+    "is_cross_lingual": true
+  }
+}

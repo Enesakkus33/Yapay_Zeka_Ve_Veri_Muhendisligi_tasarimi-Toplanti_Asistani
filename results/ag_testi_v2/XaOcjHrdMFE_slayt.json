@@ -1,0 +1,45 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:12",
+   "tur": "liste",
+   "icerik": "A lot of us use wireless internet in our homes. We want the freedom of accessing the internet from anywhere in our home."
+  },
+  {
+   "zaman": "01:30",
+   "tur": "liste",
+   "icerik": "Wifi extenders create their own Wifi network. Wifi Extender"
+  },
+  {
+   "zaman": "02:35",
+   "tur": "liste",
+   "icerik": "A group of routers or Wifi points, that are placed in different locations inside a home. Provides a blanket of Wifi coverage all throughout the home."
+  },
+  {
+   "zaman": "03:04",
+   "tur": "liste",
+   "icerik": "The Wifi points communicate with each other wirelessly."
+  },
+  {
+   "zaman": "03:19",
+   "tur": "sonuc",
+   "icerik": "MODEM"
+  },
+  {
+   "zaman": "03:41",
+   "tur": "liste",
+   "icerik": "Creates one large Wifi network."
+  },
+  {
+   "zaman": "04:00",
+   "tur": "liste",
+   "icerik": "Creates one large Wifi network. A single SSID (network name)."
+  }
+ ],
+ "meta": {
+  "slide_frames": 29,
+  "slide_items": 7,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "video_id": "ZwQREzriwpA",
+  "title": "MAC Flooding Attack Explained",
+  "language": "en",
+  "llm_sec": 73.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0074,
+    "kural": 0.0148,
+    "genel": 0.0059
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 5,
+      "eski": "6-byte",
+      "yeni": "six byte",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: It's a 6-byte hexadecimal number that is burned"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 5,
+      "eski": "",
+      "yeni": "to",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: is burned into every network interface card by its"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 28,
+      "eski": "",
+      "yeni": "Join",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: can join the network and start sending a flood of data to"
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 856,
+    "compression_ratio": 1.2644,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 16,
+    "grounding_rate": 0.8125,
+    "summary_rouge_l": 0.0304,
+    "summary_rouge_l_precision": 0.234,
+    "is_cross_lingual": true
+  }
+}

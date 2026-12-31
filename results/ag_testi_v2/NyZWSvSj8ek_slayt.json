@@ -1,0 +1,65 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:22",
+   "tur": "liste",
+   "icerik": "A network is just computers connected to each other to exchange information."
+  },
+  {
+   "zaman": "00:44",
+   "tur": "sema",
+   "icerik": "LAN - Local Area Network"
+  },
+  {
+   "zaman": "01:10",
+   "tur": "sema",
+   "icerik": "Gateway (Modem/Router)"
+  },
+  {
+   "zaman": "01:24",
+   "tur": "sema",
+   "icerik": "WAN - Wide Area Network"
+  },
+  {
+   "zaman": "01:41",
+   "tur": "sema",
+   "icerik": "INTERNET"
+  },
+  {
+   "zaman": "01:53",
+   "tur": "sema",
+   "icerik": "SALES, SERVICE"
+  },
+  {
+   "zaman": "02:33",
+   "tur": "sema",
+   "icerik": "SUBNET (subnetwork), LAN (local area network)"
+  },
+  {
+   "zaman": "03:28",
+   "tur": "liste",
+   "icerik": "Reasons for creating subnets (subnetting), Manageability"
+  },
+  {
+   "zaman": "03:51",
+   "tur": "liste",
+   "icerik": "Reasons for creating subnets, Manageability, Security, Improve performance"
+  },
+  {
+   "zaman": "04:37",
+   "tur": "sema",
+   "icerik": "LAN, INTERNET, WAN"
+  },
+  {
+   "zaman": "04:50",
+   "tur": "sema",
+   "icerik": "LAN, SUBNET, INTERNET, WAN"
+  }
+ ],
+ "meta": {
+  "slide_frames": 31,
+  "slide_items": 11,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

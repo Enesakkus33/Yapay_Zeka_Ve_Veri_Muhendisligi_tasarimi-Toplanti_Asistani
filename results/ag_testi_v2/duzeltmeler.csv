@@ -1,0 +1,55 @@
+﻿no,tur,asama,satir,eski,yeni,sinif
+2,transkript,eksik_soz,17,,public IP address.,dogru
+3,not,dil,72,* **ipconfig:** Windows işletim sistemlerinde IP yapılandırma ayarlarını Görüntülemek için kullanılan komut satırı aracı.,* **ipconfig:** Windows işletim sistemlerinde IP yapılandırma ayarlarını görüntülemek için kullanılan komut satırı aracı.,dogru
+5,transkript,tanima,19,computer's,,dogru
+6,transkript,eksik_soz,5,,represent,dogru
+6,transkript,eksik_soz,6,,So,zararli
+6,transkript,eksik_soz,14,,specific,zararli
+6,transkript,eksik_soz,15,,a,zararli
+6,transkript,tanima,6,So,,dogru
+6,transkript,tanima,14,specific,,dogru
+6,transkript,tanima,15,a,,dogru
+6,not,icerik,27,"* Bir ağ yöneticisi olarak, muhasebe departmanının destek departmanından, desteğin sevkiyattan trafik görmemesi için bu yayın trafiğini ayırmak istendiğinde, bilgisayarları fiziksel olarak taşımak ve ek ağ donanımı/kablolama yapmak zahmetli ve gereksiz bir iştir.","* Bir ağ yöneticisi olarak, muhasebe departmanının destek departmanından, desteğin sevkiyattan trafik görmemesi için bu yayın trafiğini ayırmak istediğinizde, bilgisayarları fiziksel olarak taşımak ve ek ağ donanımı/kablolama yapmak zahmetli ve gereksiz bir iştir.",dogru
+6,not,icerik,59,   * **Cevap:** Switch üzerindeki belirli portlar dezavantaj yaratmadan özel olarak belirlenir ve bu portlar belirli bir VLAN'a atanarak yapılır.,   * **Cevap:** Switch üzerindeki belirli portlar özel olarak belirlenir ve bu portlar belirli bir VLAN'a atanarak yapılır.,dogru
+7,transkript,eksik_soz,11,,which,zararli
+7,transkript,eksik_soz,22,,departments,dogru
+7,transkript,eksik_soz,57,,video.,zararli
+7,transkript,eksik_soz,64,,Please,zararli
+7,transkript,tanima,57,video.,,dogru
+7,transkript,tanima,64,Please,,dogru
+7,not,icerik,31,"* Ağ yöneticisi, departmanlar arasındaki ağ trafiğini izole etmelidir (örneğin Sales departmanı IT trafiğini görmemelidir).","* Ağ yöneticisi, departmanlar arasındaki ağ trafiğini izole etmelidir (örneğin IT departmanı service trafiğini görmemelidir).",etkisiz
+8,transkript,eksik_soz,32,,So thank you for watching this video on the comparison between TCP and UDP. Please subscribe and I'll see you in the next video. Thank you.,dogru
+8,not,dil,6,2. TCP'nin Çalışma Meknizması ve Üç Yollu El Sıkışma (Three-Way Handshake) Süreci,2. TCP'nin Çalışma Mekanizması ve Üç Yollu El Sıkışma (Three-Way Handshake) Süreci,dogru
+8,not,dil,58,## 🚀 Sonraki Adımlar ve Tavsiyesler,## 🚀 Sonraki Adımlar ve Tavsiyeler,dogru
+9,transkript,tanima,17,lands,LANs,dogru
+9,transkript,tanima,22,it can.,a CAN.,dogru
+10,transkript,eksik_soz,1,wire,wiring point,dogru
+10,transkript,eksik_soz,5,,each other.,dogru
+10,transkript,eksik_soz,24,,is to improve the performance of a,dogru
+10,transkript,eksik_soz,30,,All,zararli
+11,transkript,eksik_soz,22,a 2.4,the 2 .4,zararli
+11,transkript,eksik_soz,24,"the 2.4,",a 2 .4,dogru
+11,transkript,eksik_soz,30,,walls.,dogru
+11,transkript,eksik_soz,34,the 2.4,a 2 .4,dogru
+11,transkript,eksik_soz,34,,better.,dogru
+11,not,icerik,20,* Birçok newer (yeni) Wi-Fi yönlendiricisi ise hem 2.4 hem de 5 GHz bantlarını aynı anda yayınlar; bunlara da **çift bant Wi-Fi yönlendiricileri (dual band Wi-Fi routers)** adı verilir.,* Birçok yeni (newer) Wi-Fi yönlendiricisi ise hem 2.4 hem de 5 GHz bantlarını aynı anda yayınlar; bunlara da **çift bant Wi-Fi yönlendiricileri (dual band Wi-Fi routers)** adı verilir.,dogru
+11,not,dil,66,"   * **Cevap:** 2.4 GHz bandının 3 çakışmeyen kanalı varken, 5 GHz bandının 25 çakışmeyen kanalı vardır.","    * **Cevap:** 2.4 GHz bandının 3 çakışmayan kanalı varken, 5 GHz bandının 25 çakışmeyen kanalı vardır.",dogru
+12,transkript,eksik_soz,9,2.4 GHz,2 .4 gigahertz,etkisiz
+12,transkript,eksik_soz,18,,solve the problem of overcrowding and interference.,dogru
+12,transkript,eksik_soz,25,,freeway?,dogru
+12,transkript,eksik_soz,34,2.4 GHz,2 .4 gigahertz,etkisiz
+12,not,icerik,48,"* Çok fazla kablosuz cihazınız varsa (konuşmacıya göre 10 ile 15 arasında veya özellikle 15'ten fazla), bir üç şiddetle tavsiye edilir çünkü ağ performansında büyük bir fark görülür.","* Çok fazla kablosuz cihazınız varsa (konuşmacıya göre 10 ile 15 arasında veya özellikle 15'ten fazla), bir üç bantlı yönlendirici şiddetle tavsiye edilir çünkü ağ performansında büyük bir fark görülür.",dogru
+12,not,icerik,65,4. **Soru:** Konuşmacıya göre kaçtan fazla kablosuz cihaza sahip olunması durumunda üç şiddetle tavsiye edilir?,4. **Soru:** Konuşmacıya göre kaçtan fazla kablosuz cihaza sahip olunması durumunda üç bantlı yönlendirici şiddetle tavsiye edilir?,dogru
+13,transkript,eksik_soz,3,,The,zararli
+14,transkript,eksik_soz,50,,Then,dogru
+14,not,icerik,79,4. **Soru:** Wi-Fi'ın menzili Bluetooth'a göre yaklaşık olarak kat kadardır ve metrik olarak aralık nedir?,   * **Cevap:** Wi-Fi'ın menzili Bluetooth'a göre yaklaşık olarak 10 kat daha uzun kadardır ve metrik olarak aralık nedir?,zararli
+15,transkript,eksik_soz,45,,Please,dogru
+15,not,dil,17,"Bağlantı süreci diğer herhangi bir Wi-Fi ağında olduğu gibidir: AĞ kimliği olan **SSID (Service Set Identifier)** seçilir ve varsa şifre girilir. Bazı genel hotspot'lar şifresiz ve açık durumdayken, bazıları şifre korumalıdır. Ayrıca her halka açık hotspot ücretsiz değildir; bazıları için ücret ödenmesi gerekebilir.","Bağlantı süreci diğer herhangi bir Wi-Fi ağında olduğu gibidir: ağ kimliği olan **SSID (Service Set Identifier)** seçilir ve varsa şifre girilir. Bazı genel hotspot'lar şifresiz ve açık durumdayken, bazıları şifre korumalıdır. Ayrıca her halka açık hotspot ücretsiz değildir; bazıları için ücret ödenmesi gerekebilir.",dogru
+16,transkript,eksik_soz,5,6-byte,six byte,etkisiz
+17,transkript,eksik_soz,5,,"server,",dogru
+17,transkript,eksik_soz,24,,looking at.,dogru
+17,transkript,tanima,12,If you have a,As the proxy server is retrieving the,etkisiz
+17,not,icerik,41,"* **Bant Genişliği Tasarrufu (Saves bandwidth):** Veriler halihçidir veritabanında saklandığı için, internete veri çekmek amacıyla çıkma ihtiyacını azaltır ve bant genişliği tasarrufu sağlar.","* **Bant Genişliği Tasarrufu (Saves bandwidth):** Veriler veritabanında saklandığı için, internete veri çekmek amacıyla çıkma ihtiyacını azaltır ve bant genişliği tasarrufu sağlar.",dogru
+18,transkript,tanima,31,sands,SANs,dogru
+19,transkript,eksik_soz,26,,You could,zararli
+19,transkript,eksik_soz,52,,"city,",dogru

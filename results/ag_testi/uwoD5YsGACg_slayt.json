@@ -1,0 +1,35 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:09",
+   "tur": "liste",
+   "icerik": "The communication between two computers needs to be “good” and reliable, to guarantee that the data is received correctly."
+  },
+  {
+   "zaman": "00:51",
+   "tur": "liste",
+   "icerik": "TRANSMISSION CONTROL PROTOCOL"
+  },
+  {
+   "zaman": "01:36",
+   "tur": "liste",
+   "icerik": "Connection oriented protocol."
+  },
+  {
+   "zaman": "02:57",
+   "tur": "liste",
+   "icerik": "USER DATAGRAM PROTOCOL"
+  },
+  {
+   "zaman": "02:57",
+   "tur": "liste",
+   "icerik": "Connectionless oriented protocol."
+  }
+ ],
+ "meta": {
+  "slide_frames": 16,
+  "slide_items": 5,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

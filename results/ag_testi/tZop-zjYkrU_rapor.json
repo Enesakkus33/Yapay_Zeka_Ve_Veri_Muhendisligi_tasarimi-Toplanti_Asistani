@@ -1,0 +1,59 @@
+{
+  "video_id": "tZop-zjYkrU",
+  "title": "Telnet vs SSH Explained",
+  "language": "en",
+  "llm_sec": 31.3,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0326,
+    "kural": 0.0326,
+    "genel": 0.0222
+  },
+  "transcript_fixes": [
+    {
+      "satir": 19,
+      "eski": "computer",
+      "yeni": "keyboard",
+      "gerekce": "Konuşmacı 'even have to have a computer' yerine telnet geçmişine atıfta bulunarak 'even have to have a keyboard' demektedir.",
+      "sonuc": "reddedildi",
+      "hakem": "duyulan: sese uymuyor",
+      "akustik": -14.23
+    },
+    {
+      "satir": 52,
+      "eski": "towel dot blink and lights dot nl",
+      "yeni": "towel.blinkenlights.nl",
+      "gerekce": "Konuşmada 'towel.blinkenlights.nl' adresi 'towel dot blink and lights dot nl' şeklinde yanlış tanınmıştır, kaynaklardaki orijinal adres yazılmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: towel.blinkenlights.nl",
+      "akustik": -0.32
+    },
+    {
+      "satir": 53,
+      "eski": "telnetrainmaker.wonderground.com",
+      "yeni": "telnet rainmaker.wunderground.com",
+      "gerekce": "Konuşmada 'rainmaker.wunderground.com' adresi boşluksuz olmalıdır, kaynaklarda 'telnetrainmaker.wunderground.com' şeklindedir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: telnet rainmaker.wunderground.com",
+      "akustik": -4.69
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 901,
+    "compression_ratio": 1.1793,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 34,
+    "grounding_rate": 0.9412,
+    "summary_rouge_l": 0.0171,
+    "summary_rouge_l_precision": 0.1296,
+    "is_cross_lingual": true
+  }
+}

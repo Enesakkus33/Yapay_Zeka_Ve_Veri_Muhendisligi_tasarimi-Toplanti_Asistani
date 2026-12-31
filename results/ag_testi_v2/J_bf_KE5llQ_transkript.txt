@@ -1,0 +1,40 @@
+[00:00] Hello everyone. Have you ever purchased a new Wi-Fi router and you noticed that the router has both 2.4 GHz and 5 GHz frequency bands?
+[00:09] Or maybe your existing router has both of them. And did you ever wonder why some routers have these dual bands?
+[00:16] So that's what we're going to talk about in this video.
+[00:19] Now a frequency band is how wireless data is transmitted between devices.
+[00:25] These bands are radio waves that carry the data and these bands are either 2.4 GHz or 5 GHz.
+[00:34] Now a lot of Wi-Fi routers will only transmit one of these bands, which would be the 2.4 band,
+[00:41] and that's because it's the most common frequency. And these are called single band routers. But a lot
+[00:48] of newer Wi-Fi routers will transmit both the 2.4 and 5 GHz bands. And these are called
+[00:55] Dual band Wi-Fi routers. Now the 2.4 band works pretty well. It's the standard band. But the problem is that it's not just a standard band that's used in Wi-Fi routers. It's also the standard band that's used in a lot of other devices. Things like microwave ovens, cordless phones, Bluetooth devices, and wireless cameras all use the 2.4 GHz band. And this became a problem.
+[01:25] Because the fact that so many other devices use the 2.4 band, the signal became
+[01:32] overcrowded and was causing a lot of interference with Wi-Fi signals. And when this happens,
+[01:38] it slows down the Wi-Fi network speed and sometimes could cause you to lose connection to the Wi-Fi router.
+[01:45] So that is why the 5 GHz band was added. The 5 GHz band is a newer band,
+[01:51] And so it's not as commonly used as the 2.4, so it's used by fewer devices.
+[01:58] And because it's used by fewer devices, the 5 GHz is not as crowded, so there is no interference or minimal interference.
+[02:07] So using the 5 GHz would relieve the problem related to slow network speeds and connection drops that would be caused by interference from other devices.
+[02:18] Another reason why the 2.4 is more vulnerable to interference is because of the difference in wireless channels.
+[02:26] Now, if you're not familiar with what a wireless channel is, a wireless channel is just a way to fine-tune and alter a frequency.
+[02:34] Sometimes you might need to change to a different channel if you are experiencing interference from different wireless devices and changing to a different channel will give you that ability.
+[02:45] The 2.4 GHz band has 11 channels to choose from, but of these 11 channels only 3 are non-overlapping.
+[02:55] So basically you have 3 solid channels to choose from. But the 5 GHz has more channels. It has 25 non-overlapping channels.
+[03:05] And some other differences between the 2 .4 and 5 GHz band is the speed and the range that they cover.
+[03:14] The 2.4 GHz band transmits data at a slower speed than the 5 GHz, but it does have a longer range than the 5 GHz.
+[03:24] The 5 GHz band transmits data at a faster speed than a 2 .4 but it has a shorter range.
+[03:32] The 5 GHz has a shorter range because it has a higher frequency, and higher frequencies have a harder time penetrating solid objects,
+[03:42] such as floors and walls in a building. So as you can see on this
+[03:47] illustration this dual band Wi-Fi router is broadcasting a 2.4 GHz band
+[03:53] which is the green color and it's also broadcasting a 5 GHz band which is the
+[03:58] red color. So as you can see the 2.4 band has a longer range and the signal can
+[04:04] cover most of this building and it can also penetrate the second floor and the walls.
+[04:10] But the 5 GHz band has a shorter range. The signal doesn't penetrate the second floor or the walls,
+[04:17] which limits its range inside a building. So the question is which band do you want to actually
+[04:25] use? And that really depends on your situation. They both have their advantages and disadvantages.
+[04:32] The advantage of a 2 .4 GHz is that it has a farther range and it can penetrate solid objects better.
+[04:39] However, the disadvantage that it has is that it's more vulnerable to interference because so many other devices use the same band and it's also slower than the 5 GHz.
+[04:52] And the advantage of the 5 GHz is that it has a higher transfer speed and it's less vulnerable to interference.
+[05:00] But at the same time it does have a shorter range and it has a harder time penetrating through solid objects.
+[05:08] And if you're interested in getting a dual band WiFi router, I'll put a link in the description
+[05:14] of this video below of a dual band WiFi router that I personally recommend.
+[05:20] And thank you for watching.

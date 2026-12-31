@@ -1,0 +1,20 @@
+{
+ "ogeler": [
+  {
+   "zaman": "03:27",
+   "tur": "liste",
+   "icerik": "Reasons for creating subnets (subnetting)\n• Manageability"
+  },
+  {
+   "zaman": "03:45",
+   "tur": "liste",
+   "icerik": "Reasons for creating subnets\n• Manageability\n• Security\n• Improve performance"
+  }
+ ],
+ "meta": {
+  "slide_frames": 15,
+  "slide_items": 2,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

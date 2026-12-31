@@ -1,0 +1,35 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:27",
+   "tur": "liste",
+   "icerik": "ADDRESS RESOLUTION PROTOCOL ARP is used to resolve IP addresses to MAC addresses."
+  },
+  {
+   "zaman": "00:30",
+   "tur": "liste",
+   "icerik": "ADDRESS RESOLUTION PROTOCOL ARP is used to resolve IP addresses to MAC addresses. The MAC address is the physical address of a device."
+  },
+  {
+   "zaman": "01:27",
+   "tur": "tablo",
+   "icerik": "ARP CACHE | 192.168.0.1 | 00-04-5A-63-A1-66"
+  },
+  {
+   "zaman": "01:54",
+   "tur": "liste",
+   "icerik": "Spoofing is when a device impersonates another device in order to intercept and steal data."
+  },
+  {
+   "zaman": "02:57",
+   "tur": "tablo",
+   "icerik": "ARP CACHE | 192.168.0.1 | 00-04-5A-63-A1-66 (üstü çizili) | 192.168.0.1 | 20-12-C3-54-B3-13"
+  }
+ ],
+ "meta": {
+  "slide_frames": 9,
+  "slide_items": 5,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

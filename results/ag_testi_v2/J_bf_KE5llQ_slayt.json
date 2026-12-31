@@ -1,0 +1,35 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:22",
+   "tur": "liste",
+   "icerik": "A frequency band is how wireless data is transmitted between devices."
+  },
+  {
+   "zaman": "02:49",
+   "tur": "liste",
+   "icerik": "A wireless channel is a way to fine tune and alter a frequency."
+  },
+  {
+   "zaman": "03:02",
+   "tur": "liste",
+   "icerik": "The 2.4 GHz has 3 non overlapping channels.\nThe 5 GHz has 25 non overlapping channels."
+  },
+  {
+   "zaman": "03:46",
+   "tur": "liste",
+   "icerik": "The 2.4 GHz transmits data at a slower speed.\nHas a longer range.\nThe 5 GHz transmits data at a faster speed.\nHas a shorter range."
+  },
+  {
+   "zaman": "05:07",
+   "tur": "liste",
+   "icerik": "2.4 GHz Advantages: Farther range., Can penetrate solid objects better.\n2.4 GHz Disadvantages: Vulnerable to interference., Slower speed.\n5 GHz Advantages: Higher transfer speed., Less vulnerable to interference.\n5 GHz Disadvantages: Shorter range., Harder time penetrating solid objects."
+  }
+ ],
+ "meta": {
+  "slide_frames": 26,
+  "slide_items": 5,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

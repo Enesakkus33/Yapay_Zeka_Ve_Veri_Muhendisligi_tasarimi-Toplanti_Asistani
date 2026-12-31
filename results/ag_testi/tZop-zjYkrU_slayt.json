@@ -1,0 +1,55 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:12",
+   "tur": "kod",
+   "icerik": "Microsoft Windows\nC:\\Users\\Admin> telnet example.com 1234\nUsername: Admin\nPassword: *******"
+  },
+  {
+   "zaman": "00:39",
+   "tur": "liste",
+   "icerik": "Run programs\nCreate folders\nDelete files"
+  },
+  {
+   "zaman": "00:45",
+   "tur": "liste",
+   "icerik": "Run programs\nCreate folders\nDelete files\nCreate files\nTransfer files\nBrowse directories\nStart/stop services"
+  },
+  {
+   "zaman": "01:12",
+   "tur": "kod",
+   "icerik": "Microsoft Windows\nC:\\Users\\Admin> telnet 192.168.0.15 25"
+  },
+  {
+   "zaman": "01:42",
+   "tur": "liste",
+   "icerik": "Command line tool.\nNo graphical user interface.\nAll commands are sent by keyboard.\nIt's fast."
+  },
+  {
+   "zaman": "01:57",
+   "tur": "liste",
+   "icerik": "Telnet stands for Teletype Network.\nDeveloped in 1969.\nAll commands are in clear text."
+  },
+  {
+   "zaman": "02:36",
+   "tur": "liste",
+   "icerik": "Telnet may have to be used when working with older equipment."
+  },
+  {
+   "zaman": "02:57",
+   "tur": "liste",
+   "icerik": "SSH protects the data from being attacked or stolen."
+  },
+  {
+   "zaman": "03:09",
+   "tur": "liste",
+   "icerik": "Provides password and public key authentication."
+  }
+ ],
+ "meta": {
+  "slide_frames": 18,
+  "slide_items": 9,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 2
+ }
+}

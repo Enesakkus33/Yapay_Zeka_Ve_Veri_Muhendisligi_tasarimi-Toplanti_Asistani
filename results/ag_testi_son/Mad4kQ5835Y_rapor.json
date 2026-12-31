@@ -1,0 +1,70 @@
+{
+  "video_id": "Mad4kQ5835Y",
+  "title": "Modem vs Router - What's the difference?",
+  "language": "en",
+  "llm_sec": 45.8,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0227,
+    "kural": 0.0258,
+    "genel": 0.0165
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 7,
+      "eski": "",
+      "yeni": "it.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: into a digital signal so that a computer can understand And a modem also modulates outgoing digital signals from a"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 25,
+      "eski": "",
+      "yeni": "home using a coaxial cable.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: correct type of modem. Cable modems are connected to your Cable is typically provided by the same company that provides"
+    },
+    {
+      "asama": "tanima",
+      "satir": 20,
+      "eski": "uses",
+      "yeni": "connects",
+      "gerekce": "Konuşmacı 'It uses multiple devices' yerine 'It connects multiple devices' demektedir ve bağlam bunu doğrulamaktadır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: It connects multiple devices using an Ethernet cable connection.",
+      "akustik": -1.86
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "icerik",
+      "satir": 21,
+      "eski": "* Bilgisayardan internete giden giden dijital sinyaller ise modem tarafından internete çıkarken analog sinyale **modüle edilir (modulates)**.",
+      "yeni": "* Bilgisayardan internete giden dijital sinyaller ise modem tarafından internete çıkarken analog sinyale **modüle edilir (modulates)**.",
+      "gerekce": "Metindeki tekrarlı 'giden' kelimesi kaynak video transkriptindeki 'outgoing digital signals' ifadesine uygun olarak düzeltilmiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "Metindeki mükerrer kelime kaldırılmış ve kaynak metne uygun hale getirilmiştir."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 1031,
+    "compression_ratio": 1.0531,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 6,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 36,
+    "grounding_rate": 0.75,
+    "summary_rouge_l": 0.0098,
+    "summary_rouge_l_precision": 0.122,
+    "is_cross_lingual": true
+  }
+}

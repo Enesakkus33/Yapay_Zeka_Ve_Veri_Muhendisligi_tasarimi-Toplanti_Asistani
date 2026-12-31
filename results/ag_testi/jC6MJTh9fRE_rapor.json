@@ -1,0 +1,31 @@
+{
+  "video_id": "jC6MJTh9fRE",
+  "title": "VLAN Explained",
+  "language": "en",
+  "llm_sec": 17.5,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0102,
+    "kural": 0.0102,
+    "genel": 0.0102
+  },
+  "transcript_fixes": [],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 781,
+    "compression_ratio": 1.326,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 24,
+    "grounding_rate": 0.875,
+    "summary_rouge_l": 0.0156,
+    "summary_rouge_l_precision": 0.0962,
+    "is_cross_lingual": true
+  }
+}

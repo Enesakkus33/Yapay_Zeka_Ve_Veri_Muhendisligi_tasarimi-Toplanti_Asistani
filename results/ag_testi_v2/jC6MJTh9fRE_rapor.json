@@ -1,0 +1,117 @@
+{
+  "video_id": "jC6MJTh9fRE",
+  "title": "VLAN Explained",
+  "language": "en",
+  "llm_sec": 83.4,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0102,
+    "kural": 0.0102,
+    "genel": 0.0085
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 5,
+      "eski": "",
+      "yeni": "represent",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: blue computers represent the shipping department, and the green computers represent the support department. Now as you can see all these"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 6,
+      "eski": "",
+      "yeni": "So",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: all these computers from these different departments are all connected to a switch. So they are all on one segment on a local"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 14,
+      "eski": "",
+      "yeni": "specific",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: And this is done by designating specific ports on the switch and assigning those ports to"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 15,
+      "eski": "",
+      "yeni": "a",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: we'll designate another set of ports on the switch for another VLAN for the shipping department. And as you can"
+    },
+    {
+      "asama": "tanima",
+      "satir": 6,
+      "eski": "So",
+      "yeni": "",
+      "gerekce": "Konuşmacı 'So So' şeklinde kelimeyi tekrarlamıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: the support department. Now as you can see all these computers from these different departments are all connected to a switch. So So they are all on one segment on a local area network or LAN. So all the network broadcast traffic are mixed in with other departments. So the departments are all seeing each other's network traffic. Now suppose as a network administrator you wanted to separate the network broadcast",
+      "akustik": 15.43
+    },
+    {
+      "asama": "tanima",
+      "satir": 14,
+      "eski": "specific",
+      "yeni": "",
+      "gerekce": "Konuşmacı 'specific specific' şeklinde kelimeyi tekrarlamıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: and switch. So in our example, the VLANs were created on the switch. And this is done by designating specific ports on the switch and assigning those ports to a specific VLAN. So on the switch, we'll create a VLAN for the support department. So we'll plug all the computers that belong to the support department into those ports. Then we'll designate another set of ports on the switch and create",
+      "akustik": 14.52
+    },
+    {
+      "asama": "tanima",
+      "satir": 15,
+      "eski": "a",
+      "yeni": "",
+      "gerekce": "Konuşmacı 'a another' ifadesinde 'a'yı fazladan söylemiştir.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: another VLAN for the accounting department. And finally, we'll designate another set of ports on the switch for another VLAN for the shipping department. And as you can see, the network traffic is separated between the departments because of the VLANs. So, as stated before, there are several different reasons for creating VLANs. But one of the main reasons is for traffic management.",
+      "akustik": 8.05
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "icerik",
+      "satir": 27,
+      "eski": "* Bir ağ yöneticisi olarak, muhasebe departmanının destek departmanından, desteğin sevkiyattan trafik görmemesi için bu yayın trafiğini ayırmak istendiğinde, bilgisayarları fiziksel olarak taşımak ve ek ağ donanımı/kablolama yapmak zahmetli ve gereksiz bir iştir.",
+      "yeni": "* Bir ağ yöneticisi olarak, muhasebe departmanının destek departmanından, desteğin sevkiyattan trafik görmemesi için bu yayın trafiğini ayırmak istediğinizde, bilgisayarları fiziksel olarak taşımak ve ek ağ donanımı/kablolama yapmak zahmetli ve gereksiz bir iştir.",
+      "gerekce": "Kaynak metne göre yayın trafiğini ayırmak isteyen ağ yöneticisidir ve cümlenin pasif/etken uyumsuzluğu düzeltilmelidir.",
+      "sonuc": "uygulandi",
+      "hakem": "Kaynak metinde 'Suppose you wanted to separate...' denmektedir. Öneri, hitap ve özne uyumunu düzeltmektedir."
+    },
+    {
+      "asama": "icerik",
+      "satir": 59,
+      "eski": "   * **Cevap:** Switch üzerindeki belirli portlar dezavantaj yaratmadan özel olarak belirlenir ve bu portlar belirli bir VLAN'a atanarak yapılır.",
+      "yeni": "   * **Cevap:** Switch üzerindeki belirli portlar özel olarak belirlenir ve bu portlar belirli bir VLAN'a atanarak yapılır.",
+      "gerekce": "Kaynak video metninde 'dezavantaj yaratmadan' şeklinde bir ifade geçmemektedir; kaynakta fiziksel taşıma zahmetinden bahsedilmektedir.",
+      "sonuc": "uygulandi",
+      "hakem": "Eski metinde geçen 'dezavantaj yaratmadan' ifadesi kaynakta geçmemektedir ve anlamsal olarak hatalıdır."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 675,
+    "compression_ratio": 1.1441,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 23,
+    "grounding_rate": 0.7826,
+    "summary_rouge_l": 0.0189,
+    "summary_rouge_l_precision": 0.1364,
+    "is_cross_lingual": true
+  }
+}

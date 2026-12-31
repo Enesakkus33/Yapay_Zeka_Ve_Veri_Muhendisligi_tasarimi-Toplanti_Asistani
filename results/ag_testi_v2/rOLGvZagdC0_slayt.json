@@ -1,0 +1,100 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:07",
+   "tur": "liste",
+   "icerik": "DDNS DYNAMIC DNS"
+  },
+  {
+   "zaman": "00:36",
+   "tur": "liste",
+   "icerik": "DNS transforms a domain name into an I.P. address."
+  },
+  {
+   "zaman": "01:03",
+   "tur": "liste",
+   "icerik": "In a DNS database, a domain name is mapped or joined with an I.P. address. youtube.com, Youtube Server I.P. 12.34.56.78"
+  },
+  {
+   "zaman": "01:15",
+   "tur": "liste",
+   "icerik": "In a DNS database, a domain name is mapped or joined with an I.P. address. Must (should) be a static I.P. address. youtube.com 12.34.56.78, Youtube Server I.P. 12.34.56.78"
+  },
+  {
+   "zaman": "01:30",
+   "tur": "liste",
+   "icerik": "In a DNS database, a domain name is mapped or joined with an I.P. address. Must (should) be a static I.P. address. youtube.com 12.34.56.78 (Old I.P. address), Youtube Server I.P. 215.114.85.17"
+  },
+  {
+   "zaman": "01:49",
+   "tur": "liste",
+   "icerik": "It could take up to 24 hours for DNS to update their database. youtube.com 215.114.85.17, Youtube Server I.P. 215.114.85.17"
+  },
+  {
+   "zaman": "01:57",
+   "tur": "sonuc",
+   "icerik": "www.youtube.com, This site can't be reached, www.youtube.com's server IP address cannot be found., DNS_ERROR"
+  },
+  {
+   "zaman": "02:21",
+   "tur": "liste",
+   "icerik": "DNS vs DDNS, DNS is used with static I.P. addresses., Dynamic DNS is used with dynamic I.P. addresses., DHCP Server 22.66.77.88 40.74.69.85"
+  },
+  {
+   "zaman": "02:26",
+   "tur": "liste",
+   "icerik": "DNS vs DDNS, DNS is used with static I.P. addresses., Dynamic DNS is used with dynamic I.P. addresses., DHCP Server, House 1: 12.55.44.28, House 2: 40.74.69.85, House 3: 22.66.77.88"
+  },
+  {
+   "zaman": "02:43",
+   "tur": "liste",
+   "icerik": "Dynamic DNS allows you to access devices in your home."
+  },
+  {
+   "zaman": "03:11",
+   "tur": "liste",
+   "icerik": "Remote Desktop Connection, Computer: 21.70.19.80, User Name: Admin, Work PC, Home I.P. address: 21.70.19.80"
+  },
+  {
+   "zaman": "03:37",
+   "tur": "liste",
+   "icerik": "Remote Desktop Connection, Computer: 21.70.19.80, User Name: Admin, Work PC (Why can't I log in?), Home I.P. address: 44.230.5.78"
+  },
+  {
+   "zaman": "04:00",
+   "tur": "liste",
+   "icerik": "Dynamic DNS allows you to access your home computer even if your I.P. address changes., myhomepc.ddns.org 21.70.19.80, Custom hostname created with DDNS, Home I.P. address: 21.70.19.80"
+  },
+  {
+   "zaman": "04:05",
+   "tur": "liste",
+   "icerik": "Dynamic DNS allows you to access your home computer even if your I.P. address changes., myhomepc.ddns.org 21.70.19.80, Custom hostname created with DDNS, Home I.P. address: 44.230.5.78"
+  },
+  {
+   "zaman": "04:09",
+   "tur": "liste",
+   "icerik": "Dynamic DNS allows you to access your home computer even if your I.P. address changes., myhomepc.ddns.org 44.230.5.78, Custom hostname created with DDNS, Home I.P. address: 24.12.70.111"
+  },
+  {
+   "zaman": "04:15",
+   "tur": "liste",
+   "icerik": "Dynamic DNS allows you to access your home computer even if your I.P. address changes., myhomepc.ddns.org 10.55.184.80, Custom hostname created with DDNS, Home I.P. address: 10.55.184.80"
+  },
+  {
+   "zaman": "04:39",
+   "tur": "liste",
+   "icerik": "Remote Desktop Connection, Computer: myhomepc.ddns.org, User Name: Admin, Hostname with I.P. address: myhomepc.ddns.org 21.70.19.80"
+  },
+  {
+   "zaman": "04:56",
+   "tur": "liste",
+   "icerik": "No matter how many times your I.P. changes, it doesn't matter., You would always use your custom hostname instead of your I.P., myhomepc.ddns.org 21.70.19.80 (Use this!), Dynamic DNS will always make sure that the correct I.P. address is mapped to your custom hostname."
+  }
+ ],
+ "meta": {
+  "slide_frames": 27,
+  "slide_items": 18,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

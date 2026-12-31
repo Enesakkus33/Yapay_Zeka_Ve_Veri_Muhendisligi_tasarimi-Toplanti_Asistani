@@ -1,0 +1,77 @@
+[00:00] Hello everyone. In this video we're going to talk about the difference between a hub, a switch, & a router.
+[00:08] Now all three of these devices are similar, but there is a difference in the way they handle data.
+[00:15] So we'll first talk about a hub.
+[00:20] Now the purpose of a hub is to connect all of your network devices together on an internal network.
+[00:27] It's a device that has multiple ports that accepts Ethernet connections from network devices.
+[00:33] Now a hub is considered not to be intelligent because it does not filter any data or has any intelligence as to where the data is supposed to be sent.
+[00:43] And that's because the only thing a hub knows is when a device is connected to one of its ports.
+[00:51] So when a data packet arrives at one of the ports, it is copied to all of the other ports.
+[00:57] So all the devices on that hub sees that data packet.
+[01:02] So again, a data packet comes into one port,
+[01:05] then the hub will just rebroadcast that data to every port that has a device connected to it.
+[01:13] So even if this computer here only wanted to communicate with this computer over here,
+[01:18] These other computers would still receive the data, even though the data was not intended
+[01:24] for them.
+[01:25] So when this happens, it not only creates security concerns, but it also creates unnecessary
+[01:32] traffic on the network, which wastes bandwidth.
+[01:39] Now a switch is very similar to a hub.
+[01:42] It's also a device that has multiple ports that accepts ethernet connections from network
+[01:47] devices.
+[01:49] But unlike a hub, a switch is intelligent.
+[01:52] A switch can actually learn the physical addresses of the devices that are connected to it.
+[01:59] And it stores these physical addresses, called MAC addresses, in its table.
+[02:05] So when a data packet is sent to a switch, it's only directed to the intended destination
+[02:11] port.
+[02:12] Unlike a hub, where a hub would just rebroadcast the data to every port.
+[02:20] So as an example, if this computer here wanted to communicate with this computer over here,
+[02:27] the data packet arrives at the switch, and then the switch will look at its table of
+[02:32] MAC addresses and matching ports, and deliver the data to the correct port.
+[02:38] And then the data packet would only go to that computer.
+[02:42] So that's the major difference between a hub and a switch.
+[02:46] So as a result, switches are far more preferred over hubs because they reduce any unnecessary
+[02:52] traffic on the network.
+[02:57] So as a review, a hub only detects that a device is physically connected to it.
+[03:03] And a switch can detect specific devices that are connected to it because it keeps a record
+[03:09] of the MAC addresses of those devices.
+[03:15] Now hubs and switches are used to exchange data within a local area network.
+[03:21] For example, such as in your home network or in a business.
+[03:25] They are not used to exchange data outside their own network, such as out on the internet.
+[03:32] Because to exchange or route data outside their own network to another network, such as
+[03:38] out on the internet, a device needs to be able to read IP addresses.
+[03:44] And hubs and switches do not read IP addresses.
+[03:48] So that's where the router comes in.
+[03:51] Now a router does exactly what its name implies.
+[03:55] A router is a device that routes or forwards data from one network to another based on their
+[04:01] IP address.
+[04:04] When a data packet is received from the router, the router inspects the data's IP address and
+[04:10] It determines if the packet was meant for its own network or if it's meant for another network.
+[04:17] If the router determines that the data packet is meant for its own network, it receives it.
+[04:23] But if it's not meant for its own network, it sends it off to another network.
+[04:29] So a router is essentially the gateway of a network.
+[04:36] So here we have a private network with its router.
+[04:39] And we'll refer to this as the red network, indicated by the red colored screens on the computers.
+[04:46] And over here, you're going to have different data packets, indicated by their different colors,
+[04:51] which represents different IP addresses, and they are going to be entering the red network's
+[04:57] router from the internet.
+[05:00] Now the router is only going to accept the red data packets, because they are the only
+[05:05] ones that are intended for this network.
+[05:08] So all of the other data packets, the yellows, blues, greens, etc. will be rejected by this
+[05:15] router because they were not intended for this network because their IP addresses were
+[05:21] not meant for this network.
+[05:28] Now here is an expanded view of routers over the internet.
+[05:33] There are four networks here, indicated by their different colors, and each network has
+[05:38] Their own router, along with their hubs or switches, and their computers.
+[05:44] So right now as you can see, each network is just exchanging information within their
+[05:49] own network.
+[05:50] Their data is not going out on the internet, so they are not communicating with other networks.
+[05:57] They are just exchanging data within their own network using their hub or switch.
+[06:03] Now let's go ahead and exchange data between different networks.
+[06:07] So let's say for example that this computer here on the red network wants to communicate
+[06:12] with the computer here on the blue network.
+[06:15] So for this to happen, the data packet has to leave their own network and go out on the
+[06:21] internet.
+[06:22] So the computer sends their data and it goes to the network's router.
+[06:27] And once the data packet reaches the router, the router will look at the IP address of the data
+[06:33] Packet, and then forward the data out on the internet to the next router, and then make its way to the blue network's router, and then to the intended destination computer.
+[06:46] So in a nutshell, this is how routers work.
+[06:51] So in conclusion, hubs and switches are used to create networks, while routers are used to connect networks.

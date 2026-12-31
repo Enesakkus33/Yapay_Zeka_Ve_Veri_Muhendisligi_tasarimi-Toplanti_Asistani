@@ -1,0 +1,35 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:36",
+   "tur": "liste",
+   "icerik": "Bluetooth is a low power, wireless technology that uses a short-range radio that provides a way to connect nearby devices to each other."
+  },
+  {
+   "zaman": "01:42",
+   "tur": "liste",
+   "icerik": "Wi-Fi is a wireless technology that uses radio waves that allows devices to be able to connect to the internet."
+  },
+  {
+   "zaman": "03:18",
+   "tur": "liste",
+   "icerik": "Bluetooth: Used for connecting devices to each other. Slower transfer rate and shorter range. Uses less power / longer battery life. Both operate at 2.4 GHz. Wi-Fi: Used for connecting devices to the internet. Faster transfer rate and longer range. Uses more power / shorter battery life."
+  },
+  {
+   "zaman": "03:48",
+   "tur": "liste",
+   "icerik": "Bluetooth uses FHSS (Frequency Hopping Spread Spectrum). The signal hops between 79 different channels. Changes channels 1600 times per second."
+  },
+  {
+   "zaman": "04:00",
+   "tur": "liste",
+   "icerik": "Bluetooth: Used for connecting devices to each other. Slower transfer rate and shorter range. Uses less power / longer battery life. Less vulnerable to interference. Simpler to use / no password. Wi-Fi: Used for connecting devices to the internet. Faster transfer rate and longer range. Uses more power / shorter battery life. Vulnerable to interference. Often requires a password."
+  }
+ ],
+ "meta": {
+  "slide_frames": 17,
+  "slide_items": 5,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 2
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:44",
+   "tur": "liste",
+   "icerik": "Centralized storage device for storing data on a network. Will have multiple hard drives in a RAID configuration."
+  },
+  {
+   "zaman": "00:58",
+   "tur": "sema",
+   "icerik": "NAS doğrudan bir ağ switch veya router'ına bağlıdır."
+  },
+  {
+   "zaman": "01:08",
+   "tur": "liste",
+   "icerik": "Are used in homes and small to medium-size businesses."
+  },
+  {
+   "zaman": "01:51",
+   "tur": "sema",
+   "icerik": "Disk arrays ve Switches bileşenlerinden oluşan SAN şeması: A special, high speed network that stores and provides access to large amounts of data."
+  },
+  {
+   "zaman": "02:09",
+   "tur": "liste",
+   "icerik": "SANs are fault tolerant. Data is shared among several disk arrays."
+  },
+  {
+   "zaman": "02:17",
+   "tur": "sema",
+   "icerik": "Local Disk SAN (D:) Servers access this data as if it was a local hard drive."
+  },
+  {
+   "zaman": "02:31",
+   "tur": "liste",
+   "icerik": "Highly scalable."
+  },
+  {
+   "zaman": "03:08",
+   "tur": "liste",
+   "icerik": "Interconnected using Fibre Channel. Speeds between 2 Gbit/s - 128 Gbit/s."
+  },
+  {
+   "zaman": "03:29",
+   "tur": "liste",
+   "icerik": "iSCSI (Internet Small Computer System Interface) - which is a cheaper alternative to using Fibre Channel."
+  },
+  {
+   "zaman": "03:59",
+   "tur": "liste",
+   "icerik": "SANs are not affected by network traffic such as bottlenecks in a local area network. A network all by itself. Highly scalable. Very redundant."
+  },
+  {
+   "zaman": "04:12",
+   "tur": "liste",
+   "icerik": "SANs are not cheap. Mainly used by large companies."
+  }
+ ],
+ "meta": {
+  "slide_frames": 29,
+  "slide_items": 11,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

@@ -1,0 +1,53 @@
+[00:00] What is Telnet? So that is the topic of this video. Now Telnet is a terminal
+[00:06] emulation program that is used to access remote servers. It's a simple command
+[00:12] line tool that runs on your computer and it'll allow you to send commands
+[00:17] remotely to a server and administer that server just as if you were sitting in
+[00:23] front of it. So when you connect remotely to a server using Telnet you would just
+[00:28] Just use commands with a keyboard to tell that server what to do.
+[00:32] So you can use those commands to run programs, create folders, delete files, create files,
+[00:39] transfer files, browse directories, start or stop services, and so on.
+[00:44] So pretty much you can do everything even if you're a thousand miles away from that
+[00:49] server.
+[00:50] And in addition to communicating with servers, Telnet is also used to manage and configure
+[00:56] other network devices such as routers and switches.
+[01:00] And you can also use it to check if ports are open or closed on a server.
+[01:05] Now Telnet can be used with operating systems such as Windows and Mac OS, but it's largely
+[01:11] used on Linux and Unix systems.
+[01:15] So as I stated before, Telnet is a command line tool.
+[01:19] There is no graphical user interface.
+[01:21] It's just a very simple text-oriented utility that'll run on a computer.
+[01:27] In fact, you don't even have to have a computer to run Telnet.
+[01:30] You can just use a simple dumb terminal.
+[01:33] And all the commands are sent by using a keyboard.
+[01:37] And because it only sends commands and not graphics, Telnet is very fast.
+[01:43] Now Telnet stands for Teletype Network and it was developed back in 1969.
+[01:49] And because it was developed prior to the internet, security was not really an issue.
+[01:55] So with Telnet, all the commands are sent in clear text, so there is no encryption.
+[02:01] So if you were to use Telnet today to communicate with a server over the internet, someone could
+[02:06] easily eavesdrop and grab any sensitive data that you're sending to that server, such as
+[02:12] usernames and passwords.
+[02:15] So because of the lack of encryption, Telnet is outdated and it should not be used over
+[02:20] the public internet.
+[02:22] But some people still use it today but largely in a local area network and not over the internet.
+[02:29] But also they may have to use it if they are working with older equipment that can't support
+[02:34] modern protocols such as SSH.
+[02:38] Now SSH or Secure Shell is a better alternative to Telnet.
+[02:43] SecureShell protects the data from being attacked or stolen as it's being transferred over
+[02:48] a network.
+[02:49] So as I stated before, if you are sending sensitive data like a login or password, a hacker could
+[02:55] be listening and steal the data.
+[02:58] And that is the reason for SecureShell.
+[03:01] SecureShell encrypts the data during the transfer and protects it from potential threats.
+[03:06] And in addition to encryption, it also provides password and public key authentication.
+[03:13] So Secure Shell does everything that Telnet does, but it's a secure protocol.
+[03:18] And that's what people use today instead of Telnet.
+[03:22] Now if you want to see some interesting examples of Telnet, you can do this on your computer.
+[03:28] And in my example, we're going to do this on a Windows machine.
+[03:32] Now first you have to enable the Telnet client in the Windows operating systems.
+[03:37] So you first go into Programs and Features, and then you would click on Turn Windows Features
+[03:43] On or Off, and from here you have to enable the Telnet Client feature.
+[03:48] And then you would just open up a command prompt as an administrator and then you can start
+[03:52] some Telnet commands.
+[03:54] So for example, if you want to see a Star Wars movie in a full ASCII version, at a command
+[04:00] prompts, you just type telnet space towel.blinkenlights.nl and then you press enter and it'll show you an ASCII version of a Star Wars movie which is really interesting. Or you can also play a game of chess using telnet. So you would just type telnet freechess.org and then the port number which is 5000 and then you can play a telnet version of chess. Or if you want to know the weather forecast for a specific
+[04:32] You can do that also. So you can just type telnet rainmaker.wunderground.com and then press enter. And then just enter a city code and it'll give you the weather for that city. So thank you everyone for watching this video on Telnet and SSH. Please subscribe, follow me on Twitter, and thank you for watching.

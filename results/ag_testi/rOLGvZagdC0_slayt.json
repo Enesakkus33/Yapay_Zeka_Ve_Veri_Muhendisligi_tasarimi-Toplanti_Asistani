@@ -1,0 +1,40 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:36",
+   "tur": "liste",
+   "icerik": "DNS transforms a domain name into an I.P. address."
+  },
+  {
+   "zaman": "01:15",
+   "tur": "liste",
+   "icerik": "In a DNS database, a domain name is mapped or joined with an I.P. address.\nMust (should) be a static I.P. address"
+  },
+  {
+   "zaman": "02:24",
+   "tur": "liste",
+   "icerik": "DNS is used with static I.P. addresses.\nDynamic DNS is used with dynamic I.P. addresses."
+  },
+  {
+   "zaman": "02:45",
+   "tur": "liste",
+   "icerik": "Dynamic DNS allows you to access devices in your home."
+  },
+  {
+   "zaman": "04:00",
+   "tur": "liste",
+   "icerik": "Dynamic DNS allows you to access your home computer even if your I.P. address changes.\nCustom hostname created with DDNS"
+  },
+  {
+   "zaman": "04:57",
+   "tur": "liste",
+   "icerik": "No matter how many times your I.P. changes, it doesn't matter.\nYou would always use your custom hostname instead of your I.P.\nDynamic DNS will always make sure that the correct I.P. address is mapped to your custom hostname."
+  }
+ ],
+ "meta": {
+  "slide_frames": 16,
+  "slide_items": 6,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

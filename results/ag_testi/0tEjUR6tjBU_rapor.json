@@ -1,0 +1,31 @@
+{
+  "video_id": "0tEjUR6tjBU",
+  "title": "What Happens When DHCP Fails? APIPA Saves You",
+  "language": "en",
+  "llm_sec": 18.2,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0143,
+    "kural": 0.0143,
+    "genel": 0.0143
+  },
+  "transcript_fixes": [],
+  "notes_status": "ok",
+  "note_fixes": [],
+  "notes_metrics": {
+    "notes_words": 875,
+    "compression_ratio": 1.5597,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 5,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 23,
+    "grounding_rate": 0.8261,
+    "summary_rouge_l": 0.0294,
+    "summary_rouge_l_precision": 0.1731,
+    "is_cross_lingual": true
+  }
+}

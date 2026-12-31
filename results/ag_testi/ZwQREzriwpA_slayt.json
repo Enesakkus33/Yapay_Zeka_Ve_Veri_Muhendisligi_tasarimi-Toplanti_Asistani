@@ -1,0 +1,40 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:18",
+   "tur": "liste",
+   "icerik": "MAC flooding is an attack on a network where a hacker floods a switch with fraudulent MAC addresses."
+  },
+  {
+   "zaman": "00:36",
+   "tur": "liste",
+   "icerik": "The MAC (Media Access Control) address is an identifier that every network device uses to uniquely identify itself on a network. It's made up of a 6 byte hexadecimal number that is burned into every NIC (network interface card)."
+  },
+  {
+   "zaman": "01:09",
+   "tur": "tablo",
+   "icerik": "PORT 2 | DEVICE DETECTED | MAC ADDRESS 00-04-5A-63-A1-66 \n PORT 3 | DEVICE DETECTED | MAC ADDRESS 90-02-7B-C2-C0-67 \n PORT 10 | DEVICE DETECTED | MAC ADDRESS 32-07-9A-92-A2-00 \n PORT 11 | DEVICE DETECTED | MAC ADDRESS 72-00-FA-63-A9-52"
+  },
+  {
+   "zaman": "02:30",
+   "tur": "tablo",
+   "icerik": "PORT 1 | DEVICE DETECTED | MAC ADDRESS 00-04-5A-63-A1-66 \n PORT 2 | DEVICE DETECTED | MAC ADDRESS 90-02-7B-C2-C0-67 \n PORT 3 | DEVICE DETECTED | MAC ADDRESS 32-07-9A-92-A2-00 \n PORT 4 | DEVICE DETECTED | MAC ADDRESS 72-00-FA-63-A9-52 \n PORT 5 | DEVICE DETECTED | MAC ADDRESS 00-04-5A-63-A1-66 \n PORT 6 | DEVICE DETECTED | MAC ADDRESS 90-02-7B-C2-C0-67 \n PORT 7 | DEVICE DETECTED | MAC ADDRESS 32-07-9A-92-A2-00 \n PORT 8 | DEVICE DETECTED | MAC ADDRESS 72-00-FA-63-A9-52"
+  },
+  {
+   "zaman": "03:45",
+   "tur": "liste",
+   "icerik": "Port security limits the amount of new MAC addresses that can be added to a switch's table."
+  },
+  {
+   "zaman": "04:00",
+   "tur": "liste",
+   "icerik": "Port security limits the amount of new MAC addresses that can be added to a switch's table. MAC address filtering configures the switch to only accept data from legitimate MAC addresses."
+  }
+ ],
+ "meta": {
+  "slide_frames": 16,
+  "slide_items": 6,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 2
+ }
+}

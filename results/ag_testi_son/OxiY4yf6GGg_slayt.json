@@ -1,0 +1,80 @@
+{
+ "ogeler": [
+  {
+   "zaman": "00:09",
+   "tur": "liste",
+   "icerik": "Wireless Access Point\nWi-Fi Router"
+  },
+  {
+   "zaman": "00:59",
+   "tur": "sema",
+   "icerik": "Modem, Wi-Fi Router'a bağlanır; Wi-Fi Router etrafına kablosuz sinyal yayarak dizüstü bilgisayar, tablet ve masaüstü bilgisayarlara kablolu ve kablosuz bağlantı sağlar."
+  },
+  {
+   "zaman": "01:36",
+   "tur": "sema",
+   "icerik": "Modem, Router'a bağlanır; Router, Wireless Access Point (WAP)'a bağlanarak etrafına kablosuz sinyal yayar."
+  },
+  {
+   "zaman": "01:58",
+   "tur": "liste",
+   "icerik": "Wireless APs are primarily used by medium and large organizations."
+  },
+  {
+   "zaman": "02:51",
+   "tur": "liste",
+   "icerik": "Managed by a single router."
+  },
+  {
+   "zaman": "03:27",
+   "tur": "liste",
+   "icerik": "Using Wi-Fi routers makes it harder to manage."
+  },
+  {
+   "zaman": "03:45",
+   "tur": "liste",
+   "icerik": "Using Wireless APs makes it easier to manage."
+  },
+  {
+   "zaman": "04:27",
+   "tur": "liste",
+   "icerik": "NO FIREWALL"
+  },
+  {
+   "zaman": "04:30",
+   "tur": "liste",
+   "icerik": "FIREWALL"
+  },
+  {
+   "zaman": "04:44",
+   "tur": "liste",
+   "icerik": "Wi-Fi routers will have a built-in DHCP service. A DHCP service automatically assigns devices an IP address."
+  },
+  {
+   "zaman": "04:44",
+   "tur": "sema",
+   "icerik": "Wi-Fi Router'a bağlı cihazların IP adresleri: masaüstü bilgisayarlar 10.0.0.2 ve 10.0.0.3, dizüstü bilgisayar 10.0.0.4"
+  },
+  {
+   "zaman": "05:13",
+   "tur": "liste",
+   "icerik": "Wireless APs don't have a DHCP service."
+  },
+  {
+   "zaman": "05:33",
+   "tur": "liste",
+   "icerik": "Wi-Fi routers will have a WAN (internet) port."
+  },
+  {
+   "zaman": "05:43",
+   "tur": "liste",
+   "icerik": "Wireless APs will not have a WAN (internet) port."
+  }
+ ],
+ "meta": {
+  "slide_frames": 39,
+  "slide_items": 14,
+  "slide_model": "gemini-3.5-flash-lite",
+  "slide_attempts": 1
+ }
+}

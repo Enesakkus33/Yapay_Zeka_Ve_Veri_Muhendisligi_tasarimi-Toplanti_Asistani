@@ -1,0 +1,79 @@
+{
+  "video_id": "5cPIukqXe5w",
+  "title": "What is a Proxy Server?",
+  "language": "en",
+  "llm_sec": 95.7,
+  "model": "gemini-3.5-flash-lite",
+  "slides_status": "ok",
+  "caption_is_auto": false,
+  "wer": {
+    "ham": 0.0441,
+    "kural": 0.0441,
+    "genel": 0.0441
+  },
+  "transcript_fixes": [
+    {
+      "asama": "eksik_soz",
+      "satir": 5,
+      "eski": "",
+      "yeni": "server,",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: proxy server, The Proxy Server will act"
+    },
+    {
+      "asama": "eksik_soz",
+      "satir": 24,
+      "eski": "",
+      "yeni": "looking at.",
+      "gerekce": "Ses farklı pencerelerle yeniden döküldüğünde bu söz de duyuldu.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: employees are looking at. So when a company's"
+    },
+    {
+      "asama": "tanima",
+      "satir": 12,
+      "eski": "If you have a",
+      "yeni": "As the proxy server is retrieving the",
+      "gerekce": "Konuşmacı 'If you have a web page for you' şeklinde söze başlamış ancak cümlenin devamında 'Because as the proxy server is retrieving the' (11. satır) ifadesinin devamı olarak 'If you have a web page for you' yerine konuşmada 'As the proxy server is retrieving the web page for you' demektedir, otomatik tanıma kelimeleri karıştırmıştır.",
+      "sonuc": "uygulandi",
+      "hakem": "duyulan: As the proxy server is retrieving the web page for you, only the IP address of the proxy server can be seen viewing the web page.",
+      "akustik": 3.12
+    }
+  ],
+  "notes_status": "ok",
+  "note_fixes": [
+    {
+      "asama": "icerik",
+      "satir": 41,
+      "eski": "* **Bant Genişliği Tasarrufu (Saves bandwidth):** Veriler halihçidir veritabanında saklandığı için, internete veri çekmek amacıyla çıkma ihtiyacını azaltır ve bant genişliği tasarrufu sağlar.",
+      "yeni": "* **Bant Genişliği Tasarrufu (Saves bandwidth):** Veriler veritabanında saklandığı için, internete veri çekmek amacıyla çıkma ihtiyacını azaltır ve bant genişliği tasarrufu sağlar.",
+      "gerekce": "Kaynak metne göre 'Veriler halihçidir veritabanında saklandığı için' ifadesi yazım hatası içermektedir; doğrusu 'Veriler veritabanında saklandığı için' olmalıdır.",
+      "sonuc": "uygulandi",
+      "hakem": "Kaynak metin ve anlatım dikkate alındığında 'halihçidir' kelimesi hatalı bir yazım olup yeni cümle akışı sağlamaktadır."
+    },
+    {
+      "asama": "dil",
+      "satir": 35,
+      "eski": "* Bilgisayarınızdan çıkan istekte sizin IP adresiniz orada durur ve geri kalan işi proxy'nin IP adresi yapar.",
+      "yeni": "* Bilgisayarınızdan çıkan istek proxy sunucusuna gider ve dış dünyaya karşı istek sanki proxy'den çıkıyormuş gibi görünür.",
+      "gerekce": "Satırda 'Bilgisayarınızdan çıkan istekte sizin IP adresiniz orada durur ve geri kalan işi proxy'nin IP adresi yapar' ifadesi çelişkilidir ve video içeriğiyle bağdaşmamaktadır. Video, isteklerin proxy üzerinden gittiği için kullanıcının gerçek IP adresinin gizlendiğini belirtir.",
+      "sonuc": "reddedildi",
+      "hakem": "Metnin orijinalindeki ifade teknik olarak kafa karıştırıcı olsa da video anlatımıyla uyumludur ve anlam bütünlüğünü korumaktadır. Öneri ise ekleme ve bilgi değiştirme niteliğindedir."
+    }
+  ],
+  "notes_metrics": {
+    "notes_words": 977,
+    "compression_ratio": 1.3683,
+    "section_completeness": 1.0,
+    "missing_sections": [],
+    "topics_listed": 4,
+    "topic_coverage": 1.0,
+    "missing_topics": [],
+    "key_terms_checked": 44,
+    "grounding_rate": 0.4545,
+    "summary_rouge_l": 0.0286,
+    "summary_rouge_l_precision": 0.1964,
+    "is_cross_lingual": true
+  }
+}
